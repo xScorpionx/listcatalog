@@ -1,6 +1,20 @@
 {
   "metas": [
     {
+      "id": "tmdb:1581",
+      "type": "movie",
+      "name": "The Holiday (Vacaciones)",
+      "ids": {
+        "tmdb": 1581
+      },
+      "overview": "Amanda Woods, una chica americana que posee una próspera agencia de publicidad especializada en trailers de películas, vive en el sur de California y acaba de romper con su novio. Por su parte, Iris Simpkins, redactora de la popular columna de bodas para el London Daily Telegraph, vive en una encantadora casa de campo en Inglaterra y sus relaciones con los hombres tampoco son fáciles. A través de internet llegan a un acuerdo para intercambiarse sus respectivas viviendas durante las Navidades.",
+      "year": 2006,
+      "poster": "https://image.tmdb.org/t/p/w342/jGFqZ4bCAYaNZKHQKBZcTyrH1EV.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/pBnoGFZH3xjrc19byYllD3kAjIT.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/q1wWpsQ8rSfwstJsAh5NoodtpLI.png"
+    },
+    {
       "id": "tmdb:290098",
       "type": "movie",
       "name": "La doncella",
@@ -13,34 +27,6 @@
       "posterShape": "poster",
       "backdrop": "https://image.tmdb.org/t/p/original/lkW05VRHaCW85CqcldLQ1qPXVEu.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/rn3XRsaFts7VysRswHxxtIq7ZWY.png"
-    },
-    {
-      "id": "tmdb:545611",
-      "type": "movie",
-      "name": "Todo a la vez en todas partes",
-      "ids": {
-        "tmdb": 545611
-      },
-      "overview": "Cuando una ruptura interdimensional altera la realidad, Evelyn, una inmigrante china en Estados Unidos, se ve envuelta en una aventura salvaje en la que sólo ella puede salvar el mundo. Perdida en los mundos infinitos del multiverso, esta heroína inesperada debe canalizar sus nuevos poderes para luchar contra los extraños y desconcertantes peligros del multiverso mientras el destino del mundo pende de un hilo.",
-      "year": 2022,
-      "poster": "https://image.tmdb.org/t/p/w342/9R1zEZJkIah6GuLwFZWsuygn552.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/xsZXYbqVfgOQh7AjGWwb6euZmez.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/z1g5lrzhZapdk3Z9ItJOrdqxWGb.png"
-    },
-    {
-      "id": "tmdb:48650",
-      "type": "movie",
-      "name": "Habitación en Roma",
-      "ids": {
-        "tmdb": 48650
-      },
-      "overview": "Verano de 2008. Se inspira en el film 'En la cama', del chileno Matías Bize. En un hotel del centro de Roma se conocen una rusa y una española. Al día siguiente Alba volverá a España y Natasha, a Rusia. En la habitación del hotel se respira una atmósfera cargada de erotismo y sensualidad. Entre ellas nace un sentimiento nuevo que ambas aceptan. Durante doce horas, las dos mujeres se confían sus vidas, hablan de sus compromisos y del amor sincero por sus respectivas parejas.",
-      "year": 2010,
-      "poster": "https://image.tmdb.org/t/p/w342/4kF4qRXFd7MqX2bAJX3e3zQSxhV.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/abQxLSkGxpHyUxRjRXACt8NbiGf.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/43iZ8wdidP5ouFvGgJUFTwxcsxC.png"
     },
     {
       "id": "tmdb:429",
@@ -57,18 +43,32 @@
       "logo": "https://image.tmdb.org/t/p/w500/e0brYd78ykMjc6r2i0R46cEuPSW.png"
     },
     {
-      "id": "tmdb:601",
+      "id": "tmdb:48650",
       "type": "movie",
-      "name": "E.T., el extraterrestre",
+      "name": "Habitación en Roma",
       "ids": {
-        "tmdb": 601
+        "tmdb": 48650
       },
-      "overview": "Un pequeño ser de otro planeta se queda abandonado en la Tierra cuando su nave se marcha olvidándose de él. Tiene miedo. Está completamente solo, pero se hará amigo de un niño, que lo esconde en su casa. El niño y sus hermanos intentarán encontrar la forma de que el pequeño extraterrestre regrese a su planeta antes de que los científicos y la policía lo encuentren.",
-      "year": 1982,
-      "poster": "https://image.tmdb.org/t/p/w342/ojvKem8WUzRK5PLvO7wTuAFinnz.jpg",
+      "overview": "Verano de 2008. Se inspira en el film 'En la cama', del chileno Matías Bize. En un hotel del centro de Roma se conocen una rusa y una española. Al día siguiente Alba volverá a España y Natasha, a Rusia. En la habitación del hotel se respira una atmósfera cargada de erotismo y sensualidad. Entre ellas nace un sentimiento nuevo que ambas aceptan. Durante doce horas, las dos mujeres se confían sus vidas, hablan de sus compromisos y del amor sincero por sus respectivas parejas.",
+      "year": 2010,
+      "poster": "https://image.tmdb.org/t/p/w342/4kF4qRXFd7MqX2bAJX3e3zQSxhV.jpg",
       "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/swr1MOdJuionDNYfeR5zvAmnvVJ.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/jlgA3wk1zxCdsCZHWFpaR1KzBci.png"
+      "backdrop": "https://image.tmdb.org/t/p/original/abQxLSkGxpHyUxRjRXACt8NbiGf.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/43iZ8wdidP5ouFvGgJUFTwxcsxC.png"
+    },
+    {
+      "id": "tmdb:545611",
+      "type": "movie",
+      "name": "Todo a la vez en todas partes",
+      "ids": {
+        "tmdb": 545611
+      },
+      "overview": "Cuando una ruptura interdimensional altera la realidad, Evelyn, una inmigrante china en Estados Unidos, se ve envuelta en una aventura salvaje en la que sólo ella puede salvar el mundo. Perdida en los mundos infinitos del multiverso, esta heroína inesperada debe canalizar sus nuevos poderes para luchar contra los extraños y desconcertantes peligros del multiverso mientras el destino del mundo pende de un hilo.",
+      "year": 2022,
+      "poster": "https://image.tmdb.org/t/p/w342/9R1zEZJkIah6GuLwFZWsuygn552.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/xsZXYbqVfgOQh7AjGWwb6euZmez.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/z1g5lrzhZapdk3Z9ItJOrdqxWGb.png"
     },
     {
       "id": "tmdb:398818",
@@ -83,6 +83,20 @@
       "posterShape": "poster",
       "backdrop": "https://image.tmdb.org/t/p/original/jKirsW3CxcTR0aPVrAmAh0TYtsj.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/teLwDsAwbtOpqpZlzWOv6QpoDhU.png"
+    },
+    {
+      "id": "tmdb:601",
+      "type": "movie",
+      "name": "E.T., el extraterrestre",
+      "ids": {
+        "tmdb": 601
+      },
+      "overview": "Un pequeño ser de otro planeta se queda abandonado en la Tierra cuando su nave se marcha olvidándose de él. Tiene miedo. Está completamente solo, pero se hará amigo de un niño, que lo esconde en su casa. El niño y sus hermanos intentarán encontrar la forma de que el pequeño extraterrestre regrese a su planeta antes de que los científicos y la policía lo encuentren.",
+      "year": 1982,
+      "poster": "https://image.tmdb.org/t/p/w342/ojvKem8WUzRK5PLvO7wTuAFinnz.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/swr1MOdJuionDNYfeR5zvAmnvVJ.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/jlgA3wk1zxCdsCZHWFpaR1KzBci.png"
     },
     {
       "id": "tmdb:11423",
@@ -141,20 +155,6 @@
       "logo": "https://image.tmdb.org/t/p/w500/y03VJQqOgmPuJcNBN1W0f3L28Dy.png"
     },
     {
-      "id": "tmdb:531428",
-      "type": "movie",
-      "name": "Retrato de una mujer en llamas",
-      "ids": {
-        "tmdb": 531428
-      },
-      "overview": "Bretaña francesa, 1770. Marianne es una pintora que debe realizar el retrato matrimonial de Héloïse, una joven que acaba de dejar el convento. Héloïse no acepta su destino como mujer casada y se niega a posar, por lo que Marianne debe trabajar en secreto. Para ello, se hace pasar por dama de compañía, para así observarla de día y pintarla de noche. Su relación se vuelve más intensa a medida que comparten juntas los últimos momentos de libertad de Héloïse antes de su boda.",
-      "year": 2019,
-      "poster": "https://image.tmdb.org/t/p/w342/muAsDE6qAqdKB2VJsIzo1uVSSuM.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/h8kXLI8mjfHbtZw4JAKlFPkFPyK.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/l0oWpsKtqlnfPbBoj5zZVkogEGb.png"
-    },
-    {
       "id": "tmdb:10192",
       "type": "movie",
       "name": "Shrek, felices para siempre",
@@ -167,34 +167,6 @@
       "posterShape": "poster",
       "backdrop": "https://image.tmdb.org/t/p/original/Abhs3VfeSfTJUVoLweVksw92i9g.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/rcUdwC04dzIJOXVgijqQSpQSH2x.png"
-    },
-    {
-      "id": "tmdb:11216",
-      "type": "movie",
-      "name": "Cinema Paradiso",
-      "ids": {
-        "tmdb": 11216
-      },
-      "overview": "En un pequeño pueblo siciliano durante los años previos a la llegada de la televisión (justo al finalizar la Segunda Guerra Mundial) el joven Toto vivía fascinado por el cine. Toto trata de entablar amistad con Alfredo, el proyeccionista del cine local, una persona muy irritable pero con un gran corazón. Todos estos hechos se presentan en forma de nostálgicos recuerdos de Toto que ha crecido hasta convertirse en un cineasta de éxito, y que revive a su infancia cuando recibe la noticia de que Alfredo ha muerto.",
-      "year": 1988,
-      "poster": "https://image.tmdb.org/t/p/w342/hHwsr3t5n7VVUbPyU8VZswn0jkL.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/qvKlKCMQ07oXRU3pqeGFd0OkjAl.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/ai7T0EYyCL2guG3o62jwuECvEjK.png"
-    },
-    {
-      "id": "tmdb:666277",
-      "type": "movie",
-      "name": "Vidas pasadas",
-      "ids": {
-        "tmdb": 666277
-      },
-      "overview": "La familia de Nora emigra a Canadá cuando ella tiene 10 años. Pierde el contacto con su amor de la infancia. Muchos años después, cuando Nora está estudiando teatro en Nueva York, se reencuentra con él online.",
-      "year": 2023,
-      "poster": "https://image.tmdb.org/t/p/w342/jWrJrLMD7SZoxc65KSYej6QOw12.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/26SwRBIfbmXdpv666K361IikPyQ.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/arZFVZruwpk3ORWweOUXgi3oGwo.png"
     },
     {
       "id": "tmdb:675445",
@@ -211,6 +183,48 @@
       "logo": "https://image.tmdb.org/t/p/w500/wI5JxVzmXS6WrJNzr8i8JZXCGQN.png"
     },
     {
+      "id": "tmdb:531428",
+      "type": "movie",
+      "name": "Retrato de una mujer en llamas",
+      "ids": {
+        "tmdb": 531428
+      },
+      "overview": "Bretaña francesa, 1770. Marianne es una pintora que debe realizar el retrato matrimonial de Héloïse, una joven que acaba de dejar el convento. Héloïse no acepta su destino como mujer casada y se niega a posar, por lo que Marianne debe trabajar en secreto. Para ello, se hace pasar por dama de compañía, para así observarla de día y pintarla de noche. Su relación se vuelve más intensa a medida que comparten juntas los últimos momentos de libertad de Héloïse antes de su boda.",
+      "year": 2019,
+      "poster": "https://image.tmdb.org/t/p/w342/muAsDE6qAqdKB2VJsIzo1uVSSuM.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/h8kXLI8mjfHbtZw4JAKlFPkFPyK.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/l0oWpsKtqlnfPbBoj5zZVkogEGb.png"
+    },
+    {
+      "id": "tmdb:666277",
+      "type": "movie",
+      "name": "Vidas pasadas",
+      "ids": {
+        "tmdb": 666277
+      },
+      "overview": "La familia de Nora emigra a Canadá cuando ella tiene 10 años. Pierde el contacto con su amor de la infancia. Muchos años después, cuando Nora está estudiando teatro en Nueva York, se reencuentra con él online.",
+      "year": 2023,
+      "poster": "https://image.tmdb.org/t/p/w342/jWrJrLMD7SZoxc65KSYej6QOw12.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/26SwRBIfbmXdpv666K361IikPyQ.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/arZFVZruwpk3ORWweOUXgi3oGwo.png"
+    },
+    {
+      "id": "tmdb:11216",
+      "type": "movie",
+      "name": "Cinema Paradiso",
+      "ids": {
+        "tmdb": 11216
+      },
+      "overview": "En un pequeño pueblo siciliano durante los años previos a la llegada de la televisión (justo al finalizar la Segunda Guerra Mundial) el joven Toto vivía fascinado por el cine. Toto trata de entablar amistad con Alfredo, el proyeccionista del cine local, una persona muy irritable pero con un gran corazón. Todos estos hechos se presentan en forma de nostálgicos recuerdos de Toto que ha crecido hasta convertirse en un cineasta de éxito, y que revive a su infancia cuando recibe la noticia de que Alfredo ha muerto.",
+      "year": 1988,
+      "poster": "https://image.tmdb.org/t/p/w342/hHwsr3t5n7VVUbPyU8VZswn0jkL.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/qvKlKCMQ07oXRU3pqeGFd0OkjAl.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/ai7T0EYyCL2guG3o62jwuECvEjK.png"
+    },
+    {
       "id": "tmdb:82693",
       "type": "movie",
       "name": "El lado bueno de las cosas",
@@ -223,20 +237,6 @@
       "posterShape": "poster",
       "backdrop": "https://image.tmdb.org/t/p/original/jfRxx7P8WPFf6OLBEFb11Nf6PAy.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/n8hpQw5ZBzoraDZxwUdZgNeqB26.png"
-    },
-    {
-      "id": "tmdb:395834",
-      "type": "movie",
-      "name": "Wind River",
-      "ids": {
-        "tmdb": 395834
-      },
-      "overview": "Una joven agente del FBI se alía con un veterano rastreador local para investigar el asesinato de una joven ocurrido en una reserva de nativos americanos...",
-      "year": 2017,
-      "poster": "https://image.tmdb.org/t/p/w342/8YQzSkPbJB5PJMTvTccDNo3z9K7.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/cCc9GdKtgs3fZrqQe6PYbaC38dh.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/3IGejPDAy3XsdErrVOwIyBj79T3.png"
     },
     {
       "id": "tmdb:505192",
@@ -253,6 +253,20 @@
       "logo": "https://image.tmdb.org/t/p/w500/anwu1ceDx9rgEJvAIbPg1RRjtWz.png"
     },
     {
+      "id": "tmdb:395834",
+      "type": "movie",
+      "name": "Wind River",
+      "ids": {
+        "tmdb": 395834
+      },
+      "overview": "Una joven agente del FBI se alía con un veterano rastreador local para investigar el asesinato de una joven ocurrido en una reserva de nativos americanos...",
+      "year": 2017,
+      "poster": "https://image.tmdb.org/t/p/w342/8YQzSkPbJB5PJMTvTccDNo3z9K7.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/cCc9GdKtgs3fZrqQe6PYbaC38dh.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/3IGejPDAy3XsdErrVOwIyBj79T3.png"
+    },
+    {
       "id": "tmdb:785084",
       "type": "movie",
       "name": "La ballena (The Whale)",
@@ -265,48 +279,6 @@
       "posterShape": "poster",
       "backdrop": "https://image.tmdb.org/t/p/original/h6VOaBqE2ft8fLbixG02NWM6dxQ.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/mLvFljM5eaPtwf0DEtQy2JqaUDE.png"
-    },
-    {
-      "id": "tmdb:391",
-      "type": "movie",
-      "name": "Por un puñado de dólares",
-      "ids": {
-        "tmdb": 391
-      },
-      "overview": "Tras la muerte de Juárez, en México dominan la injusticia y el terror. Joe, un pistolero vagabundo, llega al pueblo fronterizo de San Miguel, donde dos familias se disputan el control del territorio, y entra al servicio del clan Rojo. Una noche, Joe es testigo del intercambio de oro por armas entre mexicanos y soldados de la Unión...",
-      "year": 1964,
-      "poster": "https://image.tmdb.org/t/p/w342/la1A6gknPnZd0bZgL6C7poN11v.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/zAgJlt4Sc0MwMYhJkAKzOk48nvO.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/dkg4P8OTyZzNOTCF0H6bHuz1hj9.png"
-    },
-    {
-      "id": "tmdb:519465",
-      "type": "movie",
-      "name": "Reina de corazones",
-      "ids": {
-        "tmdb": 519465
-      },
-      "overview": "Annie es una exitosa abogada que vive en una casa de estilo modernista con sus dos hijas y su marido Peter, un reputado físico. La aparición de Gustav, un hijo que pertenece a una relación previa de Peter, pone patas arriba la armonía que reina en la vida de Annie. Lo que en un principio parece ser un movimiento liberador para ella, pronto se convierte en una historia de poder y traición que tendrá consecuencias devastadoras en su vida.",
-      "year": 2019,
-      "poster": "https://image.tmdb.org/t/p/w342/dnbZXUwp7ZGNZnPeBxXA1HHxsab.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/aWwUdi3zxShya80CNUNA6l2KQJ.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/xPs3WOFCow9xbmwPhuRA0vp4KxQ.png"
-    },
-    {
-      "id": "tmdb:580175",
-      "type": "movie",
-      "name": "Otra ronda",
-      "ids": {
-        "tmdb": 580175
-      },
-      "overview": "Cuatro profesores de instituto se embarcan en un experimento sociológico en el que cada uno de ellos deberá mantener la tasa de alcohol en su cuerpo al mismo nivel, durante su vida diaria, intentando demostrar de esa manera que pueden mejorar en todos los aspectos de su vida.",
-      "year": 2020,
-      "poster": "https://image.tmdb.org/t/p/w342/kqkpGdZsNpKv5x5jWGtCyONrr43.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/i0dYdmyAAl7udP9Jgd1p8bHyfwN.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/6VanbaWUsKXuz4TrILGaSt7dsfs.png"
     },
     {
       "id": "tmdb:758866",
@@ -323,18 +295,46 @@
       "logo": "https://image.tmdb.org/t/p/w500/w2BpigtOFD3Vy3oVGc6ZufFMWiR.png"
     },
     {
-      "id": "tmdb:872",
+      "id": "tmdb:519465",
       "type": "movie",
-      "name": "Cantando bajo la lluvia",
+      "name": "Reina de corazones",
       "ids": {
-        "tmdb": 872
+        "tmdb": 519465
       },
-      "overview": "Antes de conocer a la aspirante a actriz Cathy Seldon, el ídolo del cine mudo Don Lockwood pensaba que lo tenía todo; fama, fortuna y éxito. Pero, tras conocerla, se da cuenta de que ella es lo que realmente faltaba en su vida. Con el nacimiento del cine sonoro, Don quiere filmar los musicales con Kathy, pero entre ambos se interpone la reina del cine mudo Lina Lamont.",
-      "year": 1952,
-      "poster": "https://image.tmdb.org/t/p/w342/5r8jD5R6EzpQ5VLodbzTNhvKcGw.jpg",
+      "overview": "Annie es una exitosa abogada que vive en una casa de estilo modernista con sus dos hijas y su marido Peter, un reputado físico. La aparición de Gustav, un hijo que pertenece a una relación previa de Peter, pone patas arriba la armonía que reina en la vida de Annie. Lo que en un principio parece ser un movimiento liberador para ella, pronto se convierte en una historia de poder y traición que tendrá consecuencias devastadoras en su vida.",
+      "year": 2019,
+      "poster": "https://image.tmdb.org/t/p/w342/dnbZXUwp7ZGNZnPeBxXA1HHxsab.jpg",
       "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/hvj1gN9MRhTNsaCr3upb6gYChXF.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/r0tH8CvtNGhBpjSHZCFmJs7wFvC.png"
+      "backdrop": "https://image.tmdb.org/t/p/original/aWwUdi3zxShya80CNUNA6l2KQJ.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/xPs3WOFCow9xbmwPhuRA0vp4KxQ.png"
+    },
+    {
+      "id": "tmdb:391",
+      "type": "movie",
+      "name": "Por un puñado de dólares",
+      "ids": {
+        "tmdb": 391
+      },
+      "overview": "Tras la muerte de Juárez, en México dominan la injusticia y el terror. Joe, un pistolero vagabundo, llega al pueblo fronterizo de San Miguel, donde dos familias se disputan el control del territorio, y entra al servicio del clan Rojo. Una noche, Joe es testigo del intercambio de oro por armas entre mexicanos y soldados de la Unión...",
+      "year": 1964,
+      "poster": "https://image.tmdb.org/t/p/w342/la1A6gknPnZd0bZgL6C7poN11v.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/zAgJlt4Sc0MwMYhJkAKzOk48nvO.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/dkg4P8OTyZzNOTCF0H6bHuz1hj9.png"
+    },
+    {
+      "id": "tmdb:580175",
+      "type": "movie",
+      "name": "Otra ronda",
+      "ids": {
+        "tmdb": 580175
+      },
+      "overview": "Cuatro profesores de instituto se embarcan en un experimento sociológico en el que cada uno de ellos deberá mantener la tasa de alcohol en su cuerpo al mismo nivel, durante su vida diaria, intentando demostrar de esa manera que pueden mejorar en todos los aspectos de su vida.",
+      "year": 2020,
+      "poster": "https://image.tmdb.org/t/p/w342/kqkpGdZsNpKv5x5jWGtCyONrr43.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/i0dYdmyAAl7udP9Jgd1p8bHyfwN.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/6VanbaWUsKXuz4TrILGaSt7dsfs.png"
     },
     {
       "id": "tmdb:762",
@@ -365,6 +365,20 @@
       "logo": "https://image.tmdb.org/t/p/w500/1offitInFa0LH2tzs27RPwuSPkD.png"
     },
     {
+      "id": "tmdb:872",
+      "type": "movie",
+      "name": "Cantando bajo la lluvia",
+      "ids": {
+        "tmdb": 872
+      },
+      "overview": "Antes de conocer a la aspirante a actriz Cathy Seldon, el ídolo del cine mudo Don Lockwood pensaba que lo tenía todo; fama, fortuna y éxito. Pero, tras conocerla, se da cuenta de que ella es lo que realmente faltaba en su vida. Con el nacimiento del cine sonoro, Don quiere filmar los musicales con Kathy, pero entre ambos se interpone la reina del cine mudo Lina Lamont.",
+      "year": 1952,
+      "poster": "https://image.tmdb.org/t/p/w342/5r8jD5R6EzpQ5VLodbzTNhvKcGw.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/hvj1gN9MRhTNsaCr3upb6gYChXF.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/r0tH8CvtNGhBpjSHZCFmJs7wFvC.png"
+    },
+    {
       "id": "tmdb:595",
       "type": "movie",
       "name": "Matar a un ruiseñor",
@@ -377,48 +391,6 @@
       "posterShape": "poster",
       "backdrop": "https://image.tmdb.org/t/p/original/oelprrQ7cYX9RtN3tNMD7yoidys.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/zAxYECVlxG1Zxvj1EflSUATBdlx.png"
-    },
-    {
-      "id": "tmdb:826",
-      "type": "movie",
-      "name": "El puente sobre el río Kwai",
-      "ids": {
-        "tmdb": 826
-      },
-      "overview": "Durante la Segunda Guerra Mundial (1939-1945), un grupo de prisioneros británicos son obligados por los japoneses a construir un puente. Los oficiales, capitaneados por su flemático coronel, se opondrán a toda orden que viole la Convención de Ginebra sobre los derechos y las condiciones de vida de los prisioneros de guerra.",
-      "year": 1957,
-      "poster": "https://image.tmdb.org/t/p/w342/z5uKyonXIGiVub5RtJKaPgGevlI.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/r2MkkyGJSxnWVn9qujSBZS63jEA.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/gJvoshKyD80Y2LeKiC5ctVOTV72.png"
-    },
-    {
-      "id": "tmdb:239",
-      "type": "movie",
-      "name": "Con faldas y a lo loco",
-      "ids": {
-        "tmdb": 239
-      },
-      "overview": "Época de la Ley Seca (1920-1933). Joe y Jerry son dos músicos del montón que se ven obligados a huir después de ser testigos de un ajuste de cuentas entre dos bandas rivales. Como no encuentran trabajo y la mafia los persigue, deciden vestirse de mujeres y tocar en una orquesta femenina. Joe para conquistar a Sugar Kane, la cantante del grupo, finge ser un magnate impotente; mientras tanto, Jerry es cortejado por un millonario que quiere casarse con él.",
-      "year": 1959,
-      "poster": "https://image.tmdb.org/t/p/w342/y2DPBWFMiwVJeBq0vBX9Um8AqOE.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/bBaX79d2cEiZpqeHtOONEogPkmo.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/mVHcX1vWs9CpOplalsLINigCexF.png"
-    },
-    {
-      "id": "tmdb:642",
-      "type": "movie",
-      "name": "Dos hombres y un destino",
-      "ids": {
-        "tmdb": 642
-      },
-      "overview": "Un grupo de jóvenes pistoleros se dedica a asaltar los bancos del estado de Wyoming y el tren-correo de la Union Pacific. El jefe de la banda es el carismático Butch Cassidy, y Sundance Kid es su inseparable compañero. Un día, después de un atraco, el grupo se disuelve. Será entonces cuando Butch, Sundance y una joven maestra de Denver formen un trío de románticos forajidos que, huyendo de la ley, llegan hasta Bolivia.",
-      "year": 1969,
-      "poster": "https://image.tmdb.org/t/p/w342/2w6Ik8P1E20KOH5ykQlfTjawAIf.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/r9pWHwo2KorrJjbCFanWxgpaw40.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/zqFEuwiNMPuEaDQgiDveDqbraQ3.png"
     },
     {
       "id": "tmdb:914",
@@ -435,6 +407,20 @@
       "logo": "https://image.tmdb.org/t/p/w500/1NIPuwsm0gNmyDb5VEibpY5prge.png"
     },
     {
+      "id": "tmdb:642",
+      "type": "movie",
+      "name": "Dos hombres y un destino",
+      "ids": {
+        "tmdb": 642
+      },
+      "overview": "Un grupo de jóvenes pistoleros se dedica a asaltar los bancos del estado de Wyoming y el tren-correo de la Union Pacific. El jefe de la banda es el carismático Butch Cassidy, y Sundance Kid es su inseparable compañero. Un día, después de un atraco, el grupo se disuelve. Será entonces cuando Butch, Sundance y una joven maestra de Denver formen un trío de románticos forajidos que, huyendo de la ley, llegan hasta Bolivia.",
+      "year": 1969,
+      "poster": "https://image.tmdb.org/t/p/w342/2w6Ik8P1E20KOH5ykQlfTjawAIf.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/r9pWHwo2KorrJjbCFanWxgpaw40.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/zqFEuwiNMPuEaDQgiDveDqbraQ3.png"
+    },
+    {
       "id": "tmdb:9257",
       "type": "movie",
       "name": "S.W.A.T.: Los hombres de Harrelson",
@@ -447,48 +433,6 @@
       "posterShape": "poster",
       "backdrop": "https://image.tmdb.org/t/p/original/qbwkfrPIQsMT0R5dAn7qkm6GWdI.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/n4ZXJbJmV6DmI9ki65rhvrIlD98.png"
-    },
-    {
-      "id": "tmdb:1079091",
-      "type": "movie",
-      "name": "Romper el círculo",
-      "ids": {
-        "tmdb": 1079091
-      },
-      "overview": "Una mujer atraviesa las tumultuosas etapas de una relación abusiva. Tras mudarse a la ciudad de Boston después de la universidad, decide iniciar su propio negocio como florista y se enamora de un joven neurocirujano.",
-      "year": 2024,
-      "poster": "https://image.tmdb.org/t/p/w342/e0S9UXyuHE1JAoHZmyqRJISpyoS.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/vNHnS0zr5eWVyQ9EZXaC8byLU9B.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/48AUIelLTC7UpjyKreojMBD23dx.png"
-    },
-    {
-      "id": "tmdb:583",
-      "type": "movie",
-      "name": "La vida de Brian",
-      "ids": {
-        "tmdb": 583
-      },
-      "overview": "Delirante y divertidísima comedia que relata, a golpe de carcajada, la vida de un desastre de hombre, contemporáneo de Jesucristo, que es confundido por el pueblo con un mesías. Que nadie se confunda: \"Life of Brian\" no es una amalgama de escenas absurdas que hacen reír, es una brillante sátira que desborda con un humor maravillosamente inteligente. Obra capital de los geniales Monty Python, su gozosa visión está llena de memorables gags que la encumbran como una de las mejores parodias de la historia del cine.",
-      "year": 1979,
-      "poster": "https://image.tmdb.org/t/p/w342/b4JaQ2ZjPxblj3E3S9ga5ykTita.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/mdZIx40gJ1tQPq7eKhpwB7qtTr6.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/4ZcdJMXEQbdnNDxyJgFQ9x6kKLJ.png"
-    },
-    {
-      "id": "tmdb:9567",
-      "type": "movie",
-      "name": "Lágrimas del sol",
-      "ids": {
-        "tmdb": 9567
-      },
-      "overview": "Un equipo liderado por un veterano oficial de la unidad especial SEAL, el teniente Waters, se adentra en el corazón de África con la misión de rescatar a la Dra. Lena Kendrick, una bella doctora de nacionalidad americana en la zona conflictiva. Pero cuando la encuentran, ella se niega a abandonar a los refugiados, pidiendo a Waters que les escolte por la peligrosa jungla nigeriana. El oficial se verá en el conflicto de elegir entre seguir las órdenes recibidas o los dictados de su propia conciencia.",
-      "year": 2003,
-      "poster": "https://image.tmdb.org/t/p/w342/h4r3AwNkYdrDYZeM8gG9zheiW7r.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/gG6sSZXzxYHGoLeR0Y3daZBUHzU.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/8TZT5jlEGBwzQN4gF2w9rqtz0h7.png"
     },
     {
       "id": "tmdb:342473",
@@ -505,32 +449,18 @@
       "logo": "https://image.tmdb.org/t/p/w500/zd4MqPiHE6d7NCAU5N9KJ9DIvo2.png"
     },
     {
-      "id": "tmdb:660120",
+      "id": "tmdb:583",
       "type": "movie",
-      "name": "La peor persona del mundo",
+      "name": "La vida de Brian",
       "ids": {
-        "tmdb": 660120
+        "tmdb": 583
       },
-      "overview": "Julie va a cumplir los treinta y su vida es un desastre existencial. Ya ha desperdiciado parte de su talento y su novio Aksel, un exitoso novelista gráfico mayor que ella, la presiona para que contenga su energía creativa y siente la cabeza. Una noche se cuela en una fiesta y conoce al joven y encantador Eivind. Tardará poco en romper con Aksel y embarcarse en una nueva relación con la esperanza de que su vida adquiera una nueva perspectiva. Sin embargo, tendrá que darse cuenta de que ya es demasiado tarde para ciertas opciones vitales.",
-      "year": 2021,
-      "poster": "https://image.tmdb.org/t/p/w342/hTMRZV2kRhUlbKCph1Azd59vc3P.jpg",
+      "overview": "Delirante y divertidísima comedia que relata, a golpe de carcajada, la vida de un desastre de hombre, contemporáneo de Jesucristo, que es confundido por el pueblo con un mesías. Que nadie se confunda: \"Life of Brian\" no es una amalgama de escenas absurdas que hacen reír, es una brillante sátira que desborda con un humor maravillosamente inteligente. Obra capital de los geniales Monty Python, su gozosa visión está llena de memorables gags que la encumbran como una de las mejores parodias de la historia del cine.",
+      "year": 1979,
+      "poster": "https://image.tmdb.org/t/p/w342/b4JaQ2ZjPxblj3E3S9ga5ykTita.jpg",
       "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/6ClAtQvmO2NGCeIjOJAiXv9KCMz.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/jK92jp29EJGZeAiFP1caIcD8jux.png"
-    },
-    {
-      "id": "tmdb:389015",
-      "type": "movie",
-      "name": "Yo, Tonya",
-      "ids": {
-        "tmdb": 389015
-      },
-      "overview": "Tonya Harding fue la primera mujer estadounidense en completar un salto de triple axel en competición en patinaje sobre hielo en 1991. Pero el éxito en el hielo no siempre estuvo acompañado de felicidad en su vida personal.",
-      "year": 2017,
-      "poster": "https://image.tmdb.org/t/p/w342/aVWX0t95Igd8kKC3ejmtHCy1vX6.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/fpalPtlxvinDWwrTtXhu4U7kBuf.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/jKS1ZpZNgXcnE5PTDgkSKcA7yiC.png"
+      "backdrop": "https://image.tmdb.org/t/p/original/mdZIx40gJ1tQPq7eKhpwB7qtTr6.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/4ZcdJMXEQbdnNDxyJgFQ9x6kKLJ.png"
     },
     {
       "id": "tmdb:10774",
@@ -547,60 +477,74 @@
       "logo": "https://image.tmdb.org/t/p/w500/1QNxrbX9Rd6nr1Yl5fgmW7rpb2A.png"
     },
     {
-      "id": "tmdb:5375",
+      "id": "tmdb:1079091",
       "type": "movie",
-      "name": "Fred Claus, el hermano gamberro de Santa Claus",
+      "name": "Romper el círculo",
       "ids": {
-        "tmdb": 5375
+        "tmdb": 1079091
       },
-      "overview": "Al Polo Norte, donde vive Santa Claus (Paul Giamatti), regresa la oveja negra de la familia: Fred Claus (Vince Vaughn), el hermano resentido y fracasado de Santa...",
-      "year": 2007,
-      "poster": "https://image.tmdb.org/t/p/w342/ipkhAexxfaTXEInrNzlhIeuel8p.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/ykWI4eHq5lHJFaRQExHqb1RO0FB.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/mkO1qAbBOb0QR83O85JMkaYxoXi.png"
-    },
-    {
-      "id": "tmdb:969492",
-      "type": "movie",
-      "name": "Misión hostil",
-      "ids": {
-        "tmdb": 969492
-      },
-      "overview": "Kinney, un controlador de apoyo aéreo con poca experiencia, se incorpora a un equipo Delta Force en una misión en Filipinas. Cuando el equipo queda atrapado sin armas, las oportunidades de sobrevivir dependen de la habilidad de Reaper, un piloto de drones de las Fuerzas Aéreas.",
+      "overview": "Una mujer atraviesa las tumultuosas etapas de una relación abusiva. Tras mudarse a la ciudad de Boston después de la universidad, decide iniciar su propio negocio como florista y se enamora de un joven neurocirujano.",
       "year": 2024,
-      "poster": "https://image.tmdb.org/t/p/w342/pRPI8pl9YOrHoDMCr1VLGgEk5PE.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/e0S9UXyuHE1JAoHZmyqRJISpyoS.jpg",
       "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/4zI9Wga7u3GehLmHPH0QrgSeSaL.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/fJqQ7V8WEpwO7piCsKAz2qbfeRb.png"
+      "backdrop": "https://image.tmdb.org/t/p/original/vNHnS0zr5eWVyQ9EZXaC8byLU9B.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/48AUIelLTC7UpjyKreojMBD23dx.png"
     },
     {
-      "id": "tmdb:186",
+      "id": "tmdb:826",
       "type": "movie",
-      "name": "El caso Slevin",
+      "name": "El puente sobre el río Kwai",
       "ids": {
-        "tmdb": 186
+        "tmdb": 826
       },
-      "overview": "A Slevin la vida no le ha ido nada bien. Su casa acaba de ser declarada en ruinas y ha sorprendido a su novia en la cama con otro. En un intento por perder de vista Los Ángeles durante un tiempo, se marcha a vivir a Nueva York al apartamento de su amigo Nick Fisher. Pero dos de los peores gángsteres de la ciudad, El Rabino y El Jefe, antiguos socios y ahora enemigos irreconciliables, se cruzarán en su vida cuando uno de ellos pretenda vengar la muerte de su hijo asesinando al primogénito del otro. La idea para no desencadenar una guerra de bandas: buscar a un jugador que le deba mucho dinero al Jefe y obligarle a matar al hijo del Rabino.",
-      "year": 2006,
-      "poster": "https://image.tmdb.org/t/p/w342/5ICk0EIBl3GDOfc3Lp2ufqmnp0F.jpg",
+      "overview": "Durante la Segunda Guerra Mundial (1939-1945), un grupo de prisioneros británicos son obligados por los japoneses a construir un puente. Los oficiales, capitaneados por su flemático coronel, se opondrán a toda orden que viole la Convención de Ginebra sobre los derechos y las condiciones de vida de los prisioneros de guerra.",
+      "year": 1957,
+      "poster": "https://image.tmdb.org/t/p/w342/z5uKyonXIGiVub5RtJKaPgGevlI.jpg",
       "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/udwHV2f9TmrgstbtG1G1QlxFpzQ.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/stpkePEFnDqiL2CX9198HMwL6EU.png"
+      "backdrop": "https://image.tmdb.org/t/p/original/r2MkkyGJSxnWVn9qujSBZS63jEA.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/gJvoshKyD80Y2LeKiC5ctVOTV72.png"
     },
     {
-      "id": "tmdb:9909",
+      "id": "tmdb:660120",
       "type": "movie",
-      "name": "Mentes peligrosas",
+      "name": "La peor persona del mundo",
       "ids": {
-        "tmdb": 9909
+        "tmdb": 660120
       },
-      "overview": "Una inexperta maestra es contratada como profesora de un grupo de chicos difíciles, cada uno de los cuales es un problema social en sí mismo. Pero aunque la tarea es difícil y la rigidez de la dirección del centro no ayuda, la voluntariosa maestra intentará que los chicos lleguen a graduarse.",
-      "year": 1995,
-      "poster": "https://image.tmdb.org/t/p/w342/zaX7L7h77gQw9T6CajsxD9jB9S6.jpg",
+      "overview": "Julie va a cumplir los treinta y su vida es un desastre existencial. Ya ha desperdiciado parte de su talento y su novio Aksel, un exitoso novelista gráfico mayor que ella, la presiona para que contenga su energía creativa y siente la cabeza. Una noche se cuela en una fiesta y conoce al joven y encantador Eivind. Tardará poco en romper con Aksel y embarcarse en una nueva relación con la esperanza de que su vida adquiera una nueva perspectiva. Sin embargo, tendrá que darse cuenta de que ya es demasiado tarde para ciertas opciones vitales.",
+      "year": 2021,
+      "poster": "https://image.tmdb.org/t/p/w342/hTMRZV2kRhUlbKCph1Azd59vc3P.jpg",
       "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/nAnztzzsijB1CvAcFZATsTTP3tr.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/rj5qQBseQ3ms5t0imLVJdQOuqOa.png"
+      "backdrop": "https://image.tmdb.org/t/p/original/6ClAtQvmO2NGCeIjOJAiXv9KCMz.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/jK92jp29EJGZeAiFP1caIcD8jux.png"
+    },
+    {
+      "id": "tmdb:239",
+      "type": "movie",
+      "name": "Con faldas y a lo loco",
+      "ids": {
+        "tmdb": 239
+      },
+      "overview": "Época de la Ley Seca (1920-1933). Joe y Jerry son dos músicos del montón que se ven obligados a huir después de ser testigos de un ajuste de cuentas entre dos bandas rivales. Como no encuentran trabajo y la mafia los persigue, deciden vestirse de mujeres y tocar en una orquesta femenina. Joe para conquistar a Sugar Kane, la cantante del grupo, finge ser un magnate impotente; mientras tanto, Jerry es cortejado por un millonario que quiere casarse con él.",
+      "year": 1959,
+      "poster": "https://image.tmdb.org/t/p/w342/y2DPBWFMiwVJeBq0vBX9Um8AqOE.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/bBaX79d2cEiZpqeHtOONEogPkmo.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/mVHcX1vWs9CpOplalsLINigCexF.png"
+    },
+    {
+      "id": "tmdb:9567",
+      "type": "movie",
+      "name": "Lágrimas del sol",
+      "ids": {
+        "tmdb": 9567
+      },
+      "overview": "Un equipo liderado por un veterano oficial de la unidad especial SEAL, el teniente Waters, se adentra en el corazón de África con la misión de rescatar a la Dra. Lena Kendrick, una bella doctora de nacionalidad americana en la zona conflictiva. Pero cuando la encuentran, ella se niega a abandonar a los refugiados, pidiendo a Waters que les escolte por la peligrosa jungla nigeriana. El oficial se verá en el conflicto de elegir entre seguir las órdenes recibidas o los dictados de su propia conciencia.",
+      "year": 2003,
+      "poster": "https://image.tmdb.org/t/p/w342/h4r3AwNkYdrDYZeM8gG9zheiW7r.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/gG6sSZXzxYHGoLeR0Y3daZBUHzU.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/8TZT5jlEGBwzQN4gF2w9rqtz0h7.png"
     },
     {
       "id": "tmdb:10911",
@@ -617,6 +561,104 @@
       "logo": "https://image.tmdb.org/t/p/w500/jcxiTsTwZvy4Mw7n6WGkblKOhtM.png"
     },
     {
+      "id": "tmdb:12556",
+      "type": "movie",
+      "name": "Los fantasmas de mis exnovias",
+      "ids": {
+        "tmdb": 12556
+      },
+      "overview": "Connor Mead (Matthew McConaughey) es un conocido fotógrafo soltero, amante de la libertad e independencia, que es acosado por el fantasma de una novia del pasado en la boda de un hermano menor suyo.",
+      "year": 2009,
+      "poster": "https://image.tmdb.org/t/p/w342/qNsZv9ftfjsrymRalyjk9EWeHCC.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/9vim3uZpVQdccZ8ZAKqiltnEzvC.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/xFMfEaF7MUl0WFWiS96Q5PEd8zE.png"
+    },
+    {
+      "id": "tmdb:186",
+      "type": "movie",
+      "name": "El caso Slevin",
+      "ids": {
+        "tmdb": 186
+      },
+      "overview": "A Slevin la vida no le ha ido nada bien. Su casa acaba de ser declarada en ruinas y ha sorprendido a su novia en la cama con otro. En un intento por perder de vista Los Ángeles durante un tiempo, se marcha a vivir a Nueva York al apartamento de su amigo Nick Fisher. Pero dos de los peores gángsteres de la ciudad, El Rabino y El Jefe, antiguos socios y ahora enemigos irreconciliables, se cruzarán en su vida cuando uno de ellos pretenda vengar la muerte de su hijo asesinando al primogénito del otro. La idea para no desencadenar una guerra de bandas: buscar a un jugador que le deba mucho dinero al Jefe y obligarle a matar al hijo del Rabino.",
+      "year": 2006,
+      "poster": "https://image.tmdb.org/t/p/w342/5ICk0EIBl3GDOfc3Lp2ufqmnp0F.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/udwHV2f9TmrgstbtG1G1QlxFpzQ.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/stpkePEFnDqiL2CX9198HMwL6EU.png"
+    },
+    {
+      "id": "tmdb:838240",
+      "type": "movie",
+      "name": "Robot Dreams",
+      "ids": {
+        "tmdb": 838240
+      },
+      "overview": "DOG es un perro solitario que vive en Manhattan. Un día decide construirse un robot, un amigo. Su amistad crece, hasta hacerse inseparables, al ritmo del Nueva York de los ochenta. Una noche de verano, Dog con gran pena, se ve obligado a abandonar a ROBOT en la playa. ¿Volverán a encontrarse?",
+      "year": 2023,
+      "poster": "https://image.tmdb.org/t/p/w342/qLtK6DFeuJNuB3THGVDklirhQ8u.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/hToHhWadTK1E8Kd5RJhAD892E1.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/5Dz3zQ61k47hTEqG7VrvCT8KxF0.png"
+    },
+    {
+      "id": "tmdb:5375",
+      "type": "movie",
+      "name": "Fred Claus, el hermano gamberro de Santa Claus",
+      "ids": {
+        "tmdb": 5375
+      },
+      "overview": "Al Polo Norte, donde vive Santa Claus (Paul Giamatti), regresa la oveja negra de la familia: Fred Claus (Vince Vaughn), el hermano resentido y fracasado de Santa...",
+      "year": 2007,
+      "poster": "https://image.tmdb.org/t/p/w342/ipkhAexxfaTXEInrNzlhIeuel8p.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/ykWI4eHq5lHJFaRQExHqb1RO0FB.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/mkO1qAbBOb0QR83O85JMkaYxoXi.png"
+    },
+    {
+      "id": "tmdb:980026",
+      "type": "movie",
+      "name": "La tierra prometida",
+      "ids": {
+        "tmdb": 980026
+      },
+      "overview": "En 1755, el empobrecido capitán Ludvig Kahlen se dispone a conquistar los duros e inhóspitos páramos daneses con un objetivo aparentemente imposible: crear una colonia en nombre del rey. A cambio, recibirá un nombre real que anhela con desesperación. Sin embargo, el único gobernante de la zona, el despiadado Frederik de Schinkel, cree arrogantemente que esa tierra le pertenece. Cuando de Schinkel se percata de que su criada Ann Barbara y su servil marido han escapado para refugiarse con Kahlen, el privilegiado y rencoroso gobernante jura venganza y promete hacer todo lo que esté a su alcance para ahuyentar al capitán. Pero Kahlen no se deja intimidar y emprende una batalla tan desigual que pondrá en riesgo no solo su vida, sino también a la familia de personas marginadas que se ha formado a su alrededor.",
+      "year": 2023,
+      "poster": "https://image.tmdb.org/t/p/w342/nEpXUsaUOzReUV2SWOWQuTFY5G4.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/tvdsNCbxZF8HZzE9MNkKmetr38d.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/gGS7xQSphGbL8BlYRktMGeWqiSP.png"
+    },
+    {
+      "id": "tmdb:389015",
+      "type": "movie",
+      "name": "Yo, Tonya",
+      "ids": {
+        "tmdb": 389015
+      },
+      "overview": "Tonya Harding fue la primera mujer estadounidense en completar un salto de triple axel en competición en patinaje sobre hielo en 1991. Pero el éxito en el hielo no siempre estuvo acompañado de felicidad en su vida personal.",
+      "year": 2017,
+      "poster": "https://image.tmdb.org/t/p/w342/aVWX0t95Igd8kKC3ejmtHCy1vX6.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/fpalPtlxvinDWwrTtXhu4U7kBuf.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/jKS1ZpZNgXcnE5PTDgkSKcA7yiC.png"
+    },
+    {
+      "id": "tmdb:969492",
+      "type": "movie",
+      "name": "Misión hostil",
+      "ids": {
+        "tmdb": 969492
+      },
+      "overview": "Kinney, un controlador de apoyo aéreo con poca experiencia, se incorpora a un equipo Delta Force en una misión en Filipinas. Cuando el equipo queda atrapado sin armas, las oportunidades de sobrevivir dependen de la habilidad de Reaper, un piloto de drones de las Fuerzas Aéreas.",
+      "year": 2024,
+      "poster": "https://image.tmdb.org/t/p/w342/pRPI8pl9YOrHoDMCr1VLGgEk5PE.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/4zI9Wga7u3GehLmHPH0QrgSeSaL.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/fJqQ7V8WEpwO7piCsKAz2qbfeRb.png"
+    },
+    {
       "id": "tmdb:517814",
       "type": "movie",
       "name": "Cafarnaúm",
@@ -631,32 +673,18 @@
       "logo": "https://image.tmdb.org/t/p/w500/xn0XRWoOojN3kyAxozPdp7haX7R.png"
     },
     {
-      "id": "tmdb:5919",
+      "id": "tmdb:7305",
       "type": "movie",
-      "name": "El coloso en llamas",
+      "name": "¡Viven!",
       "ids": {
-        "tmdb": 5919
+        "tmdb": 7305
       },
-      "overview": "La noche en que se inaugura un gigantesco rascacielos de 138 plantas en la ciudad de San Francisco y se celebra una fiesta a la que acude un amplio grupo de personas, que incluye a las autoridades locales y a las principales personalidades de la ciudad, un cortocircuito en el piso 81 genera un terrible incendio que termina en tragedia.",
-      "year": 1974,
-      "poster": "https://image.tmdb.org/t/p/w342/7ktKwJnZp87FjT23CEpAC7y8h7o.jpg",
+      "overview": "Basada en una historia real, \"Alive\" narra la terrible experiencia de un grupo de jugadores del equipo nacional de rugby de Uruguay cuyo avión se estrelló en medio de los Andes en octubre de 1972. Aislados completamente, los días pasaban sin que nadie viniera a rescatarles, por lo que se vieron obligados a recurrir al canibalismo, comiéndose la carne de los compañeros fallecidos, mientras los más fuertes preparaban un viaje desesperado a través de las montañas.",
+      "year": 1993,
+      "poster": "https://image.tmdb.org/t/p/w342/6LwajIX2afh4N5dklu6Z5azaH3Y.jpg",
       "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/wqnUB3hFUhC26jO5ltLCMUxsLEh.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/vp8paxvRMFxbwKtnHJje1gJWt5.png"
-    },
-    {
-      "id": "tmdb:132363",
-      "type": "movie",
-      "name": "El mayordomo",
-      "ids": {
-        "tmdb": 132363
-      },
-      "overview": "Cuenta la verdadera historia de Eugene Allen, un empleado de color de la Casa Blanca que sirvió a ocho familias de presidentes del gobierno estadounidense, a lo largo de tres décadas.",
-      "year": 2013,
-      "poster": "https://image.tmdb.org/t/p/w342/5kQosoZJ7R5MgG5hEgnKvageoJW.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/s6Oi2ymYkWT2PgbQnZFXHoWgJTC.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/youQhcB5cXUQ87nHa1jcyged9D2.png"
+      "backdrop": "https://image.tmdb.org/t/p/original/mL5CWt3Yd4mKqhN0ldnibRNYOIb.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/dAlsCkBXqUCvOVgVJoEt4DiEwh6.png"
     },
     {
       "id": "tmdb:3114",
@@ -671,34 +699,6 @@
       "posterShape": "poster",
       "backdrop": "https://image.tmdb.org/t/p/original/2YT3tfadc7OLL2Ubipd2tN9IvWa.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/19cmfhyJca0WMv7sDRObpjA7r4r.png"
-    },
-    {
-      "id": "tmdb:975",
-      "type": "movie",
-      "name": "Senderos de gloria",
-      "ids": {
-        "tmdb": 975
-      },
-      "overview": "Primera Guerra Mundial (1914-1918). En 1916, en Francia, el general Boulard ordena la conquista de una inexpugnable posición alemana y encarga esa misión al ambicioso general Mireau. El encargado de dirigir el ataque será el coronel Dax. La toma de la colina resulta un infierno, y el regimiento emprende la retirada hacia las trincheras. El alto mando militar, irritado por la derrota, decide imponer al regimiento un terrible castigo que sirva de ejemplo a los demás soldados.",
-      "year": 1957,
-      "poster": "https://image.tmdb.org/t/p/w342/vz8J8nTbF5JP7PQK4VNVsO8rzCy.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/clzms0KmqM5xHIUiOR6ZwL6VVp0.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/mhDRJuAwLe77aDpsJcKMQLm32a2.png"
-    },
-    {
-      "id": "tmdb:7305",
-      "type": "movie",
-      "name": "¡Viven!",
-      "ids": {
-        "tmdb": 7305
-      },
-      "overview": "Basada en una historia real, \"Alive\" narra la terrible experiencia de un grupo de jugadores del equipo nacional de rugby de Uruguay cuyo avión se estrelló en medio de los Andes en octubre de 1972. Aislados completamente, los días pasaban sin que nadie viniera a rescatarles, por lo que se vieron obligados a recurrir al canibalismo, comiéndose la carne de los compañeros fallecidos, mientras los más fuertes preparaban un viaje desesperado a través de las montañas.",
-      "year": 1993,
-      "poster": "https://image.tmdb.org/t/p/w342/6LwajIX2afh4N5dklu6Z5azaH3Y.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/mL5CWt3Yd4mKqhN0ldnibRNYOIb.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/dAlsCkBXqUCvOVgVJoEt4DiEwh6.png"
     }
   ]
 }
