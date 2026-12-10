@@ -1,20 +1,6 @@
 {
   "metas": [
     {
-      "id": "tmdb:1218925",
-      "type": "movie",
-      "name": "Chainsaw Man - La película: El arco de Reze",
-      "ids": {
-        "tmdb": 1218925
-      },
-      "overview": "Denji trabajaba como cazador de demonios para la yakuza, tratando de saldar la deuda que había heredado de sus padres, pero la yakuza lo traicionó y lo mató. Antes de perder el conocimiento, Pochita, el perro-demonio motosierra de Denji, hizo un trato con él y le salvó la vida. Así se fusionaron, creando al imparable Chainsaw Man. Ahora, en medio de una brutal guerra entre demonios, cazadores y enemigos secretos, una misteriosa chica llamada Reze irrumpe en su mundo y Denji se enfrenta a su batalla más mortífera, impulsado por el amor, en un mundo donde la supervivencia no conoce reglas.",
-      "year": 2025,
-      "poster": "https://image.tmdb.org/t/p/w342/fJdnp5OO2wh07tdy6noACNyaqMJ.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/6LUkE7igooDvbfe7zf4yHFoVOiK.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/rcOyflbOnjLLzhPNyKQSXB4CVKs.png"
-    },
-    {
       "id": "tmdb:372058",
       "type": "movie",
       "name": "Your name",
@@ -27,6 +13,20 @@
       "posterShape": "poster",
       "backdrop": "https://image.tmdb.org/t/p/original/iJ67ReC2q3a7qPyJ54XNsuxkkbG.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/j3cPRV8oivK8RGuv6qYKRc7CXTG.png"
+    },
+    {
+      "id": "tmdb:1218925",
+      "type": "movie",
+      "name": "Chainsaw Man - La película: El arco de Reze",
+      "ids": {
+        "tmdb": 1218925
+      },
+      "overview": "Denji trabajaba como cazador de demonios para la yakuza, tratando de saldar la deuda que había heredado de sus padres, pero la yakuza lo traicionó y lo mató. Antes de perder el conocimiento, Pochita, el perro-demonio motosierra de Denji, hizo un trato con él y le salvó la vida. Así se fusionaron, creando al imparable Chainsaw Man. Ahora, en medio de una brutal guerra entre demonios, cazadores y enemigos secretos, una misteriosa chica llamada Reze irrumpe en su mundo y Denji se enfrenta a su batalla más mortífera, impulsado por el amor, en un mundo donde la supervivencia no conoce reglas.",
+      "year": 2025,
+      "poster": "https://image.tmdb.org/t/p/w342/fJdnp5OO2wh07tdy6noACNyaqMJ.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/6LUkE7igooDvbfe7zf4yHFoVOiK.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/rcOyflbOnjLLzhPNyKQSXB4CVKs.png"
     },
     {
       "id": "tmdb:1311031",
@@ -99,32 +99,18 @@
       "logo": "https://image.tmdb.org/t/p/w500/wT45TqWKuy2EeAazTU3dMMSmEwi.png"
     },
     {
-      "id": "tmdb:610150",
+      "id": "tmdb:126963",
       "type": "movie",
-      "name": "Dragon Ball Super: Super Hero",
+      "name": "Dragon Ball Z: La Batalla de los Dioses",
       "ids": {
-        "tmdb": 610150
+        "tmdb": 126963
       },
-      "overview": "Son Goku destruyó en su momento al Ejército Red Ribbon. Ahora ciertos individuos que continuaron con su legado han creado los Androides definitivos: Gamma 1 y Gamma 2. Estos dos Androides dicen ser superhéroes y atacan a Piccolo y a Gohan… ¿Cuál es el objetivo del Ejército Red Ribbon? Ante el peligro inminente, ¡es la hora de tu despertar, superhéroe!",
-      "year": 2022,
-      "poster": "https://image.tmdb.org/t/p/w342/dZH9gp0XQnjzYRYMGSwateGIXlB.jpg",
+      "overview": "Varios años después de la batalla contra Majin Buu, una nueva crisis amenaza la Tierra. El Dios de la Destrucción, Bills, que mantiene el equilibrio en todo el universo, ha despertado de su larga siesta. Al oír los rumores de que un Saiyan ha derrotado a Freezer, Bills acude a su encuentro. Emocionado por encontrar a un enemigo tan fuerte después de tanto tiempo, Goku desafía al Dios de la Destrucción, pero se ve impotente ante su abrumador poder. Entonces, Bills se despide con estas inquietantes palabras: \"Espero que en la Tierra haya alguien que merezca la pena destruir\". ¿Serán capaces Goku, Vegeta, Gohan y los otros guerreros de la Tierra de detener este poder destructivo sin precedentes?",
+      "year": 2013,
+      "poster": "https://image.tmdb.org/t/p/w342/cIyPFIeSKNTiWU9Zny0c0IVPQRY.jpg",
       "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/xrpdStZbwhbhwZ5J9KCT6ak7blZ.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/qSavIEogeXsJgmrv6gDEjPT3qfW.png"
-    },
-    {
-      "id": "tmdb:1363974",
-      "type": "movie",
-      "name": "That Time I Got Reincarnated as a Slime. La película: Lágrimas del mar celeste",
-      "ids": {
-        "tmdb": 1363974
-      },
-      "overview": "Tras concluir la ceremonia inaugural de la Tempest, Rimuru y sus compañeros reciben una invitación de la Emperatriz Celestial Hermesia, de la gran nación élfica —la Dinastía Magi de Salion—, para visitar su isla privada de vacaciones. Mientras el grupo disfruta de sus breves vacaciones, aparece una mujer misteriosa llamada Yura. Un nuevo incidente se desarrolla con el mar azul infinito como telón de fondo.",
-      "year": 2026,
-      "poster": "https://image.tmdb.org/t/p/w342/5q1nyfdqhI1ezlCohQAnOTNumSc.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/2H7prtwvZQTrMKjSrVGQb25rGf7.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/hA4LJo1KCSjlfPScUIyHla5J6db.png"
+      "backdrop": "https://image.tmdb.org/t/p/original/gH0s9CXul3xQp3vfq0NAl2XBTva.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/maoVhtRBLMTAOJkacvEPYpRaf45.png"
     },
     {
       "id": "tmdb:1062807",
@@ -155,18 +141,32 @@
       "logo": "https://image.tmdb.org/t/p/w500/odSsbUhZtavQw7SAOfR7OQ1tu63.png"
     },
     {
-      "id": "tmdb:1159311",
+      "id": "tmdb:1363974",
       "type": "movie",
-      "name": "My Hero Academia: You're Next",
+      "name": "That Time I Got Reincarnated as a Slime. La película: Lágrimas del mar celeste",
       "ids": {
-        "tmdb": 1159311
+        "tmdb": 1363974
       },
-      "overview": "En una sociedad en la que héroes y villanos luchan continuamente en nombre de la paz y el caos, Deku, un estudiante de U.A. High School que aspira a ser el mejor héroe posible, se enfrenta al villano que imita al héroe al que admira desde hace tiempo. ¿Podrán Deku y el resto de la clase 1-A del instituto U.A. proteger el mundo acabando con Dark Might, el hombre que pretende ser el nuevo Símbolo de la Paz?",
-      "year": 2024,
-      "poster": "https://image.tmdb.org/t/p/w342/8yhktB00MJOO0bztN66SFaJJ7G4.jpg",
+      "overview": "Tras concluir la ceremonia inaugural de la Tempest, Rimuru y sus compañeros reciben una invitación de la Emperatriz Celestial Hermesia, de la gran nación élfica —la Dinastía Magi de Salion—, para visitar su isla privada de vacaciones. Mientras el grupo disfruta de sus breves vacaciones, aparece una mujer misteriosa llamada Yura. Un nuevo incidente se desarrolla con el mar azul infinito como telón de fondo.",
+      "year": 2026,
+      "poster": "https://image.tmdb.org/t/p/w342/5q1nyfdqhI1ezlCohQAnOTNumSc.jpg",
       "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/8b9KeFccoBVrP5StpT3ACqjK0XD.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/cCf1pAVXhKNXMgqp8sbZj36CEK5.png"
+      "backdrop": "https://image.tmdb.org/t/p/original/2H7prtwvZQTrMKjSrVGQb25rGf7.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/hA4LJo1KCSjlfPScUIyHla5J6db.png"
+    },
+    {
+      "id": "tmdb:610150",
+      "type": "movie",
+      "name": "Dragon Ball Super: Super Hero",
+      "ids": {
+        "tmdb": 610150
+      },
+      "overview": "Son Goku destruyó en su momento al Ejército Red Ribbon. Ahora ciertos individuos que continuaron con su legado han creado los Androides definitivos: Gamma 1 y Gamma 2. Estos dos Androides dicen ser superhéroes y atacan a Piccolo y a Gohan… ¿Cuál es el objetivo del Ejército Red Ribbon? Ante el peligro inminente, ¡es la hora de tu despertar, superhéroe!",
+      "year": 2022,
+      "poster": "https://image.tmdb.org/t/p/w342/dZH9gp0XQnjzYRYMGSwateGIXlB.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/xrpdStZbwhbhwZ5J9KCT6ak7blZ.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/qSavIEogeXsJgmrv6gDEjPT3qfW.png"
     },
     {
       "id": "tmdb:303857",
@@ -181,6 +181,20 @@
       "posterShape": "poster",
       "backdrop": "https://image.tmdb.org/t/p/original/qQjTKfO7kSiKc8qva6YgqeOjq8a.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/yU0KVcu65POAuL344uz4SgNAmcu.png"
+    },
+    {
+      "id": "tmdb:1159311",
+      "type": "movie",
+      "name": "My Hero Academia: You're Next",
+      "ids": {
+        "tmdb": 1159311
+      },
+      "overview": "En una sociedad en la que héroes y villanos luchan continuamente en nombre de la paz y el caos, Deku, un estudiante de U.A. High School que aspira a ser el mejor héroe posible, se enfrenta al villano que imita al héroe al que admira desde hace tiempo. ¿Podrán Deku y el resto de la clase 1-A del instituto U.A. proteger el mundo acabando con Dark Might, el hombre que pretende ser el nuevo Símbolo de la Paz?",
+      "year": 2024,
+      "poster": "https://image.tmdb.org/t/p/w342/8yhktB00MJOO0bztN66SFaJJ7G4.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/8b9KeFccoBVrP5StpT3ACqjK0XD.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/cCf1pAVXhKNXMgqp8sbZj36CEK5.png"
     },
     {
       "id": "tmdb:829920",
@@ -225,20 +239,6 @@
       "logo": "https://image.tmdb.org/t/p/w500/85D1ge6gqe7Z1K74748IIg6hmNC.png"
     },
     {
-      "id": "tmdb:1359607",
-      "type": "movie",
-      "name": "Kobayashi-san Chi no Maid Dragon: Samishigariya no Ryuu",
-      "ids": {
-        "tmdb": 1359607
-      },
-      "overview": "La vida pacífica de la señorita Kobayashi, Tohru, Kanna e Iruru se ve truncada cuando el padre de Kanna, Kamun Kamui, líder de las Fuerzas del Caos, llega y la obliga a regresar al Mundo Dragón para enmendar un error del pasado. Con una guerra inminente entre el Caos y la Armonía, Kanna debe encontrar la forma de unir ambos mundos, pero se debate entre su lealtad a sus amigos y las exigencias de su padre. La señorita Kobayashi, sin embargo, se niega a dejarla ir e intenta reparar el vínculo roto entre Kanna y Kamui. Mientras los dragones se enfrentan, Iruru descubre una fuerza oculta que manipula la guerra. ¿Podrán detenerla antes de que consuma ambos mundos?",
-      "year": 2025,
-      "poster": "https://image.tmdb.org/t/p/w342/3JFCxQpsBppFADWQ3WcykwH14YG.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/opnSfeQZs4V0mWXfhBgnY3XH5NU.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/39oXkqOlBjTseG36Q0DooJv81Qh.png"
-    },
-    {
       "id": "tmdb:553835",
       "type": "movie",
       "name": "DanMachi: La flecha de Orión",
@@ -253,18 +253,18 @@
       "logo": "https://image.tmdb.org/t/p/w500/3Sd3NZ8Z27dKCReKP9Ahe4B7SWd.png"
     },
     {
-      "id": "tmdb:1012652",
+      "id": "tmdb:1359607",
       "type": "movie",
-      "name": "Psycho-Pass: Providence",
+      "name": "Kobayashi-san Chi no Maid Dragon: Samishigariya no Ryuu",
       "ids": {
-        "tmdb": 1012652
+        "tmdb": 1359607
       },
-      "overview": "Enero de 2118. La inspectora jefe del Departamento de Investigación Criminal, Akane Tsunemori, recibe un informe sobre un incidente en un navío extranjero: se ha hallado el cadáver de la profesora Milicia Stronskaya. Al reunirse con Shinya Kogami, un antiguo fugitivo del Departamento de Investigación Criminal, Akane se enfrenta a un caso que no tarda en superar sus expectativas. Los Papeles de Stronskaya podrían revelar una verdad que haría tambalearse al gobierno japonés, e incluso al Sistema Sibyl, hasta sus cimientos.",
-      "year": 2023,
-      "poster": "https://image.tmdb.org/t/p/w342/m6T9dPpm8P8jqHIHEnEnKYXlPbW.jpg",
+      "overview": "La vida pacífica de la señorita Kobayashi, Tohru, Kanna e Iruru se ve truncada cuando el padre de Kanna, Kamun Kamui, líder de las Fuerzas del Caos, llega y la obliga a regresar al Mundo Dragón para enmendar un error del pasado. Con una guerra inminente entre el Caos y la Armonía, Kanna debe encontrar la forma de unir ambos mundos, pero se debate entre su lealtad a sus amigos y las exigencias de su padre. La señorita Kobayashi, sin embargo, se niega a dejarla ir e intenta reparar el vínculo roto entre Kanna y Kamui. Mientras los dragones se enfrentan, Iruru descubre una fuerza oculta que manipula la guerra. ¿Podrán detenerla antes de que consuma ambos mundos?",
+      "year": 2025,
+      "poster": "https://image.tmdb.org/t/p/w342/3JFCxQpsBppFADWQ3WcykwH14YG.jpg",
       "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/wtg0EVNc8iNorLpCvHmV7dWMS3L.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/ifXJie0ARrBG2eghbRpMqOtk9d.png"
+      "backdrop": "https://image.tmdb.org/t/p/original/opnSfeQZs4V0mWXfhBgnY3XH5NU.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/39oXkqOlBjTseG36Q0DooJv81Qh.png"
     },
     {
       "id": "tmdb:16157",
@@ -281,6 +281,20 @@
       "logo": "https://image.tmdb.org/t/p/w500/n5LOcYdDLSRDQSr9PosZCuM5XDx.png"
     },
     {
+      "id": "tmdb:553837",
+      "type": "movie",
+      "name": "Code Geass: Fukkatsu no Lelouch",
+      "ids": {
+        "tmdb": 553837
+      },
+      "overview": "Desde la desaparición del emperador más malvado de Britannia, hace un año, el mundo ha disfrutado de una paz sin precedentes bajo la dirección de la Unión Federativa de Naciones. Sin embargo, esta calma se termina abruptamente cuando los militantes armados secuestran a la ex princesa Nunnally vi Britannia y Suzaku Kururugi, el asesor principal de los Caballeros Negros, lo que desencadena una crisis internacional. El poderoso y poco confiable Reino de Zilkhstan es acusado de orquestar su captura. Para investigar a fondo los hechos, las autoridades mundiales envían a Kallen Stadtfeld y sus asociados en una operación encubierta al país.  Allí, se encuentran con la bruja inmortal C.C., quien se encuentra en una misión para completar la resurrección del hombre responsable de la mayor revolución de la historia: una leyenda que se levantará, tomará el mando y buscará salvar al mundo del peligro una vez más.",
+      "year": 2019,
+      "poster": "https://image.tmdb.org/t/p/w342/ejjhBE1u38jVRqBK2J7XAGSFemT.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/yxujZFklgwLeI0VrafR70OhW5bf.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/3AWDtC05efiKdvCJM6XGlMnsMOd.png"
+    },
+    {
       "id": "tmdb:642121",
       "type": "movie",
       "name": "Un extraño a la orilla del mar",
@@ -295,18 +309,32 @@
       "logo": "https://image.tmdb.org/t/p/w500/mukpoeEqTDLbsAbX3AI1LV4r5kZ.png"
     },
     {
-      "id": "tmdb:553837",
+      "id": "tmdb:1012652",
       "type": "movie",
-      "name": "Code Geass: Fukkatsu no Lelouch",
+      "name": "Psycho-Pass: Providence",
       "ids": {
-        "tmdb": 553837
+        "tmdb": 1012652
       },
-      "overview": "Desde la desaparición del emperador más malvado de Britannia, hace un año, el mundo ha disfrutado de una paz sin precedentes bajo la dirección de la Unión Federativa de Naciones. Sin embargo, esta calma se termina abruptamente cuando los militantes armados secuestran a la ex princesa Nunnally vi Britannia y Suzaku Kururugi, el asesor principal de los Caballeros Negros, lo que desencadena una crisis internacional. El poderoso y poco confiable Reino de Zilkhstan es acusado de orquestar su captura. Para investigar a fondo los hechos, las autoridades mundiales envían a Kallen Stadtfeld y sus asociados en una operación encubierta al país.  Allí, se encuentran con la bruja inmortal C.C., quien se encuentra en una misión para completar la resurrección del hombre responsable de la mayor revolución de la historia: una leyenda que se levantará, tomará el mando y buscará salvar al mundo del peligro una vez más.",
-      "year": 2019,
-      "poster": "https://image.tmdb.org/t/p/w342/ejjhBE1u38jVRqBK2J7XAGSFemT.jpg",
+      "overview": "Enero de 2118. La inspectora jefe del Departamento de Investigación Criminal, Akane Tsunemori, recibe un informe sobre un incidente en un navío extranjero: se ha hallado el cadáver de la profesora Milicia Stronskaya. Al reunirse con Shinya Kogami, un antiguo fugitivo del Departamento de Investigación Criminal, Akane se enfrenta a un caso que no tarda en superar sus expectativas. Los Papeles de Stronskaya podrían revelar una verdad que haría tambalearse al gobierno japonés, e incluso al Sistema Sibyl, hasta sus cimientos.",
+      "year": 2023,
+      "poster": "https://image.tmdb.org/t/p/w342/m6T9dPpm8P8jqHIHEnEnKYXlPbW.jpg",
       "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/yxujZFklgwLeI0VrafR70OhW5bf.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/3AWDtC05efiKdvCJM6XGlMnsMOd.png"
+      "backdrop": "https://image.tmdb.org/t/p/original/wtg0EVNc8iNorLpCvHmV7dWMS3L.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/ifXJie0ARrBG2eghbRpMqOtk9d.png"
+    },
+    {
+      "id": "tmdb:44734",
+      "type": "movie",
+      "name": "Higashi no Eden: Gekijouban II Paradise Lost",
+      "ids": {
+        "tmdb": 44734
+      },
+      "overview": "Accused of terrorism and feeling the heat, Saki's high-tech crew is in the crosshairs. Meanwhile, the shroud of mystery covering Takizawa is lifted as he and his fellow Selecao make their final moves. Every game must come to an end. For those playing Mr. Outside's twisted game of conspiracy thrills, the end comes now.",
+      "year": 2010,
+      "poster": "https://image.tmdb.org/t/p/w342/aH7cEbHQTsosx6H5bgpueQHOB8I.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/sS161jRwEBCzykkkXw3C0e4Jbla.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/je2C1e00yOKNsJgblIy11RyAJHC.png"
     },
     {
       "id": "tmdb:483455",
@@ -323,46 +351,18 @@
       "logo": "https://image.tmdb.org/t/p/w500/yARTI9WYs8NF9dr2j8iGEl9KbTS.png"
     },
     {
-      "id": "tmdb:22914",
+      "id": "tmdb:296917",
       "type": "movie",
-      "name": "Mobile Suit Gundam Wing ENDLESS WALTZ",
+      "name": "Psycho-Pass: La película",
       "ids": {
-        "tmdb": 22914
+        "tmdb": 296917
       },
-      "overview": "En el clímax de las Guerras Eva, el 24 de diciembre del año AC 195, los ejércitos de la Nación Mundial y el Colmillo Blanco se enfrentaron en una feroz batalla. El líder de la Nación Mundial, Treize Khushrenada, fue asesinado, el líder del Colmillo Blanco, Zechs Merquise, desapareció y la Tierra fue salvada de la destrucción por la intervención de los cinco pilotos de Gundam. Habiendo presenciado las consecuencias de la guerra y el odio, la gente de la Tierra y las colonias espaciales dejaron de lado sus diferencias y juntos fundaron un nuevo gobierno mundial.",
-      "year": 1998,
-      "poster": "https://image.tmdb.org/t/p/w342/wNVpjV0wDSk6LaqUBdMQk4HxkYT.jpg",
+      "overview": "Es el año 2116 y el gobierno japonés ha comenzado a exportar los droides no tripulados y el concepto de Sistema Sibyl a los países que lo requieran y así es como se ha extendido mundialmente el sistema. La unión de países del sudeste de Asia (SEAUn) ha introducido recientemente el Sistema Sibyl y se encuentra en fase experimental y es gracias a ello que la ciudad artificial construida sobre el agua Shambala Float disfruta de días de paz y tranquilidad. Sin embargo, desde SEAUn llegan terroristas a Japón que consiguen birlar el Sistema Sibyl y lanzar una ofensiva al gobierno central. Es entonces cuando la sombra de cierto hombre aparecerá y Akane viajará hasta Shambala Float para descubrir la verdad detrás de la justicia que mueven estos hechos.",
+      "year": 2015,
+      "poster": "https://image.tmdb.org/t/p/w342/rf3aOQwmCs1xTgp2vem5ZQeh4NU.jpg",
       "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/fmeVwOLo9jTvWe0faQPAN9TQ39O.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/iuoNm58qZoJrQnUxyC53TX08hsR.png"
-    },
-    {
-      "id": "tmdb:36865",
-      "type": "movie",
-      "name": "La desaparición de Haruhi Suzumiya",
-      "ids": {
-        "tmdb": 36865
-      },
-      "overview": "La historia toma lugar entre el 16 y el 24 de diciembre, un mes después del festival cultural. Acercándose las vacaciones de invierno, la Brigada SOS, liderada por Haruhi Suzumiya, planea hacer una fiesta de nabe para Navidad. Sin embargo, el 18 de diciembre, Kyon llega al instituto para descubrir que todo ha cambiado. Haruhi y Itsuki Koizumi han desaparecido, Yuki Nagato es una estudiante normal con sentimientos, Ryoko Asakura, quién había sido eliminada por Yuki, también es una estudiante normal y Mikuru Asahina no le reconoce. La única pista que tiene es un marcapáginas que le dejó Yuki, que lleva a Kyon en un viaje a través del tiempo relacionado con la historia del episodio «Rapsodia de una Hoja de Bambú», intentando resolver el misterio y restaurar su línea temporal.",
-      "year": 2010,
-      "poster": "https://image.tmdb.org/t/p/w342/tEPcSwoXCKGNC6fwYiEfC7xj2Sw.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/9PRf7hedCISfokQKE9I6mXWAuI7.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/qlljFWhukyavy4myGro8YEQndpi.png"
-    },
-    {
-      "id": "tmdb:566466",
-      "type": "movie",
-      "name": "Yuru Camp△ Movie",
-      "ids": {
-        "tmdb": 566466
-      },
-      "overview": "El evento Yuru Camp △ Secret Society Blanket Enrollment Briefing anunció una película de anime de la serie.",
-      "year": 2022,
-      "poster": "https://image.tmdb.org/t/p/w342/azp9BHalGiCJ72mgcoM6rQFn6qL.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/wufhm2DFGyytTYu8TxMivf0vUHQ.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/s4rlKIbPvDbiX3WVHYnx6heAVvN.png"
+      "backdrop": "https://image.tmdb.org/t/p/original/ZofA7NdunuGOa5ltJh3oQtwu91.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/nNoN1vNjUtnl39ShCYmNhGTH2Ye.png"
     },
     {
       "id": "tmdb:1117609",
@@ -379,116 +379,32 @@
       "logo": "https://image.tmdb.org/t/p/w500/tFQOLpygMXpSoK5kqgQWxBkKr3S.png"
     },
     {
-      "id": "tmdb:477776",
+      "id": "tmdb:36865",
       "type": "movie",
-      "name": "Code Geass: Lelouch of the Rebellion I — Initiation",
+      "name": "La desaparición de Haruhi Suzumiya",
       "ids": {
-        "tmdb": 477776
+        "tmdb": 36865
       },
-      "overview": "El mundo está en guerra. Lelouch Lamperouge, un príncipe exiliado, conoce a una chica misteriosa llamada C.C., que le otorga un gran poder. Gracias a esta habilidad, Lelouch puede hacer que cualquiera haga lo que él quiera. Pero el poder de Geass: ¿es una bendición… o una maldición?",
-      "year": 2017,
-      "poster": "https://image.tmdb.org/t/p/w342/lRfTNdwfcXnECZXeZswMOSV3q36.jpg",
+      "overview": "La historia toma lugar entre el 16 y el 24 de diciembre, un mes después del festival cultural. Acercándose las vacaciones de invierno, la Brigada SOS, liderada por Haruhi Suzumiya, planea hacer una fiesta de nabe para Navidad. Sin embargo, el 18 de diciembre, Kyon llega al instituto para descubrir que todo ha cambiado. Haruhi y Itsuki Koizumi han desaparecido, Yuki Nagato es una estudiante normal con sentimientos, Ryoko Asakura, quién había sido eliminada por Yuki, también es una estudiante normal y Mikuru Asahina no le reconoce. La única pista que tiene es un marcapáginas que le dejó Yuki, que lleva a Kyon en un viaje a través del tiempo relacionado con la historia del episodio «Rapsodia de una Hoja de Bambú», intentando resolver el misterio y restaurar su línea temporal.",
+      "year": 2010,
+      "poster": "https://image.tmdb.org/t/p/w342/tEPcSwoXCKGNC6fwYiEfC7xj2Sw.jpg",
       "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/iQWtqiao7pGOlOr6ubzDvamhTTp.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/h2VRaJEyuhOYLrwotBvuEIPRSz.png"
+      "backdrop": "https://image.tmdb.org/t/p/original/9PRf7hedCISfokQKE9I6mXWAuI7.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/qlljFWhukyavy4myGro8YEQndpi.png"
     },
     {
-      "id": "tmdb:997086",
+      "id": "tmdb:37048",
       "type": "movie",
-      "name": "My Next Life as a Villainess: All Routes Lead to Doom! The Movie",
+      "name": "Mobile Suit Gundam 00 the Movie: Awakening of the Trailblazer",
       "ids": {
-        "tmdb": 997086
+        "tmdb": 37048
       },
-      "overview": "Catarina Claes es la hija del duque en un reino de fantasía. Después de caerse y golpearse la cabeza, Catarina recordó recuerdos de su vida anterior y se dio cuenta de que su vida actual es la de la villana de un juego romántico. Catarina entra en pánico al recordar que al final del juego, le sobrevendrá un destino terrible.",
-      "year": 2023,
-      "poster": "https://image.tmdb.org/t/p/w342/nBirCFcv4T0WMLo5pXRAplH9PDP.jpg",
+      "overview": "Es el año 2314 D. C. Han pasado dos años desde la derrota a la despiadada A-LAWS, y el nuevo gobierno de la Federación de la esfera terrestre ha buscado la paz mediante el establecimiento de un mundo libre de armas. Sin embargo, una nave olvidada que fue enviada a Júpiter hace 130 años de alguna manera vuelve a la Tierra, aparentemente sin signos de vida a bordo, sin embargo trae consigo una nueva y peligrosa amenaza alienígena, las formas de vida de metal cambia formas Extraterrestrial Livingmetal Shapeshifter (ELS), que comienzan a asimilar la tecnología de la Tierra y sus habitantes. Ahora, con la humanidad en peligro de la destrucción total, Celestial Being hace su retorno a defender a la tierra en contra de la invasión de los ELS extraterrestre en lo que parece será la última batalla.",
+      "year": 2010,
+      "poster": "https://image.tmdb.org/t/p/w342/pGfKtbinKYzsfwVVTF628nQtVL8.jpg",
       "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/bIxyBlLSC4GUhMng1qq3UxUMvSu.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/h3HPKQBmNqyV0diMl7hm64oAmDX.png"
-    },
-    {
-      "id": "tmdb:883768",
-      "type": "movie",
-      "name": "Mobile Suit Gundam: Cucuruz Doan's Island",
-      "ids": {
-        "tmdb": 883768
-      },
-      "overview": "Después de que una misión encubierta sale mal, el piloto de Mobile Suit Amuro Ray y sus camaradas quedan varados en una isla remota. El batallón fue enviado a una tierra llamada Isla Sin Retorno para eliminar las fuerzas enemigas, solo para encontrar un grupo de niños y un ataque de mecha enemigo. Ahora Amuro debe encontrar una manera para que todos escapen de esta tierra misteriosa, no sin antes conocer a un hombre extraño: Cucuruz Doan.",
-      "year": 2022,
-      "poster": "https://image.tmdb.org/t/p/w342/gFkTBs9bTJgdJiiFF3891TZZqVt.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/sRUKTGQngY3XAJ0nxjvCO030Kby.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/qY33NOTlIJlEmdqAVKn9A33jEkD.png"
-    },
-    {
-      "id": "tmdb:915403",
-      "type": "movie",
-      "name": "Gridman Universe",
-      "ids": {
-        "tmdb": 915403
-      },
-      "overview": "Ha pasado un año desde los acontecimientos de SSSS.Gridman. El mundo está en paz y nadie, excepto Rikka y Utsumi, recuerda al kaiju, Gridman o Akane Shinjou. Esto incluye a Yuuta, quien a pesar de ser el anfitrión de Gridman, no recuerda los momentos más importantes de su vida. Entonces, cuando aparece un nuevo Kaiju, aprovecha la oportunidad para demostrarse a sí mismo que él también puede ser el héroe fusionándose con Gridman una vez más.",
-      "year": 2023,
-      "poster": "https://image.tmdb.org/t/p/w342/6CnD7zRPMpZLxnKygUUjt4Bbiov.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/1BZvtnbooO0AzKhUm7cn2AhHVIV.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/t6Bsdxp8cUF4t8PacOPyQfhQwFC.png"
-    },
-    {
-      "id": "tmdb:296917",
-      "type": "movie",
-      "name": "Psycho-Pass: La película",
-      "ids": {
-        "tmdb": 296917
-      },
-      "overview": "Es el año 2116 y el gobierno japonés ha comenzado a exportar los droides no tripulados y el concepto de Sistema Sibyl a los países que lo requieran y así es como se ha extendido mundialmente el sistema. La unión de países del sudeste de Asia (SEAUn) ha introducido recientemente el Sistema Sibyl y se encuentra en fase experimental y es gracias a ello que la ciudad artificial construida sobre el agua Shambala Float disfruta de días de paz y tranquilidad. Sin embargo, desde SEAUn llegan terroristas a Japón que consiguen birlar el Sistema Sibyl y lanzar una ofensiva al gobierno central. Es entonces cuando la sombra de cierto hombre aparecerá y Akane viajará hasta Shambala Float para descubrir la verdad detrás de la justicia que mueven estos hechos.",
-      "year": 2015,
-      "poster": "https://image.tmdb.org/t/p/w342/rf3aOQwmCs1xTgp2vem5ZQeh4NU.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/ZofA7NdunuGOa5ltJh3oQtwu91.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/nNoN1vNjUtnl39ShCYmNhGTH2Ye.png"
-    },
-    {
-      "id": "tmdb:913612",
-      "type": "movie",
-      "name": "Isekai Quartet, La Película: Otro Mundo",
-      "ids": {
-        "tmdb": 913612
-      },
-      "overview": "Todos los peculiares estudiantes han viajado nuevamente, ¡a otro mundo! Y es un mundo repleto de gólems que los atacan y que en apariencia está vacío, pero... no del todo. Allí descubrirán ciertos misterios y tendrán que buscar el modo de volver a su mundo original... o a la escuela, ¡a cualquier sitio menos donde están ahora!",
-      "year": 2022,
-      "poster": "https://image.tmdb.org/t/p/w342/vjRv4NquJsCMfBWkf7eAQIQoaLD.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/uDXI48cmsHsInx5DC7ziW4bQ3ie.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/6t0KOe3CLZPM3vT466hV9TlF6XQ.png"
-    },
-    {
-      "id": "tmdb:35435",
-      "type": "movie",
-      "name": "Higashi no Eden Movie I: The King of Eden",
-      "ids": {
-        "tmdb": 35435
-      },
-      "overview": "Primera película que continúa la serie \"Eden of the East\", donde un chaval con amnesia autoinducida, Akira Takizawa, buscará sus recuerdos. Esta búsqueda le llevará a relacionarse con el \"Lunes Descuidado\" un acto terrorista que consistió en que 10 misiles golpearon Japón, sin embargo este acto no mató a ninguna persona. Todo esto esta relacionado con un telefono móvil que contiene 8 mil millones de Yenes. En la historia una chica, Saki Morimi, se ve envuelta en la búsqueda del pasado de Akira.",
-      "year": 2009,
-      "poster": "https://image.tmdb.org/t/p/w342/sxCScvnhm0BmEWmye4Z81wopfBo.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/uFUauTzXS675mQ9NZNbUUJqLoRK.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/76eB3gfUBeOC6irc89K94j5uOGf.png"
-    },
-    {
-      "id": "tmdb:1216623",
-      "type": "movie",
-      "name": "Trapezium",
-      "ids": {
-        "tmdb": 1216623
-      },
-      "overview": "El estudiante de secundaria Yu Azuma hará lo que sea necesario para convertirse en un ídolo. Listo para hacer realidad su sueño, recluta a tres chicas de los cuatro rincones de su prefectura. Pero el camino hacia el estrellato esconde pruebas inesperadas.",
-      "year": 2024,
-      "poster": "https://image.tmdb.org/t/p/w342/eZCmOxnnwrQjEU5s0CGZHUOqkLV.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/fgWxQ161C5W2zOBgWFZ3HVzWXrD.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/tDCMc0TwuU2Xhm44Y37dJAdqIJ7.png"
+      "backdrop": "https://image.tmdb.org/t/p/original/v7ha9Qwc5pCAvS5mMVjOPHCQVR5.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/lvPpmFroZgn5EPXuv6aIcLLlOo.png"
     },
     {
       "id": "tmdb:874743",
@@ -505,18 +421,213 @@
       "logo": "https://image.tmdb.org/t/p/w500/bIRk1vyabhnr2FGoOHc7TWmjuqR.png"
     },
     {
-      "id": "tmdb:37048",
+      "id": "tmdb:566466",
       "type": "movie",
-      "name": "Mobile Suit Gundam 00 the Movie: Awakening of the Trailblazer",
+      "name": "Yuru Camp△ Movie",
       "ids": {
-        "tmdb": 37048
+        "tmdb": 566466
       },
-      "overview": "Es el año 2314 D. C. Han pasado dos años desde la derrota a la despiadada A-LAWS, y el nuevo gobierno de la Federación de la esfera terrestre ha buscado la paz mediante el establecimiento de un mundo libre de armas. Sin embargo, una nave olvidada que fue enviada a Júpiter hace 130 años de alguna manera vuelve a la Tierra, aparentemente sin signos de vida a bordo, sin embargo trae consigo una nueva y peligrosa amenaza alienígena, las formas de vida de metal cambia formas Extraterrestrial Livingmetal Shapeshifter (ELS), que comienzan a asimilar la tecnología de la Tierra y sus habitantes. Ahora, con la humanidad en peligro de la destrucción total, Celestial Being hace su retorno a defender a la tierra en contra de la invasión de los ELS extraterrestre en lo que parece será la última batalla.",
-      "year": 2010,
-      "poster": "https://image.tmdb.org/t/p/w342/pGfKtbinKYzsfwVVTF628nQtVL8.jpg",
+      "overview": "El evento Yuru Camp △ Secret Society Blanket Enrollment Briefing anunció una película de anime de la serie.",
+      "year": 2022,
+      "poster": "https://image.tmdb.org/t/p/w342/azp9BHalGiCJ72mgcoM6rQFn6qL.jpg",
       "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/v7ha9Qwc5pCAvS5mMVjOPHCQVR5.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/lvPpmFroZgn5EPXuv6aIcLLlOo.png"
+      "backdrop": "https://image.tmdb.org/t/p/original/wufhm2DFGyytTYu8TxMivf0vUHQ.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/s4rlKIbPvDbiX3WVHYnx6heAVvN.png"
+    },
+    {
+      "id": "tmdb:997086",
+      "type": "movie",
+      "name": "My Next Life as a Villainess: All Routes Lead to Doom! The Movie",
+      "ids": {
+        "tmdb": 997086
+      },
+      "overview": "Catarina Claes es la hija del duque en un reino de fantasía. Después de caerse y golpearse la cabeza, Catarina recordó recuerdos de su vida anterior y se dio cuenta de que su vida actual es la de la villana de un juego romántico. Catarina entra en pánico al recordar que al final del juego, le sobrevendrá un destino terrible.",
+      "year": 2023,
+      "poster": "https://image.tmdb.org/t/p/w342/nBirCFcv4T0WMLo5pXRAplH9PDP.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/bIxyBlLSC4GUhMng1qq3UxUMvSu.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/h3HPKQBmNqyV0diMl7hm64oAmDX.png"
+    },
+    {
+      "id": "tmdb:22914",
+      "type": "movie",
+      "name": "Mobile Suit Gundam Wing ENDLESS WALTZ",
+      "ids": {
+        "tmdb": 22914
+      },
+      "overview": "En el clímax de las Guerras Eva, el 24 de diciembre del año AC 195, los ejércitos de la Nación Mundial y el Colmillo Blanco se enfrentaron en una feroz batalla. El líder de la Nación Mundial, Treize Khushrenada, fue asesinado, el líder del Colmillo Blanco, Zechs Merquise, desapareció y la Tierra fue salvada de la destrucción por la intervención de los cinco pilotos de Gundam. Habiendo presenciado las consecuencias de la guerra y el odio, la gente de la Tierra y las colonias espaciales dejaron de lado sus diferencias y juntos fundaron un nuevo gobierno mundial.",
+      "year": 1998,
+      "poster": "https://image.tmdb.org/t/p/w342/wNVpjV0wDSk6LaqUBdMQk4HxkYT.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/fmeVwOLo9jTvWe0faQPAN9TQ39O.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/iuoNm58qZoJrQnUxyC53TX08hsR.png"
+    },
+    {
+      "id": "tmdb:915403",
+      "type": "movie",
+      "name": "Gridman Universe",
+      "ids": {
+        "tmdb": 915403
+      },
+      "overview": "Ha pasado un año desde los acontecimientos de SSSS.Gridman. El mundo está en paz y nadie, excepto Rikka y Utsumi, recuerda al kaiju, Gridman o Akane Shinjou. Esto incluye a Yuuta, quien a pesar de ser el anfitrión de Gridman, no recuerda los momentos más importantes de su vida. Entonces, cuando aparece un nuevo Kaiju, aprovecha la oportunidad para demostrarse a sí mismo que él también puede ser el héroe fusionándose con Gridman una vez más.",
+      "year": 2023,
+      "poster": "https://image.tmdb.org/t/p/w342/6CnD7zRPMpZLxnKygUUjt4Bbiov.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/1BZvtnbooO0AzKhUm7cn2AhHVIV.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/t6Bsdxp8cUF4t8PacOPyQfhQwFC.png"
+    },
+    {
+      "id": "tmdb:913612",
+      "type": "movie",
+      "name": "Isekai Quartet, La Película: Otro Mundo",
+      "ids": {
+        "tmdb": 913612
+      },
+      "overview": "Todos los peculiares estudiantes han viajado nuevamente, ¡a otro mundo! Y es un mundo repleto de gólems que los atacan y que en apariencia está vacío, pero... no del todo. Allí descubrirán ciertos misterios y tendrán que buscar el modo de volver a su mundo original... o a la escuela, ¡a cualquier sitio menos donde están ahora!",
+      "year": 2022,
+      "poster": "https://image.tmdb.org/t/p/w342/vjRv4NquJsCMfBWkf7eAQIQoaLD.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/uDXI48cmsHsInx5DC7ziW4bQ3ie.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/6t0KOe3CLZPM3vT466hV9TlF6XQ.png"
+    },
+    {
+      "id": "tmdb:1201387",
+      "type": "movie",
+      "name": "劇場総集編ぼっち・ざ・ろっく！Re:Re:",
+      "ids": {
+        "tmdb": 1201387
+      },
+      "overview": "Hitori Gotoh, aka Bocchi-chan, plays guitar in hopes of joining a band. And while she's famous online, what's holding her back is that she's incredibly introverted. That is, until a desperate drummer gets Bocchi-chan out of her shell and onto the stage.",
+      "year": 2024,
+      "poster": "https://image.tmdb.org/t/p/w342/bGcRWQfAxMffvkD8Pj3cXJ61W9l.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/bAwlPvcKjtFX0F8bz4GQVRwcIEu.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/oubjRJR3O5FkLmGniR1ENSNxg5S.png"
+    },
+    {
+      "id": "tmdb:477777",
+      "type": "movie",
+      "name": "Code Geass: Lelouch of the Rebellion II - Transgression",
+      "ids": {
+        "tmdb": 477777
+      },
+      "overview": "Lelouch, como Zero, fortalece a los Caballeros Negros mientras Suzaku se une a Euphemia, quien propone una Zona Especial de Japón. Esta iniciativa amenaza los ideales de la resistencia. Al confrontarla, el Geass de Lelouch se descontrola, desatando una tragedia que arrastra la esperanza en una ola de caos y ambición. Todo cambia en un punto de quiebre decisivo.",
+      "year": 2018,
+      "poster": "https://image.tmdb.org/t/p/w342/wENcjUrDmCj6gyhSSdA39U8RbIQ.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/de94egii0q7C6GZu6gFTJS6MeMB.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/57RTGhGD7J7KKIUo4AW6ZagMQVO.png"
+    },
+    {
+      "id": "tmdb:883768",
+      "type": "movie",
+      "name": "Mobile Suit Gundam: Cucuruz Doan's Island",
+      "ids": {
+        "tmdb": 883768
+      },
+      "overview": "Después de que una misión encubierta sale mal, el piloto de Mobile Suit Amuro Ray y sus camaradas quedan varados en una isla remota. El batallón fue enviado a una tierra llamada Isla Sin Retorno para eliminar las fuerzas enemigas, solo para encontrar un grupo de niños y un ataque de mecha enemigo. Ahora Amuro debe encontrar una manera para que todos escapen de esta tierra misteriosa, no sin antes conocer a un hombre extraño: Cucuruz Doan.",
+      "year": 2022,
+      "poster": "https://image.tmdb.org/t/p/w342/gFkTBs9bTJgdJiiFF3891TZZqVt.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/sRUKTGQngY3XAJ0nxjvCO030Kby.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/qY33NOTlIJlEmdqAVKn9A33jEkD.png"
+    },
+    {
+      "id": "tmdb:35435",
+      "type": "movie",
+      "name": "Higashi no Eden Movie I: The King of Eden",
+      "ids": {
+        "tmdb": 35435
+      },
+      "overview": "Primera película que continúa la serie \"Eden of the East\", donde un chaval con amnesia autoinducida, Akira Takizawa, buscará sus recuerdos. Esta búsqueda le llevará a relacionarse con el \"Lunes Descuidado\" un acto terrorista que consistió en que 10 misiles golpearon Japón, sin embargo este acto no mató a ninguna persona. Todo esto esta relacionado con un telefono móvil que contiene 8 mil millones de Yenes. En la historia una chica, Saki Morimi, se ve envuelta en la búsqueda del pasado de Akira.",
+      "year": 2009,
+      "poster": "https://image.tmdb.org/t/p/w342/sxCScvnhm0BmEWmye4Z81wopfBo.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/uFUauTzXS675mQ9NZNbUUJqLoRK.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/76eB3gfUBeOC6irc89K94j5uOGf.png"
+    },
+    {
+      "id": "tmdb:553610",
+      "type": "movie",
+      "name": "機動戦士ガンダムNT",
+      "ids": {
+        "tmdb": 553610
+      },
+      "overview": "U.C. 0097, one year after the opening of \"Laplace's Box\".  Despite the revelation of the Universal Century Charter that acknowledges the existence and rights of Newtypes, the framework of the world has not been greatly altered.  The conflict later dubbed the \"Laplace Incident\" is thought to have ended with the downfall of the Neo Zeon remnants known as the Sleeves. In its final battle, two full psycho-frame mobile suits displayed power beyond human understanding. The white unicorn and the black lion were sealed away to remove this danger from people's consciousness, and they should now be completely forgotten.  However, the RX-0 Unicorn Gundam 03, which disappeared two years earlier, is now about to show itself in the Earth Sphere once more. A golden phoenix… named Phenex.",
+      "year": 2018,
+      "poster": "https://image.tmdb.org/t/p/w342/fcDJfzMLm6uONaQTWOkJhqypv6D.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/sbJtRUAovUAlg3UWJ6QQIIzo8C3.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/wrz1IhJMpVdO2AmHLMbO8mOr8ei.png"
+    },
+    {
+      "id": "tmdb:566466",
+      "type": "movie",
+      "name": "Yuru Camp△ Movie",
+      "ids": {
+        "tmdb": 566466
+      },
+      "overview": "El evento Yuru Camp △ Secret Society Blanket Enrollment Briefing anunció una película de anime de la serie.",
+      "year": 2022,
+      "poster": "https://image.tmdb.org/t/p/w342/azp9BHalGiCJ72mgcoM6rQFn6qL.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/wufhm2DFGyytTYu8TxMivf0vUHQ.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/s4rlKIbPvDbiX3WVHYnx6heAVvN.png"
+    },
+    {
+      "id": "tmdb:477777",
+      "type": "movie",
+      "name": "Code Geass: Lelouch of the Rebellion II - Transgression",
+      "ids": {
+        "tmdb": 477777
+      },
+      "overview": "Lelouch, como Zero, fortalece a los Caballeros Negros mientras Suzaku se une a Euphemia, quien propone una Zona Especial de Japón. Esta iniciativa amenaza los ideales de la resistencia. Al confrontarla, el Geass de Lelouch se descontrola, desatando una tragedia que arrastra la esperanza en una ola de caos y ambición. Todo cambia en un punto de quiebre decisivo.",
+      "year": 2018,
+      "poster": "https://image.tmdb.org/t/p/w342/wENcjUrDmCj6gyhSSdA39U8RbIQ.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/de94egii0q7C6GZu6gFTJS6MeMB.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/57RTGhGD7J7KKIUo4AW6ZagMQVO.png"
+    },
+    {
+      "id": "tmdb:620263",
+      "type": "movie",
+      "name": "Black Fox: Age of the Ninja",
+      "ids": {
+        "tmdb": 620263
+      },
+      "overview": "The era when Samurai and Ninja existed in Japan. Rikka Isurugi was born and raised in a Ninja clan secluded from society. She soon meets Miya, a girl with a mysterious power, who is found lost in the mountains. As Rikka is concerned that someone is pursuing Miya, she also asks the head the of Isurugi Ninja Clan for permission to avenger her father's death. Soon Rikka faces danger with the attack of the Negoro group but…",
+      "year": 2019,
+      "poster": "https://image.tmdb.org/t/p/w342/yeJUCJVwlz2mI7mWTTCkmuklIdA.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/AcjrL2OOejepHsGgQz33iOWubrS.jpg"
+    },
+    {
+      "id": "tmdb:915403",
+      "type": "movie",
+      "name": "Gridman Universe",
+      "ids": {
+        "tmdb": 915403
+      },
+      "overview": "Ha pasado un año desde los acontecimientos de SSSS.Gridman. El mundo está en paz y nadie, excepto Rikka y Utsumi, recuerda al kaiju, Gridman o Akane Shinjou. Esto incluye a Yuuta, quien a pesar de ser el anfitrión de Gridman, no recuerda los momentos más importantes de su vida. Entonces, cuando aparece un nuevo Kaiju, aprovecha la oportunidad para demostrarse a sí mismo que él también puede ser el héroe fusionándose con Gridman una vez más.",
+      "year": 2023,
+      "poster": "https://image.tmdb.org/t/p/w342/6CnD7zRPMpZLxnKygUUjt4Bbiov.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/1BZvtnbooO0AzKhUm7cn2AhHVIV.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/t6Bsdxp8cUF4t8PacOPyQfhQwFC.png"
+    },
+    {
+      "id": "tmdb:428292",
+      "type": "movie",
+      "name": "Trinity Seven Movie: Eternity Library to Alchemic Girl",
+      "ids": {
+        "tmdb": 428292
+      },
+      "overview": "La historia de la película comienza cuando Arata toca inadvertidamente \"Hermes Apocrypha\", Grimoire de Lilith. De repente, está envuelto por una luz blanca brillante, y una niña aparece ante él. Ella se llama Lilim, y trata tanto Arata como Lilith como sus padres. Al mismo tiempo aparece, algo cambia en el mundo. La biblioteca eterna prohibida despierta. En la Biblioteca se sella la última culminación de Alquimia, el Señor Blanco Demonio. El Señor del demonio blanco trampa para eliminar a Arata ya los Siete de la Trinidad para usurpar la posición de Señor Demonio. Bristling con un poder incalculable, el Señor Blanco Demonio ataca a Arata, y desencadena una crisis desesperada en la que Arata y la Trinidad Siete debe salvar al mundo en esta última batalla.",
+      "year": 2017,
+      "poster": "https://image.tmdb.org/t/p/w342/f2KEIR1u6ehaYMDaeZ3PMjC4tyj.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/88Tpoj1X5l0To3d79jtUWcoDCKW.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/1L7QJNuaVqx4nnw1idpLDlbn7Mk.png"
     },
     {
       "id": "tmdb:14711",
@@ -547,157 +658,46 @@
       "logo": "https://image.tmdb.org/t/p/w500/AhckBNSTUqdAoq7HmiYqpCMVyal.png"
     },
     {
-      "id": "tmdb:44734",
+      "id": "tmdb:492126",
       "type": "movie",
-      "name": "Higashi no Eden: Gekijouban II Paradise Lost",
+      "name": "Thunderbolt Fantasy: 生死一劍",
       "ids": {
-        "tmdb": 44734
+        "tmdb": 492126
       },
-      "overview": "Accused of terrorism and feeling the heat, Saki's high-tech crew is in the crosshairs. Meanwhile, the shroud of mystery covering Takizawa is lifted as he and his fellow Selecao make their final moves. Every game must come to an end. For those playing Mr. Outside's twisted game of conspiracy thrills, the end comes now.",
-      "year": 2010,
-      "poster": "https://image.tmdb.org/t/p/w342/aH7cEbHQTsosx6H5bgpueQHOB8I.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/sS161jRwEBCzykkkXw3C0e4Jbla.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/je2C1e00yOKNsJgblIy11RyAJHC.png"
-    },
-    {
-      "id": "tmdb:1201387",
-      "type": "movie",
-      "name": "劇場総集編ぼっち・ざ・ろっく！Re:Re:",
-      "ids": {
-        "tmdb": 1201387
-      },
-      "overview": "Hitori Gotoh, aka Bocchi-chan, plays guitar in hopes of joining a band. And while she's famous online, what's holding her back is that she's incredibly introverted. That is, until a desperate drummer gets Bocchi-chan out of her shell and onto the stage.",
-      "year": 2024,
-      "poster": "https://image.tmdb.org/t/p/w342/bGcRWQfAxMffvkD8Pj3cXJ61W9l.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/bAwlPvcKjtFX0F8bz4GQVRwcIEu.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/oubjRJR3O5FkLmGniR1ENSNxg5S.png"
-    },
-    {
-      "id": "tmdb:14945",
-      "type": "movie",
-      "name": "Origen: espíritus del pasado",
-      "ids": {
-        "tmdb": 14945
-      },
-      "overview": "Hace 300 años, un experimento con plantas en la luna acabó con medio satélite y con la población de la Tierra. Ahora sólo unos pocos supervivientes cohabitan en las ruinas de las antiguas ciudades. Una de estas ciudades es Neutral, donde vive Agito, un muchacho que siempre está metiendose en líos con su mejor amigo. Su padre, uno de los tres fundadores de la ciudad, y quizás el más importante, se convirtió en un humano mejorado al llegar a un acuerdo con el bosque y sus criaturas.",
-      "year": 2006,
-      "poster": "https://image.tmdb.org/t/p/w342/2VR6La9gFFJNIOJVgki3MjbQi1J.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/bmLl8z8GKU2sp3TApDEybNfRok0.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/8YSTxyTMRAaTgOFwGOglKKBeFBQ.png"
-    },
-    {
-      "id": "tmdb:553610",
-      "type": "movie",
-      "name": "機動戦士ガンダムNT",
-      "ids": {
-        "tmdb": 553610
-      },
-      "overview": "U.C. 0097, one year after the opening of \"Laplace's Box\".  Despite the revelation of the Universal Century Charter that acknowledges the existence and rights of Newtypes, the framework of the world has not been greatly altered.  The conflict later dubbed the \"Laplace Incident\" is thought to have ended with the downfall of the Neo Zeon remnants known as the Sleeves. In its final battle, two full psycho-frame mobile suits displayed power beyond human understanding. The white unicorn and the black lion were sealed away to remove this danger from people's consciousness, and they should now be completely forgotten.  However, the RX-0 Unicorn Gundam 03, which disappeared two years earlier, is now about to show itself in the Earth Sphere once more. A golden phoenix… named Phenex.",
-      "year": 2018,
-      "poster": "https://image.tmdb.org/t/p/w342/fcDJfzMLm6uONaQTWOkJhqypv6D.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/sbJtRUAovUAlg3UWJ6QQIIzo8C3.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/wrz1IhJMpVdO2AmHLMbO8mOr8ei.png"
-    },
-    {
-      "id": "tmdb:331061",
-      "type": "movie",
-      "name": "Date A Live Movie: Mayuri Judgment",
-      "ids": {
-        "tmdb": 331061
-      },
-      "overview": "Película de la franquicia Date A Live, anunciada al final de Date a Live II. El guión de la película no cubre ninguna de las novelas, pero está supervisado por el autor original.",
-      "year": 2015,
-      "poster": "https://image.tmdb.org/t/p/w342/tHcnoWniDIfjSkLCqLa5GjIpKfs.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/66F3PsT9JzE93WDgp5Ry8KIdM4n.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/fY4WUKcbogoPWrH9GS42PhRFRJr.png"
-    },
-    {
-      "id": "tmdb:874745",
-      "type": "movie",
-      "name": "To Me, The One Who Loved You",
-      "ids": {
-        "tmdb": 874745
-      },
-      "overview": "Koyomi Hidaka y Shiori Sato se conocen en el centro de investigación de su padre y comienzan a enamorarse, pero también lo hacen sus padres, quienes finalmente se casan. Para evitar convertirse en hermanastros, deciden huir a un universo paralelo. Viajar entre dimensiones es común en su mundo, pero no sin repercusiones. ¿Existe un universo para la joven pareja y cuánto les costará encontrarlo?",
-      "year": 2022,
-      "poster": "https://image.tmdb.org/t/p/w342/gt7kD8MjObtgQYH130pZiLTN0qx.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/2ShsQahW6X6DSbxGyI8LJ6X2dKT.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/wfek9PIxqffXMWPvhtVVEPEAfIf.png"
-    },
-    {
-      "id": "tmdb:219250",
-      "type": "movie",
-      "name": "Toaru Majutsu no Index: Endymion no Kiseki",
-      "ids": {
-        "tmdb": 219250
-      },
-      "overview": "En el día en que Touma Kamijou e Index ven el ascensor espacial de Ciudad Academia, Endymion en la distancia, se encuentran con una chica de nivel 0 con una increíble voz para cantar, Arisa Meigo. Mientras los tres disfrutan de su tiempo juntos después de la escuela, el mago Stiyl Magnus los ataca de repente. Su objetivo: Arisa. Touma se pregunta por qué una chica del lado de la ciencia sería el objetivo de alguien del lado mágico. En el caos del ataque de Stiyl, él le dice a Touma, Index y Arisa que ella podría causar una guerra entre el lado mágico y el lado científico.",
-      "year": 2013,
-      "poster": "https://image.tmdb.org/t/p/w342/vYfuVYLjVCgf09QdJIognRmGH6Z.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/h6C5GgHos7VtcVoOsJTcbyYpivk.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/kKeNUEnhyZo7lAG6NXyh7hKy2vf.png"
-    },
-    {
-      "id": "tmdb:428292",
-      "type": "movie",
-      "name": "Trinity Seven Movie: Eternity Library to Alchemic Girl",
-      "ids": {
-        "tmdb": 428292
-      },
-      "overview": "La historia de la película comienza cuando Arata toca inadvertidamente \"Hermes Apocrypha\", Grimoire de Lilith. De repente, está envuelto por una luz blanca brillante, y una niña aparece ante él. Ella se llama Lilim, y trata tanto Arata como Lilith como sus padres. Al mismo tiempo aparece, algo cambia en el mundo. La biblioteca eterna prohibida despierta. En la Biblioteca se sella la última culminación de Alquimia, el Señor Blanco Demonio. El Señor del demonio blanco trampa para eliminar a Arata ya los Siete de la Trinidad para usurpar la posición de Señor Demonio. Bristling con un poder incalculable, el Señor Blanco Demonio ataca a Arata, y desencadena una crisis desesperada en la que Arata y la Trinidad Siete debe salvar al mundo en esta última batalla.",
+      "overview": "A theatrical spinoff of the 'Thunderbolt Fantasy' television series which explores the backstory of Shā Wú Shēng, the Screaming Phoenix Killer, and bridges the events of the first and second seasons.",
       "year": 2017,
-      "poster": "https://image.tmdb.org/t/p/w342/f2KEIR1u6ehaYMDaeZ3PMjC4tyj.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/gzyCJAnKlRsHFy2DDV0aRzZ9ZGx.jpg",
       "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/88Tpoj1X5l0To3d79jtUWcoDCKW.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/1L7QJNuaVqx4nnw1idpLDlbn7Mk.png"
+      "backdrop": "https://image.tmdb.org/t/p/original/pyPUP9OOID2I3ZRfDlSrSavxLrJ.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/o0jo0ZQp4YmncKUvHK4lODp3Jbj.png"
     },
     {
-      "id": "tmdb:760765",
+      "id": "tmdb:919609",
       "type": "movie",
-      "name": "Hula Fulla Dance",
+      "name": "Odd Taxi: In the Woods",
       "ids": {
-        "tmdb": 760765
+        "tmdb": 919609
       },
-      "overview": "Esta historia tiene lugar en el Spa Resort Hawaiians, un hotel de temática hawaiana ubicado en la prefectura de Fukushima. Seguimos a Natsunagi Hiwa, una novata del Hula que ha decidido hacer una carrera en este campo. Seguiremos así su avance en esta disciplina.",
-      "year": 2021,
-      "poster": "https://image.tmdb.org/t/p/w342/4UjIm4cidAXwT17gKS8G7vbKySj.jpg",
+      "overview": "Reconstruction of the television anime that will also depict what happens after its finale with a new story written by Kazuya Konomoto.",
+      "year": 2022,
+      "poster": "https://image.tmdb.org/t/p/w342/xj4WAiyu1WlUPt9O86DOFE1dLfT.jpg",
       "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/8SYsf4yF0CmrdCVZSj43tZHGoG6.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/6HabRtZANL9KqSuZfeTb6oDjvwo.png"
+      "backdrop": "https://image.tmdb.org/t/p/original/AgBU0kuOXnmGSQ9PpEaLVAA3eAh.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/AqYSVWdSGnePVMo5vi4V03UrWWS.png"
     },
     {
-      "id": "tmdb:1129610",
+      "id": "tmdb:559519",
       "type": "movie",
-      "name": "劇場総集編ぼっち・ざ・ろっく！Re:",
+      "name": "Eiga no Osomatsu-san",
       "ids": {
-        "tmdb": 1129610
+        "tmdb": 559519
       },
-      "overview": "Hitori Gotoh, aka Bocchi-chan, plays guitar in hopes of joining a band. And while she's famous online, what's holding her back is that she's incredibly introverted. That is, until a desperate drummer gets Bocchi-chan out of her shell and onto the stage.",
-      "year": 2024,
-      "poster": "https://image.tmdb.org/t/p/w342/tqUhrGQbDaxShbxPRmiQRJx18SX.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/4px3C1MnKtshitubBXBJDS4Fo94.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/lv4Fxv16Hdl6emD7Mx7EFKk036C.png"
-    },
-    {
-      "id": "tmdb:620263",
-      "type": "movie",
-      "name": "Black Fox: Age of the Ninja",
-      "ids": {
-        "tmdb": 620263
-      },
-      "overview": "The era when Samurai and Ninja existed in Japan. Rikka Isurugi was born and raised in a Ninja clan secluded from society. She soon meets Miya, a girl with a mysterious power, who is found lost in the mountains. As Rikka is concerned that someone is pursuing Miya, she also asks the head the of Isurugi Ninja Clan for permission to avenger her father's death. Soon Rikka faces danger with the attack of the Negoro group but…",
+      "overview": "The sextuplets attend a high school class reunion. There, they see all their former classmates who have become \"proper\" adults with company jobs.  The sextuplets sulk about this and go home and drink until they fall asleep. But when they wake up, a certain scene awaits them.",
       "year": 2019,
-      "poster": "https://image.tmdb.org/t/p/w342/yeJUCJVwlz2mI7mWTTCkmuklIdA.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/soUBnuYDrPLmURRtMUiJ6tqvFrM.jpg",
       "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/AcjrL2OOejepHsGgQz33iOWubrS.jpg"
+      "backdrop": "https://image.tmdb.org/t/p/original/2DbEBUe95GSsvqM4h2V3U545oW.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/nrMBXieSdOluxNZxRWe1elLwLsP.png"
     }
   ]
 }
