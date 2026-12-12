@@ -15,20 +15,6 @@
       "logo": "https://image.tmdb.org/t/p/w500/5yS4TWGKVXOcpzaq55eQKDwmiVX.png"
     },
     {
-      "id": "tmdb:24428",
-      "type": "movie",
-      "name": "Vengadores",
-      "ids": {
-        "tmdb": 24428
-      },
-      "overview": "Cuando un enemigo inesperado surge como una gran amenaza para la seguridad mundial, Nick Fury, director de la Agencia SHIELD, decide reclutar a un equipo para salvar al mundo de un desastre casi seguro.",
-      "year": 2012,
-      "poster": "https://image.tmdb.org/t/p/w342/cWNIua1iPA4kGyQxJGvnx7UIzoT.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/52Crh0xhowz2njCglZgBrHxXzVw.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/41K6Pj56MITowyjsUyENSCtAIJY.png"
-    },
-    {
       "id": "tmdb:299536",
       "type": "movie",
       "name": "Vengadores: Infinity War",
@@ -41,6 +27,20 @@
       "posterShape": "poster",
       "backdrop": "https://image.tmdb.org/t/p/original/zcU8TBp4Ke5qLomJSrSQC1KS0XJ.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/6SH4ANv9KvArYxdJ2TDvSJCvGhG.png"
+    },
+    {
+      "id": "tmdb:24428",
+      "type": "movie",
+      "name": "Vengadores",
+      "ids": {
+        "tmdb": 24428
+      },
+      "overview": "Cuando un enemigo inesperado surge como una gran amenaza para la seguridad mundial, Nick Fury, director de la Agencia SHIELD, decide reclutar a un equipo para salvar al mundo de un desastre casi seguro.",
+      "year": 2012,
+      "poster": "https://image.tmdb.org/t/p/w342/cWNIua1iPA4kGyQxJGvnx7UIzoT.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/52Crh0xhowz2njCglZgBrHxXzVw.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/41K6Pj56MITowyjsUyENSCtAIJY.png"
     },
     {
       "id": "tmdb:299534",
@@ -71,6 +71,34 @@
       "logo": "https://image.tmdb.org/t/p/w500/5So9eyA4VfVKsFLXlJHbvU2S4a1.png"
     },
     {
+      "id": "tmdb:122",
+      "type": "movie",
+      "name": "El señor de los anillos: El retorno del rey",
+      "ids": {
+        "tmdb": 122
+      },
+      "overview": "Las fuerzas de Saruman han sido destruidas, y su fortaleza sitiada. Ha llegado el momento de que se decida el destino de la Tierra Media, y por primera vez en mucho tiempo, parece que hay una pequeña esperanza. La atención del señor oscuro Sauron se centra ahora en Gondor, el último reducto de los hombres, y del cual Aragorn tendrá que reclamar el trono para ocupar su puesto de rey. Pero las fuerzas de Sauron ya se preparan para lanzar el último y definitivo ataque contra el reino de Gondor, la batalla que decidirá el destino de todos. Mientras tanto, Frodo y Sam continuan su camino hacia Mordor, a la espera de que Sauron no repare en que dos pequeños Hobbits se acercan cada día más al final de su camino, el Monte del Destino.",
+      "year": 2003,
+      "poster": "https://image.tmdb.org/t/p/w342/mWuFbQrXyLk2kMBKF9TUPtDwuPx.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/pbucpT9eKhS0QXNgq7PS97AP5V2.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/hZiZ67GMVkOamuHZ7Z5vcJzH1bM.png"
+    },
+    {
+      "id": "tmdb:772",
+      "type": "movie",
+      "name": "Solo en casa 2: Perdido en Nueva York",
+      "ids": {
+        "tmdb": 772
+      },
+      "overview": "En plenas fiestas navideñas, el pequeño Kevin y su familia están a punto de coger un avión para disfrutar de unas pequeñas vacaciones, pero Kevin se equivoca y embarca en un avión que lo lleva a Nueva York, donde vuelve a encontrarse solo y desprotegido.",
+      "year": 1992,
+      "poster": "https://image.tmdb.org/t/p/w342/7sdiRUyc0ANHJptPhsgb1KL6hoq.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/apUN9IfY2QXYEKDPfglFwZ8uB83.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/ohoC5TdWmkUedRGElebBpYUiuyI.png"
+    },
+    {
       "id": "tmdb:550",
       "type": "movie",
       "name": "El club de la lucha",
@@ -96,35 +124,7 @@
       "poster": "https://image.tmdb.org/t/p/w342/wngeV2SQk9UllOqZLaBbq16wpy5.jpg",
       "posterShape": "poster",
       "backdrop": "https://image.tmdb.org/t/p/original/liQjm780dwRdoP0Cl3S7E8oVZxY.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/yu1IfNUAb0VBCt39tJsBAjZ9HlU.png"
-    },
-    {
-      "id": "tmdb:772",
-      "type": "movie",
-      "name": "Solo en casa 2: Perdido en Nueva York",
-      "ids": {
-        "tmdb": 772
-      },
-      "overview": "En plenas fiestas navideñas, el pequeño Kevin y su familia están a punto de coger un avión para disfrutar de unas pequeñas vacaciones, pero Kevin se equivoca y embarca en un avión que lo lleva a Nueva York, donde vuelve a encontrarse solo y desprotegido.",
-      "year": 1992,
-      "poster": "https://image.tmdb.org/t/p/w342/7sdiRUyc0ANHJptPhsgb1KL6hoq.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/apUN9IfY2QXYEKDPfglFwZ8uB83.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/ohoC5TdWmkUedRGElebBpYUiuyI.png"
-    },
-    {
-      "id": "tmdb:122",
-      "type": "movie",
-      "name": "El señor de los anillos: El retorno del rey",
-      "ids": {
-        "tmdb": 122
-      },
-      "overview": "Las fuerzas de Saruman han sido destruidas, y su fortaleza sitiada. Ha llegado el momento de que se decida el destino de la Tierra Media, y por primera vez en mucho tiempo, parece que hay una pequeña esperanza. La atención del señor oscuro Sauron se centra ahora en Gondor, el último reducto de los hombres, y del cual Aragorn tendrá que reclamar el trono para ocupar su puesto de rey. Pero las fuerzas de Sauron ya se preparan para lanzar el último y definitivo ataque contra el reino de Gondor, la batalla que decidirá el destino de todos. Mientras tanto, Frodo y Sam continuan su camino hacia Mordor, a la espera de que Sauron no repare en que dos pequeños Hobbits se acercan cada día más al final de su camino, el Monte del Destino.",
-      "year": 2003,
-      "poster": "https://image.tmdb.org/t/p/w342/mWuFbQrXyLk2kMBKF9TUPtDwuPx.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/pbucpT9eKhS0QXNgq7PS97AP5V2.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/hZiZ67GMVkOamuHZ7Z5vcJzH1bM.png"
+      "logo": "https://image.tmdb.org/t/p/w500/64DHdNTRVMhJuBed7eL9KnrwQKW.png"
     },
     {
       "id": "tmdb:1084242",
@@ -141,20 +141,6 @@
       "logo": "https://image.tmdb.org/t/p/w500/eZwZCmxED2niS2gvakcalxw97Sl.png"
     },
     {
-      "id": "tmdb:1084244",
-      "type": "movie",
-      "name": "Toy Story 5",
-      "ids": {
-        "tmdb": 1084244
-      },
-      "overview": "Los juguetes de Bonnie se enfrentan a otra amenaza cuando la niña recibe una tableta llamada Lilypad, la cual absorbe toda su atención y pone en peligro el juego tradicional. Todos deben unirse para competir contra la tecnología y recuperar su lugar.",
-      "year": 2026,
-      "poster": "https://image.tmdb.org/t/p/w342/zkQmhKTszD48vEcjIfwAlqLnGSr.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/wTs7YXLrHk7wODpCKBd0s208UWt.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/dpQ5yGNLRjEPh0mpX5iEYjqGEIJ.png"
-    },
-    {
       "id": "tmdb:617126",
       "type": "movie",
       "name": "Los Cuatro Fantásticos: Primeros pasos",
@@ -169,18 +155,18 @@
       "logo": "https://image.tmdb.org/t/p/w500/zNJ0SoPc4ReFx8nrBLgbisNaNbx.png"
     },
     {
-      "id": "tmdb:597",
+      "id": "tmdb:1084244",
       "type": "movie",
-      "name": "Titanic",
+      "name": "Toy Story 5",
       "ids": {
-        "tmdb": 597
+        "tmdb": 1084244
       },
-      "overview": "Jack, un joven artista, gana en una partida de cartas un pasaje para viajar a América en el Titanic, el transatlántico más grande y seguro jamás construido. A bordo conoce a Rose, una joven de una buena familia venida a menos que va a contraer un matrimonio de conveniencia con Cal, un millonario engreído a quien sólo interesa el prestigioso apellido de su prometida. Jack y Rose se enamoran, pero el prometido y la madre de ella ponen todo tipo de trabas a su relación. Mientras, el gigantesco y lujoso transatlántico se aproxima hacia un inmenso iceberg.",
-      "year": 1997,
-      "poster": "https://image.tmdb.org/t/p/w342/rBTJZrf5UWaxzg5YJd2eqpeaSvm.jpg",
+      "overview": "Los juguetes de Bonnie se enfrentan a otra amenaza cuando la niña recibe una tableta llamada Lilypad, la cual absorbe toda su atención y pone en peligro el juego tradicional. Todos deben unirse para competir contra la tecnología y recuperar su lugar.",
+      "year": 2026,
+      "poster": "https://image.tmdb.org/t/p/w342/zkQmhKTszD48vEcjIfwAlqLnGSr.jpg",
       "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/7ehD8wwqMPylcGiUJzdEHheyIIb.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/ce9WIzV5NkPWUxA4ZCQ3HWEhAEv.png"
+      "backdrop": "https://image.tmdb.org/t/p/original/wTs7YXLrHk7wODpCKBd0s208UWt.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/dpQ5yGNLRjEPh0mpX5iEYjqGEIJ.png"
     },
     {
       "id": "tmdb:131631",
@@ -197,20 +183,6 @@
       "logo": "https://image.tmdb.org/t/p/w500/mQEeg4ExFeg5SQYn8OjFDkgc4Pa.png"
     },
     {
-      "id": "tmdb:1384216",
-      "type": "movie",
-      "name": "La constelación del perro",
-      "ids": {
-        "tmdb": 1384216
-      },
-      "overview": "En un mundo postapocalíptico, un virus aniquila a prácticamente toda la humanidad. Los supervivientes se enfrentan a unos carroñeros errantes llamados \"Segadores\". El protagonista, Hig, un piloto, sobrevivió a la gripe pero perdió a su mujer.",
-      "year": 2026,
-      "poster": "https://image.tmdb.org/t/p/w342/flipeYd0sa4y4kpIc7Pn59JeBIj.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/uPBydcife5rViPRhSZROAu3CTga.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/oixOdxzI5u9qIeCr9TF2LyCCEZV.png"
-    },
-    {
       "id": "tmdb:533535",
       "type": "movie",
       "name": "Deadpool y Lobezno",
@@ -225,18 +197,60 @@
       "logo": "https://image.tmdb.org/t/p/w500/8tM2mDr1dj7eaXYrMdLlop3wypw.png"
     },
     {
-      "id": "tmdb:101299",
+      "id": "tmdb:597",
       "type": "movie",
-      "name": "Los Juegos del Hambre: En llamas",
+      "name": "Titanic",
       "ids": {
-        "tmdb": 101299
+        "tmdb": 597
       },
-      "overview": "Tras vencer en los 74º Juegos del Hambre anuales, la joven Katniss Everdeen y su compañero Peeta Mellark regresan a casa. Atrás dejaron a sus amigos y su familia, teniendo ambos que participar en la 'gira de la victoria' por todos los distritos. Durante ese largo viaje, Katniss se da cuenta de que se está gestando una rebelión, pero en el Capitolio todo sigue igual y bajo estricto control del Presidente Snow, que está organizando los 75º Juegos del Hambre, denominados 'El Vasallaje de los Veinticinco': una competición especial con una inesperada novedad que cambiará Panem para siempre.",
-      "year": 2013,
-      "poster": "https://image.tmdb.org/t/p/w342/oxnKI1qiHz7xC0mNthC7dSqTcot.jpg",
+      "overview": "Jack, un joven artista, gana en una partida de cartas un pasaje para viajar a América en el Titanic, el transatlántico más grande y seguro jamás construido. A bordo conoce a Rose, una joven de una buena familia venida a menos que va a contraer un matrimonio de conveniencia con Cal, un millonario engreído a quien sólo interesa el prestigioso apellido de su prometida. Jack y Rose se enamoran, pero el prometido y la madre de ella ponen todo tipo de trabas a su relación. Mientras, el gigantesco y lujoso transatlántico se aproxima hacia un inmenso iceberg.",
+      "year": 1997,
+      "poster": "https://image.tmdb.org/t/p/w342/rBTJZrf5UWaxzg5YJd2eqpeaSvm.jpg",
       "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/4Zs5IMIcsBfbbsseoU0oH2SG2ke.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/1AJFNXuiHaLiTQRRQpxVg29C3gU.png"
+      "backdrop": "https://image.tmdb.org/t/p/original/7ehD8wwqMPylcGiUJzdEHheyIIb.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/ce9WIzV5NkPWUxA4ZCQ3HWEhAEv.png"
+    },
+    {
+      "id": "tmdb:1384216",
+      "type": "movie",
+      "name": "La constelación del perro",
+      "ids": {
+        "tmdb": 1384216
+      },
+      "overview": "En un mundo postapocalíptico, un virus aniquila a prácticamente toda la humanidad. Los supervivientes se enfrentan a unos carroñeros errantes llamados \"Segadores\". El protagonista, Hig, un piloto, sobrevivió a la gripe pero perdió a su mujer.",
+      "year": 2026,
+      "poster": "https://image.tmdb.org/t/p/w342/flipeYd0sa4y4kpIc7Pn59JeBIj.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/uPBydcife5rViPRhSZROAu3CTga.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/oixOdxzI5u9qIeCr9TF2LyCCEZV.png"
+    },
+    {
+      "id": "tmdb:324857",
+      "type": "movie",
+      "name": "Spider-Man: Un nuevo universo",
+      "ids": {
+        "tmdb": 324857
+      },
+      "overview": "En un universo paralelo donde Peter Parker ha muerto, un joven de secundaria llamado Miles Morales es el nuevo Spider-Man. Sin embargo, cuando el líder mafioso Wilson Fisk construye el 'Super Colisionador' trae a una versión alternativa de Peter Parker que tratará de enseñar a Miles como ser un mejor Spider-Man. Pero no será el único Spider Man en entrar a este universo:  cuatro versiones alternativas buscan regresar a su universo antes de que toda la realidad se colapse.",
+      "year": 2018,
+      "poster": "https://image.tmdb.org/t/p/w342/xRMZikjAHNFebD1FLRqgDZeGV4a.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/pEa1I1iweYwjvEJuGTQ2c8cNUkN.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/wBc4RJcRvvt8fMW27V346Kb7Wm9.png"
+    },
+    {
+      "id": "tmdb:99861",
+      "type": "movie",
+      "name": "Vengadores: La era de Ultrón",
+      "ids": {
+        "tmdb": 99861
+      },
+      "overview": "Cuando Tony Stark intenta reactivar un programa caído en desuso cuyo objetivo es mantener la paz, las cosas empiezan a torcerse y los héroes más poderosos de la Tierra, incluyendo a Iron Man, Capitán América, Thor, El Increíble Hulk, Viuda Negra y Ojo de Halcón, tendrán que afrontar la prueba definitiva cuando el destino del planeta se ponga en juego. Cuando el villano Ultron emerge, le corresponderá a Los Vengadores detener sus terribles planes, que junto a incómodas alianzas llevarán a una inesperada acción que allanará el camino para una épica y única aventura.",
+      "year": 2015,
+      "poster": "https://image.tmdb.org/t/p/w342/71wSx6MQm8EbMNDi3vVaD8nD9SL.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/kOkaGQEgAetMiPPhf5mYIherF75.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/vGwih539oBuo4kYZSywx0t4pGze.png"
     },
     {
       "id": "tmdb:8871",
@@ -267,20 +281,6 @@
       "logo": "https://image.tmdb.org/t/p/w500/4sUkCkcG4MPBEJLC7OAhRwKir2.png"
     },
     {
-      "id": "tmdb:562",
-      "type": "movie",
-      "name": "Jungla de cristal",
-      "ids": {
-        "tmdb": 562
-      },
-      "overview": "John McClane, un duro policía neoyorquino, acude a Los Angeles para pasar unos días de vacaciones con sus hijos y su esposa Holly. En el transcurso de la fiesta navideña que la empresa de Holly da en el moderno edificio Nakatoni, éste es asaltado por un supuesto grupo terrorista liderado por un megalómano llamado Hans Gruber.",
-      "year": 1988,
-      "poster": "https://image.tmdb.org/t/p/w342/m54tK4wKjc1w2dp7QInG0munGao.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/sLkFsobxXyofIwnp13I08ZZccdj.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/w8DyM4j0cGVfSvrDqf3AtgEkdqr.png"
-    },
-    {
       "id": "tmdb:11",
       "type": "movie",
       "name": "La guerra de las galaxias",
@@ -295,32 +295,18 @@
       "logo": "https://image.tmdb.org/t/p/w500/dLgwXopLDtvZ3pn7GbMbSsckKuc.png"
     },
     {
-      "id": "tmdb:324857",
+      "id": "tmdb:562",
       "type": "movie",
-      "name": "Spider-Man: Un nuevo universo",
+      "name": "Jungla de cristal",
       "ids": {
-        "tmdb": 324857
+        "tmdb": 562
       },
-      "overview": "En un universo paralelo donde Peter Parker ha muerto, un joven de secundaria llamado Miles Morales es el nuevo Spider-Man. Sin embargo, cuando el líder mafioso Wilson Fisk construye el 'Super Colisionador' trae a una versión alternativa de Peter Parker que tratará de enseñar a Miles como ser un mejor Spider-Man. Pero no será el único Spider Man en entrar a este universo:  cuatro versiones alternativas buscan regresar a su universo antes de que toda la realidad se colapse.",
-      "year": 2018,
-      "poster": "https://image.tmdb.org/t/p/w342/xRMZikjAHNFebD1FLRqgDZeGV4a.jpg",
+      "overview": "John McClane, un duro policía neoyorquino, acude a Los Angeles para pasar unos días de vacaciones con sus hijos y su esposa Holly. En el transcurso de la fiesta navideña que la empresa de Holly da en el moderno edificio Nakatoni, éste es asaltado por un supuesto grupo terrorista liderado por un megalómano llamado Hans Gruber.",
+      "year": 1988,
+      "poster": "https://image.tmdb.org/t/p/w342/m54tK4wKjc1w2dp7QInG0munGao.jpg",
       "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/pEa1I1iweYwjvEJuGTQ2c8cNUkN.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/wBc4RJcRvvt8fMW27V346Kb7Wm9.png"
-    },
-    {
-      "id": "tmdb:83533",
-      "type": "movie",
-      "name": "Avatar: Fuego y ceniza",
-      "ids": {
-        "tmdb": 83533
-      },
-      "overview": "Jake Sully y Neytiri enfrentan una nueva amenaza en Pandora: los Ash People, una tribu Na'vi violenta y sedienta de poder, liderada por la implacable Varang. Tras la devastadora guerra contra la RDA y la pérdida de su hijo mayor, la familia de Jake deberá luchar por su supervivencia y el futuro de Pandora en un conflicto que llevará a los personajes a sus límites emocionales y físicos. Con nuevos y antiguos aliados, esta épica visual y emocional redefine el destino de un mundo al borde del abismo.",
-      "year": 2025,
-      "poster": "https://image.tmdb.org/t/p/w342/coJkkPBDeBsYecxoqMnZm8TKlBL.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/el5qIXvvSPQOTYh6J6lNEvkw3pG.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/7DrxPRFEIEmkijc7FRFJUqSJGJS.png"
+      "backdrop": "https://image.tmdb.org/t/p/original/sLkFsobxXyofIwnp13I08ZZccdj.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/w8DyM4j0cGVfSvrDqf3AtgEkdqr.png"
     },
     {
       "id": "tmdb:360920",
@@ -351,18 +337,18 @@
       "logo": "https://image.tmdb.org/t/p/w500/vGwih539oBuo4kYZSywx0t4pGze.png"
     },
     {
-      "id": "tmdb:1022789",
+      "id": "tmdb:83533",
       "type": "movie",
-      "name": "Del revés 2 (Inside Out 2)",
+      "name": "Avatar: Fuego y ceniza",
       "ids": {
-        "tmdb": 1022789
+        "tmdb": 83533
       },
-      "overview": "Riley entra en la adolescencia y el Cuartel General de su cabeza sufre una repentina reforma para hacerle hueco a algo totalmente inesperado propio de la pubertad: ¡nuevas emociones! Alegría, Tristeza, Ira, Miedo y Asco, con años de impecable gestión a sus espaldas (según ellos...) no saben muy bien qué sentir cuando aparece con enorme ímpetu Ansiedad. Y no viene sola: le acompañan envidia, vergüenza y aburrimiento.",
-      "year": 2024,
-      "poster": "https://image.tmdb.org/t/p/w342/lE3DCRI7bQgHSiIuEPcFiXpiuGV.jpg",
+      "overview": "Jake Sully y Neytiri enfrentan una nueva amenaza en Pandora: los Ash People, una tribu Na'vi violenta y sedienta de poder, liderada por la implacable Varang. Tras la devastadora guerra contra la RDA y la pérdida de su hijo mayor, la familia de Jake deberá luchar por su supervivencia y el futuro de Pandora en un conflicto que llevará a los personajes a sus límites emocionales y físicos. Con nuevos y antiguos aliados, esta épica visual y emocional redefine el destino de un mundo al borde del abismo.",
+      "year": 2025,
+      "poster": "https://image.tmdb.org/t/p/w342/coJkkPBDeBsYecxoqMnZm8TKlBL.jpg",
       "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/kP672BfrcvUwGVvf5l0vtfOJaV0.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/2pThxAbwd3L1XQ5LpHxWmADXzTx.png"
+      "backdrop": "https://image.tmdb.org/t/p/original/el5qIXvvSPQOTYh6J6lNEvkw3pG.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/7DrxPRFEIEmkijc7FRFJUqSJGJS.png"
     },
     {
       "id": "tmdb:19995",
@@ -421,6 +407,20 @@
       "logo": "https://image.tmdb.org/t/p/w500/6PaRKeCVDysn8OuwwCButVJzuh7.png"
     },
     {
+      "id": "tmdb:1022789",
+      "type": "movie",
+      "name": "Del revés 2 (Inside Out 2)",
+      "ids": {
+        "tmdb": 1022789
+      },
+      "overview": "Riley entra en la adolescencia y el Cuartel General de su cabeza sufre una repentina reforma para hacerle hueco a algo totalmente inesperado propio de la pubertad: ¡nuevas emociones! Alegría, Tristeza, Ira, Miedo y Asco, con años de impecable gestión a sus espaldas (según ellos...) no saben muy bien qué sentir cuando aparece con enorme ímpetu Ansiedad. Y no viene sola: le acompañan envidia, vergüenza y aburrimiento.",
+      "year": 2024,
+      "poster": "https://image.tmdb.org/t/p/w342/lE3DCRI7bQgHSiIuEPcFiXpiuGV.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/kP672BfrcvUwGVvf5l0vtfOJaV0.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/2pThxAbwd3L1XQ5LpHxWmADXzTx.png"
+    },
+    {
       "id": "tmdb:269149",
       "type": "movie",
       "name": "Zootrópolis",
@@ -449,18 +449,18 @@
       "logo": "https://image.tmdb.org/t/p/w500/tTk37yTkul9ujyuEleC4L2UMUro.png"
     },
     {
-      "id": "tmdb:109445",
+      "id": "tmdb:76600",
       "type": "movie",
-      "name": "Frozen: El reino del hielo",
+      "name": "Avatar: El sentido del agua",
       "ids": {
-        "tmdb": 109445
+        "tmdb": 76600
       },
-      "overview": "Cuando una profecía condena a un reino a un invierno eterno, Anna, una joven optimista se une a un temerario montañero llamado Kristoff y a su compinche el reno Sven. Juntos emprenden un viaje épico en busca de Elsa, hermana de Anna y reina de Las Nieves para poner fin al gélido hechizo.",
-      "year": 2013,
-      "poster": "https://image.tmdb.org/t/p/w342/sGNuWC4BwqOB4l0tkbKwLy70tXC.jpg",
+      "overview": "Más de una década después de los acontecimientos de 'Avatar', los Na'vi Jake Sully, Neytiri y sus hijos viven en paz en los bosques de Pandora hasta que regresan los hombres del cielo. Entonces comienzan los problemas que persiguen sin descanso a la familia Sully, que decide hacer un gran sacrificio para mantener a su pueblo a salvo y seguir ellos con vida.",
+      "year": 2022,
+      "poster": "https://image.tmdb.org/t/p/w342/ckeTumMS4G31UQ9NNkmtW2QhfMF.jpg",
       "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/65S65p4TLesCHRAWetEEriyipab.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/btBSMBV41VXBOfGVFnnQdM9Uflz.png"
+      "backdrop": "https://image.tmdb.org/t/p/original/zywwkL2P43ddZWZnH8E0SRICl5W.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/gUnPGTrgaip4dKd9W2e3WDXbhnF.png"
     },
     {
       "id": "tmdb:271110",
@@ -477,20 +477,6 @@
       "logo": "https://image.tmdb.org/t/p/w500/tDZCC1fbmNX04iuundo6WiMWhIj.png"
     },
     {
-      "id": "tmdb:8587",
-      "type": "movie",
-      "name": "El rey león",
-      "ids": {
-        "tmdb": 8587
-      },
-      "overview": "La sabana africana es el escenario en el que tienen lugar las aventuras de Simba, un pequeño león que es el heredero del trono. Sin embargo, se ve forzado a exiliarse al ser injustamente acusado de la muerte de su padre. Durante su destierro, hará buenas amistades y, finalmente, regresará para recuperar lo que legítimamente le corresponde.",
-      "year": 1994,
-      "poster": "https://image.tmdb.org/t/p/w342/b0MxU37dNmMwKtoPVYPKOZSIrIn.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/ztlWLlKCMhpkMMhfIWsYTcnEOJw.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/oIjNoucWBbtwk4TcJfsP0kffur0.png"
-    },
-    {
       "id": "tmdb:1311031",
       "type": "movie",
       "name": "Guardianes de la noche: Kimetsu no Yaiba La fortaleza infinita",
@@ -505,32 +491,18 @@
       "logo": "https://image.tmdb.org/t/p/w500/fuWeqrZWgYM21G0SimOzzgM71HG.png"
     },
     {
-      "id": "tmdb:1228710",
+      "id": "tmdb:109445",
       "type": "movie",
-      "name": "The Mandalorian and Grogu",
+      "name": "Frozen: El reino del hielo",
       "ids": {
-        "tmdb": 1228710
+        "tmdb": 109445
       },
-      "overview": "El Imperio ha caído y los señores de la guerra imperiales siguen dispersos por toda la galaxia. Mientras la incipiente Nueva República trabaja para proteger todo por lo que luchó la Rebelión, ha reclutado la ayuda del legendario cazarrecompensas mandaloriano Din Djarin y su joven aprendiz Grogu.",
-      "year": 2026,
-      "poster": "https://image.tmdb.org/t/p/w342/sWitU9IjgFwf6y1OrI0zUaL3GNa.jpg",
+      "overview": "Cuando una profecía condena a un reino a un invierno eterno, Anna, una joven optimista se une a un temerario montañero llamado Kristoff y a su compinche el reno Sven. Juntos emprenden un viaje épico en busca de Elsa, hermana de Anna y reina de Las Nieves para poner fin al gélido hechizo.",
+      "year": 2013,
+      "poster": "https://image.tmdb.org/t/p/w342/sGNuWC4BwqOB4l0tkbKwLy70tXC.jpg",
       "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/fFvhG8pJi93BXzXmQ9eINjKM6tU.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/eKidr499bFyOOB5Z3dQcsXzaCnE.png"
-    },
-    {
-      "id": "tmdb:5255",
-      "type": "movie",
-      "name": "Polar Express",
-      "ids": {
-        "tmdb": 5255
-      },
-      "overview": "Esta es la historia de un jovencito en la víspera de Navidad quien aborda un poderoso y mágico tren que se dirige al hogar de Papá Noel, en el Polo Norte. Lo que se desarrolla es una aventura que sigue al dubitativo niño, quien toma un tren extraordinario al Polo Norte; durante este viaje, se embarca en una experiencia de autodescubrimiento que le muestra que las maravillas de la vida nunca se desvanecen para quienes creen.",
-      "year": 2004,
-      "poster": "https://image.tmdb.org/t/p/w342/ja6QGEUkP8t3wjjoHYvpRStomlT.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/5JfDtF6NJ8kShj153hRPiUCq1bW.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/5oolO5r6F0Gebkw8MR2kn4bghJu.png"
+      "backdrop": "https://image.tmdb.org/t/p/original/65S65p4TLesCHRAWetEEriyipab.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/btBSMBV41VXBOfGVFnnQdM9Uflz.png"
     },
     {
       "id": "tmdb:315635",
@@ -547,6 +519,20 @@
       "logo": "https://image.tmdb.org/t/p/w500/z1NmlOHGhFOt4cQJpyl9AHUtUsx.png"
     },
     {
+      "id": "tmdb:5255",
+      "type": "movie",
+      "name": "Polar Express",
+      "ids": {
+        "tmdb": 5255
+      },
+      "overview": "Esta es la historia de un jovencito en la víspera de Navidad quien aborda un poderoso y mágico tren que se dirige al hogar de Papá Noel, en el Polo Norte. Lo que se desarrolla es una aventura que sigue al dubitativo niño, quien toma un tren extraordinario al Polo Norte; durante este viaje, se embarca en una experiencia de autodescubrimiento que le muestra que las maravillas de la vida nunca se desvanecen para quienes creen.",
+      "year": 2004,
+      "poster": "https://image.tmdb.org/t/p/w342/ja6QGEUkP8t3wjjoHYvpRStomlT.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/5JfDtF6NJ8kShj153hRPiUCq1bW.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/5oolO5r6F0Gebkw8MR2kn4bghJu.png"
+    },
+    {
       "id": "tmdb:198663",
       "type": "movie",
       "name": "El corredor del laberinto",
@@ -559,48 +545,6 @@
       "posterShape": "poster",
       "backdrop": "https://image.tmdb.org/t/p/original/2ATUETtNDOAYkLi8ddsXVvl4yao.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/gCl51ndlCdLQc2w6sShpUCS6ZW8.png"
-    },
-    {
-      "id": "tmdb:1327819",
-      "type": "movie",
-      "name": "Hoppers",
-      "ids": {
-        "tmdb": 1327819
-      },
-      "overview": "Una amante de los animales aprovecha la oportunidad de utilizar una tecnología que coloca su conciencia en un castor robótico, descubriendo misterios dentro del mundo animal que van más allá de lo que podría haber imaginado.",
-      "year": 2026,
-      "poster": "https://image.tmdb.org/t/p/w342/hJRMZZv1WUKWMYQ73VB8hdFq8tq.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/jj3ohaYX5FdyUGb343hFxl4PXpT.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/gsD5xIliP0YFfjXETFInVvNuIVL.png"
-    },
-    {
-      "id": "tmdb:76600",
-      "type": "movie",
-      "name": "Avatar: El sentido del agua",
-      "ids": {
-        "tmdb": 76600
-      },
-      "overview": "Más de una década después de los acontecimientos de 'Avatar', los Na'vi Jake Sully, Neytiri y sus hijos viven en paz en los bosques de Pandora hasta que regresan los hombres del cielo. Entonces comienzan los problemas que persiguen sin descanso a la familia Sully, que decide hacer un gran sacrificio para mantener a su pueblo a salvo y seguir ellos con vida.",
-      "year": 2022,
-      "poster": "https://image.tmdb.org/t/p/w342/ckeTumMS4G31UQ9NNkmtW2QhfMF.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/zywwkL2P43ddZWZnH8E0SRICl5W.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/gUnPGTrgaip4dKd9W2e3WDXbhnF.png"
-    },
-    {
-      "id": "tmdb:429617",
-      "type": "movie",
-      "name": "Spider-Man: Lejos de casa",
-      "ids": {
-        "tmdb": 429617
-      },
-      "overview": "Peter Parker decide irse junto a MJ, Ned y el resto de sus amigos a pasar unas vacaciones a Europa. Sin embargo, el plan de Parker por dejar de lado sus superpoderes durante unas semanas se ven truncados cuando Nick Fury contacta con él para solicitarle ayuda para frenar el ataque de unas criaturas elementales que están causando el caos en el continente. En ese momento, Parker vuelve a ponerse el traje de Spider-Man para cumplir con su labor.",
-      "year": 2019,
-      "poster": "https://image.tmdb.org/t/p/w342/iKVR1ba3W1wCm9bVCcpnNvxQUWX.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/zXqDDiA52yIaR0Xp5LPUILnsex5.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/tLyQ8mOujA8Ko5ZIisiMAlcgkcM.png"
     },
     {
       "id": "tmdb:10681",
@@ -617,6 +561,20 @@
       "logo": "https://image.tmdb.org/t/p/w500/hYeoW9SW7EHzvAsA5HcVEJmNsuY.png"
     },
     {
+      "id": "tmdb:429617",
+      "type": "movie",
+      "name": "Spider-Man: Lejos de casa",
+      "ids": {
+        "tmdb": 429617
+      },
+      "overview": "Peter Parker decide irse junto a MJ, Ned y el resto de sus amigos a pasar unas vacaciones a Europa. Sin embargo, el plan de Parker por dejar de lado sus superpoderes durante unas semanas se ven truncados cuando Nick Fury contacta con él para solicitarle ayuda para frenar el ataque de unas criaturas elementales que están causando el caos en el continente. En ese momento, Parker vuelve a ponerse el traje de Spider-Man para cumplir con su labor.",
+      "year": 2019,
+      "poster": "https://image.tmdb.org/t/p/w342/iKVR1ba3W1wCm9bVCcpnNvxQUWX.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/zXqDDiA52yIaR0Xp5LPUILnsex5.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/tLyQ8mOujA8Ko5ZIisiMAlcgkcM.png"
+    },
+    {
       "id": "tmdb:862",
       "type": "movie",
       "name": "Toy Story",
@@ -631,32 +589,18 @@
       "logo": "https://image.tmdb.org/t/p/w500/eX8LcW1zdjxvWNB5ZsZuhPO7NtP.png"
     },
     {
-      "id": "tmdb:1519780",
+      "id": "tmdb:5255",
       "type": "movie",
-      "name": "El diario de Greg en Navidad: Volando voy",
+      "name": "Polar Express",
       "ids": {
-        "tmdb": 1519780
+        "tmdb": 5255
       },
-      "overview": "Con el estrés de las navidades a la vuelta de la esquina, la familia Heffley —para desgracia de Greg— toma una decisión a última hora: escaparse a una isla, a un resort todo incluido, para pegarse unas merecidas vacaciones y relajarse. Conforme les van ocurriendo una serie de divertidas peripecias, los Heffley descubren que el paraíso no es tan bonito como lo pintan. ¿Podrán salvar el viaje o su escapada a la isla acabará en desastre?",
-      "year": 2026,
-      "poster": "https://image.tmdb.org/t/p/w342/ax8BahPf1pPq8NfAqFz6sYnAcsb.jpg",
+      "overview": "Esta es la historia de un jovencito en la víspera de Navidad quien aborda un poderoso y mágico tren que se dirige al hogar de Papá Noel, en el Polo Norte. Lo que se desarrolla es una aventura que sigue al dubitativo niño, quien toma un tren extraordinario al Polo Norte; durante este viaje, se embarca en una experiencia de autodescubrimiento que le muestra que las maravillas de la vida nunca se desvanecen para quienes creen.",
+      "year": 2004,
+      "poster": "https://image.tmdb.org/t/p/w342/ja6QGEUkP8t3wjjoHYvpRStomlT.jpg",
       "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/gj6yKD11MobzqXazADhb78EbvSo.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/4dL8jRIYTtxKvzU7rPgHGIae6XF.png"
-    },
-    {
-      "id": "tmdb:150540",
-      "type": "movie",
-      "name": "Del revés (Inside Out)",
-      "ids": {
-        "tmdb": 150540
-      },
-      "overview": "Riley es una chica que disfruta o padece toda clase de sentimientos. Aunque su vida ha estado marcada por la Alegría, también se ve afectada por otro tipo de emociones. Lo que Riley no entiende muy bien es por qué motivo tiene que existir la Tristeza en su vida. Una serie de acontecimientos hacen que Alegría y Tristeza se mezclen en una peligrosa aventura que dará un vuelco al mundo de Riley.",
-      "year": 2015,
-      "poster": "https://image.tmdb.org/t/p/w342/sG3bHZWCMOZwhUq71WbPG9Vrrwc.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/71DtRC94gZy7k0pMJUrtGWbPtJV.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/7VPSEOjcicen7gQwdQsbMy5n3CG.png"
+      "backdrop": "https://image.tmdb.org/t/p/original/5JfDtF6NJ8kShj153hRPiUCq1bW.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/5oolO5r6F0Gebkw8MR2kn4bghJu.png"
     },
     {
       "id": "tmdb:354912",
@@ -673,18 +617,18 @@
       "logo": "https://image.tmdb.org/t/p/w500/A5WVnUk6qcSQla6yMsPW2nQ7VB3.png"
     },
     {
-      "id": "tmdb:12",
+      "id": "tmdb:1228710",
       "type": "movie",
-      "name": "Buscando a Nemo",
+      "name": "The Mandalorian and Grogu",
       "ids": {
-        "tmdb": 12
+        "tmdb": 1228710
       },
-      "overview": "Nemo, un pececillo, hijo único muy querido y protegido por su padre, ha sido capturado en un arrecife australiano y ahora vive en una pecera en la oficina de un dentista de Sidney. El tímido padre de Nemo se embarcará en una peligrosa aventura para rescatar a su hijo. Pero Nemo y sus nuevos amigos tienen también un astuto plan para escapar de la pecera y volver al mar.",
-      "year": 2003,
-      "poster": "https://image.tmdb.org/t/p/w342/jPhak722pNGxQIXSEfeWIUqBrO5.jpg",
+      "overview": "El Imperio ha caído y los señores de la guerra imperiales siguen dispersos por toda la galaxia. Mientras la incipiente Nueva República trabaja para proteger todo por lo que luchó la Rebelión, ha reclutado la ayuda del legendario cazarrecompensas mandaloriano Din Djarin y su joven aprendiz Grogu.",
+      "year": 2026,
+      "poster": "https://image.tmdb.org/t/p/w342/sWitU9IjgFwf6y1OrI0zUaL3GNa.jpg",
       "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/pMlXoaVBKG6gJ8vO4thujNZIofT.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/qTQug3WnJk9DLAbxoXLGqfagwIX.png"
+      "backdrop": "https://image.tmdb.org/t/p/original/fFvhG8pJi93BXzXmQ9eINjKM6tU.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/eKidr499bFyOOB5Z3dQcsXzaCnE.png"
     },
     {
       "id": "tmdb:284054",
@@ -699,6 +643,62 @@
       "posterShape": "poster",
       "backdrop": "https://image.tmdb.org/t/p/original/1OAkwZl1pTZEsR5oTdhDQgYTgcp.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/ziiBAvzCgF19C6lYZV6mfNzI6B9.png"
+    },
+    {
+      "id": "tmdb:181808",
+      "type": "movie",
+      "name": "Star Wars: Los últimos Jedi",
+      "ids": {
+        "tmdb": 181808
+      },
+      "overview": "La malvada Primera Orden se ha vuelto más poderosa y tiene contra las cuerdas a la Resistencia, liderada por la General Leia Organa. El piloto Poe Dameron encabeza una misión para intentar destruir un acorazado de la Primera Orden. Mientras tanto, la joven Rey tendrá que definir su futuro y su vocación, y el viejo jedi Luke Skywalker revaluar el significado de su vida.",
+      "year": 2017,
+      "poster": "https://image.tmdb.org/t/p/w342/7SNzh1fY3YJ8Y8MX93pZF5cJHaH.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/5TbfpAHCPgMD5eoir39sUChXtg2.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/sKU6BRiZsbBOG68VosP2VKhIKlt.png"
+    },
+    {
+      "id": "tmdb:8587",
+      "type": "movie",
+      "name": "El rey león",
+      "ids": {
+        "tmdb": 8587
+      },
+      "overview": "La sabana africana es el escenario en el que tienen lugar las aventuras de Simba, un pequeño león que es el heredero del trono. Sin embargo, se ve forzado a exiliarse al ser injustamente acusado de la muerte de su padre. Durante su destierro, hará buenas amistades y, finalmente, regresará para recuperar lo que legítimamente le corresponde.",
+      "year": 1994,
+      "poster": "https://image.tmdb.org/t/p/w342/b0MxU37dNmMwKtoPVYPKOZSIrIn.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/ztlWLlKCMhpkMMhfIWsYTcnEOJw.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/oIjNoucWBbtwk4TcJfsP0kffur0.png"
+    },
+    {
+      "id": "tmdb:10681",
+      "type": "movie",
+      "name": "WALL·E: Batallón de limpieza",
+      "ids": {
+        "tmdb": 10681
+      },
+      "overview": "En el año 2800, en un planeta Tierra devastado y sin vida, tras cientos de solitarios años haciendo aquello para lo que fue construido -limpiar el planeta de basura- el pequeño robot WALL•E descubre una nueva misión en su vida cuando se encuentra con una moderna y lustrosa robot exploradora llamada EVE. Ambos viajarán a lo largo de la galaxia y vivirán una emocionante e inolvidable aventura.",
+      "year": 2008,
+      "poster": "https://image.tmdb.org/t/p/w342/5CXpoYB2YAZRPBcv9pjkgR6tZ0X.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/58igFU1NqVPQN9bYhMg6IeE6mi3.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/hYeoW9SW7EHzvAsA5HcVEJmNsuY.png"
+    },
+    {
+      "id": "tmdb:447365",
+      "type": "movie",
+      "name": "Guardianes de la Galaxia: Volumen 3",
+      "ids": {
+        "tmdb": 447365
+      },
+      "overview": "La querida banda de los Guardianes se instala en Knowhere. Pero sus vidas no tardan en verse alteradas por los ecos del turbulento pasado de Rocket. Peter Quill, aún conmocionado por la pérdida de Gamora, debe reunir a su equipo en una peligrosa misión para salvar la vida de Rocket, una misión que, si no se completa con éxito, podría muy posiblemente conducir al final de los Guardianes tal y como los conocemos.",
+      "year": 2023,
+      "poster": "https://image.tmdb.org/t/p/w342/6GkKzdNosVAL7UGgwTtCHSxLQ67.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/g7p6k4XsYbvKZllMqCtMTb7mdO4.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/hWK6JS3cQBuwSyUJh60xrIxNvuk.png"
     }
   ]
 }
