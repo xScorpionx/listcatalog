@@ -1,6 +1,19 @@
 {
   "metas": [
     {
+      "id": "tmdb:133312",
+      "type": "series",
+      "name": "Vovô e Eu",
+      "ids": {
+        "tmdb": 133312
+      },
+      "overview": "El abuelo y yo es una telenovela mexicana producida por Pedro Damián para Televisa en el año 1992",
+      "year": 1992,
+      "poster": "https://image.tmdb.org/t/p/w342/uIBs2RHAhts3Umu6HMw1Pnw7jeo.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/blb1fgaAOThxbaKBsbdipW3vwH8.jpg"
+    },
+    {
       "id": "tmdb:19522",
       "type": "series",
       "name": "Curro Jiménez",
@@ -13,19 +26,6 @@
       "posterShape": "poster",
       "backdrop": "https://image.tmdb.org/t/p/original/2UvtyRHs1WaS7anMmx7fNTPJMWF.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/trj1lsbgPDmisUlFmvxnENaNlsR.png"
-    },
-    {
-      "id": "tmdb:133312",
-      "type": "series",
-      "name": "Vovô e Eu",
-      "ids": {
-        "tmdb": 133312
-      },
-      "overview": "El abuelo y yo es una telenovela mexicana producida por Pedro Damián para Televisa en el año 1992",
-      "year": 1992,
-      "poster": "https://image.tmdb.org/t/p/w342/uIBs2RHAhts3Umu6HMw1Pnw7jeo.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/blb1fgaAOThxbaKBsbdipW3vwH8.jpg"
     },
     {
       "id": "tmdb:22709",
@@ -96,32 +96,6 @@
       "backdrop": "https://image.tmdb.org/t/p/original/kF0FNCBcmOaJ8ehMaBTCiXfHvlq.jpg"
     },
     {
-      "id": "tmdb:6066",
-      "type": "series",
-      "name": "Verano Azul",
-      "ids": {
-        "tmdb": 6066
-      },
-      "overview": "Bea, Javi, Pancho, Desi, Quique, Tito y Piraña son unos chavales de diversas edades y procedencias que veranean en la localidad de Nerja (Málaga). Allí pasarán un verano inolvidable, entablando una especial amistad con los adultos Chanquete, un pescador del lugar que vive en un barco, y Julia, una pintora bohemia y melancólica, con los que compartirán muchas de las aventuras, emociones y descubrimientos propios de su edad.",
-      "year": 1981,
-      "poster": "https://image.tmdb.org/t/p/w342/mfRyMbvpssP5vSs3CQaRyGOGpT2.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/t0nmnfwO572EHDFrkfFAxhgd5Rc.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/zveeVTrf3h5Dm7LvcCJTjXlwztb.png"
-    },
-    {
-      "id": "tmdb:59164",
-      "type": "series",
-      "name": "Gran reserva",
-      "ids": {
-        "tmdb": 59164
-      },
-      "overview": "Gran Reserva es una mezcla de melodrama y thriller. Una historia familiar que gira en torno a tres familias de bodegueros riojanos: los Cortázar, representados por su patriarca Don Vicente, que consideran el vino como un lucrativo negocio, y los Reverte, encabezados por Doña Sofía, que creen que la viña y la tierra son una forma de vida. Pese a las diferencias, ambas familias viven en un equilibrio que se rompe de forma drástica cuando alguien intenta asesinar a Miguel, el primogénito de los Cortázar. La tercera familia en discordia, los Miranda, volverá en busca de la gloria perdida aunque eso les llevará a enfrentarse a los Cortázar y a los Reverte",
-      "year": 2010,
-      "poster": "https://image.tmdb.org/t/p/w342/nUAKJD0IClkZVx7aceXPGBxWZyy.jpg",
-      "posterShape": "poster"
-    },
-    {
       "id": "tmdb:72954",
       "type": "series",
       "name": "El capitán Barbanegra",
@@ -134,6 +108,18 @@
       "posterShape": "poster",
       "backdrop": "https://image.tmdb.org/t/p/original/dZa4aTqhhh9whvbsOxXpFaZkqVA.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/zukALkr1FZ3UQ8uv4sbMs2FtZok.png"
+    },
+    {
+      "id": "tmdb:59164",
+      "type": "series",
+      "name": "Gran reserva",
+      "ids": {
+        "tmdb": 59164
+      },
+      "overview": "Gran Reserva es una mezcla de melodrama y thriller. Una historia familiar que gira en torno a tres familias de bodegueros riojanos: los Cortázar, representados por su patriarca Don Vicente, que consideran el vino como un lucrativo negocio, y los Reverte, encabezados por Doña Sofía, que creen que la viña y la tierra son una forma de vida. Pese a las diferencias, ambas familias viven en un equilibrio que se rompe de forma drástica cuando alguien intenta asesinar a Miguel, el primogénito de los Cortázar. La tercera familia en discordia, los Miranda, volverá en busca de la gloria perdida aunque eso les llevará a enfrentarse a los Cortázar y a los Reverte",
+      "year": 2010,
+      "poster": "https://image.tmdb.org/t/p/w342/nUAKJD0IClkZVx7aceXPGBxWZyy.jpg",
+      "posterShape": "poster"
     },
     {
       "id": "tmdb:19699",
@@ -163,6 +149,20 @@
       "backdrop": "https://image.tmdb.org/t/p/original/t9UNjinV53Kfg1DHXr34aBHjLvp.jpg"
     },
     {
+      "id": "tmdb:6066",
+      "type": "series",
+      "name": "Verano Azul",
+      "ids": {
+        "tmdb": 6066
+      },
+      "overview": "Bea, Javi, Pancho, Desi, Quique, Tito y Piraña son unos chavales de diversas edades y procedencias que veranean en la localidad de Nerja (Málaga). Allí pasarán un verano inolvidable, entablando una especial amistad con los adultos Chanquete, un pescador del lugar que vive en un barco, y Julia, una pintora bohemia y melancólica, con los que compartirán muchas de las aventuras, emociones y descubrimientos propios de su edad.",
+      "year": 1981,
+      "poster": "https://image.tmdb.org/t/p/w342/mfRyMbvpssP5vSs3CQaRyGOGpT2.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/t0nmnfwO572EHDFrkfFAxhgd5Rc.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/zveeVTrf3h5Dm7LvcCJTjXlwztb.png"
+    },
+    {
       "id": "tmdb:76518",
       "type": "series",
       "name": "La mujer mosquetero",
@@ -174,19 +174,6 @@
       "poster": "https://image.tmdb.org/t/p/w342/CqGET1G1iiPuPmO48upEvdZERa.jpg",
       "posterShape": "poster",
       "backdrop": "https://image.tmdb.org/t/p/original/7PgKziNQyc39xCZ87qEFYANkSLB.jpg"
-    },
-    {
-      "id": "tmdb:7272",
-      "type": "series",
-      "name": "Celia",
-      "ids": {
-        "tmdb": 7272
-      },
-      "overview": "Enero de 1932, Celia Gálvez de Montalbán es una niña de 7 años de edad y vive en la Calle Serrano en Madrid con su familia. Celia tiene una manera ingeniosa de cuestionar el mundo que le rodea, sobre todo a los mayores; no les comprende y cree que complican las cosas demasiado. Su mundo es una mezcla entre la realidad y la fantasía, le fascinan los cuentos de hadas y cuestiona hasta la identidad de los reyes magos. Celia tiene un hermanito pequeño al que llama \"Cuchifritín\", y un papá y una mamá que la adoran, aunque no saben cómo ponerle solución a su comportamiento. Al principio, Celia está bajo el cuidado de Miss Nelly, una institutriz inglesa que tiene gran dificultad con la niña. Cuando ésta no puede soportar más las humillaciones de Celia, su madre acude a Doña Benita, una anciana de buen corazón pero con una imaginación tan grande y fantasiosa cómo la de la misma Celia; en lugar de cuidar de Celia, Doña Benita se vuelve una fiel compañera de juegos y aventuras para la niña. Al llegar el verano, Celia y su familia pasan unos días en la playa, y cuando sus papás se marchan a París, ella y Doña Benita pasan el resto del verano en la sierra con Juana, la doncella y Carlotica, una nueva amiga de Celia. Cuando un inocente juego de la niña pone en peligro la vida y la salud de Cuchifritín, el padre de la niña no ve alternativa más que enviarla a un convento a ser disciplinada por las monjas. Las religiosas también tienen dificultad manteniendo el orden cuando llega Celia; las clases son interrumpidas más de una vez y sus creíbles historias hacen creer a las monjas en la posibilidad de que el mundo haya llegado a su fin. Al acabar el curso, Celia participa en la función, pero esta acaba en desastre después de que Celia se entera de que sus padres tienen la intención de marcharse lejos y dejarla en el colegio a pasar el verano. Al llegar una vez más las vacaciones veraniegas, Celia se encuentra sola en el colegio lidiando con Doña \"Merlucines\". Su padre viene a hacerle una última visita antes de marcharse y juntos visitan un circo, el cual inspira a Celia a escribir sobre sus propias aventuras después de marcharse con los titiriteros en la imaginación.",
-      "year": 1993,
-      "poster": "https://image.tmdb.org/t/p/w342/dDJxMY7HxoqbZhPgh34KljS4aXT.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/eRhCgvJCZbX3oIwwb0KoLmdbA8J.jpg"
     },
     {
       "id": "tmdb:63842",
@@ -202,6 +189,32 @@
       "logo": "https://image.tmdb.org/t/p/w500/tqa2MAaMl5H4FHnlQnUi1xk4xlV.png"
     },
     {
+      "id": "tmdb:7272",
+      "type": "series",
+      "name": "Celia",
+      "ids": {
+        "tmdb": 7272
+      },
+      "overview": "Enero de 1932, Celia Gálvez de Montalbán es una niña de 7 años de edad y vive en la Calle Serrano en Madrid con su familia. Celia tiene una manera ingeniosa de cuestionar el mundo que le rodea, sobre todo a los mayores; no les comprende y cree que complican las cosas demasiado. Su mundo es una mezcla entre la realidad y la fantasía, le fascinan los cuentos de hadas y cuestiona hasta la identidad de los reyes magos. Celia tiene un hermanito pequeño al que llama \"Cuchifritín\", y un papá y una mamá que la adoran, aunque no saben cómo ponerle solución a su comportamiento. Al principio, Celia está bajo el cuidado de Miss Nelly, una institutriz inglesa que tiene gran dificultad con la niña. Cuando ésta no puede soportar más las humillaciones de Celia, su madre acude a Doña Benita, una anciana de buen corazón pero con una imaginación tan grande y fantasiosa cómo la de la misma Celia; en lugar de cuidar de Celia, Doña Benita se vuelve una fiel compañera de juegos y aventuras para la niña. Al llegar el verano, Celia y su familia pasan unos días en la playa, y cuando sus papás se marchan a París, ella y Doña Benita pasan el resto del verano en la sierra con Juana, la doncella y Carlotica, una nueva amiga de Celia. Cuando un inocente juego de la niña pone en peligro la vida y la salud de Cuchifritín, el padre de la niña no ve alternativa más que enviarla a un convento a ser disciplinada por las monjas. Las religiosas también tienen dificultad manteniendo el orden cuando llega Celia; las clases son interrumpidas más de una vez y sus creíbles historias hacen creer a las monjas en la posibilidad de que el mundo haya llegado a su fin. Al acabar el curso, Celia participa en la función, pero esta acaba en desastre después de que Celia se entera de que sus padres tienen la intención de marcharse lejos y dejarla en el colegio a pasar el verano. Al llegar una vez más las vacaciones veraniegas, Celia se encuentra sola en el colegio lidiando con Doña \"Merlucines\". Su padre viene a hacerle una última visita antes de marcharse y juntos visitan un circo, el cual inspira a Celia a escribir sobre sus propias aventuras después de marcharse con los titiriteros en la imaginación.",
+      "year": 1993,
+      "poster": "https://image.tmdb.org/t/p/w342/dDJxMY7HxoqbZhPgh34KljS4aXT.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/eRhCgvJCZbX3oIwwb0KoLmdbA8J.jpg"
+    },
+    {
+      "id": "tmdb:101786",
+      "type": "series",
+      "name": "La Barraca",
+      "ids": {
+        "tmdb": 101786
+      },
+      "overview": "La barraca es una serie de televisión dirigida por León Klimovsky y estrenada por Televisión española en 1979. La serie se basa en la novela homónima de Vicente Blasco Ibáñez, adaptada por Manuel Mur Oti y con música de Alfonso Santisteban. La sintonía de apertura, Si al final, estaba cantada por Victoria Abril. El 30 de marzo de 2009 la serie fue reestrenada en la página web de Radio Televisión Española,​ donde se pueden ver íntegros todos los capítulos y de forma permanente.",
+      "year": 1979,
+      "poster": "https://image.tmdb.org/t/p/w342/reQ6jlDPx6cBUcAvGTMn4pfoeX4.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/5uz5tAALSsxoe3fCUbIv2HZtvY6.jpg"
+    },
+    {
       "id": "tmdb:271269",
       "type": "series",
       "name": "Sofía",
@@ -211,6 +224,18 @@
       "overview": "Todo comienza en Corfú (Grecia), en el verano de 1961. El Palacio Real de Mon Repos, residencia de verano de la familia real griega, amanece en plena actividad. El servicio se afana en preparar la casa para recibir a unos ilustres huéspedes: los \"Barcelona\", que no son otros que la familia real española en el exilio. El motivo de la visita es formalizar la relación entre Sofía, la hija mayor de los reyes de Grecia Pablo y Federica, con Juan Carlos, el hijo de Juan de Borbón y María de las Mercedes. Ambos jóvenes intimaron en Londres, durante la boda de los duques de Kent, y ese encuentro ha fructificado en un amor que ha ido creciendo con el paso de los meses.",
       "year": 2011,
       "poster": "https://image.tmdb.org/t/p/w342/7ZQTynO8C3PpOg1HHo8vhimBY0g.jpg",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tmdb:71155",
+      "type": "series",
+      "name": "Al filo de la ley",
+      "ids": {
+        "tmdb": 71155
+      },
+      "overview": "El protagonista de la serie es Gonzalo Álvarez, el dueño del bufete, que es muy conocido en la profesión por su eficacia, suele centrarse en los casos que dan fama y dinero al bufete, aunque también lucha contra las injusticias sociales. Su mano derecha es Patricia Muñoz, una abogada fría, cínica y brillante que arrasa en los juicios con su estilo impecable y sus argumentos irrefutables, su ojo derecho será Alex Villar, el hijo de Ricardo Villar, un antiguo socio de Gonzalo que murió en extrañas circunstancias durante la transición. Alex destacará por defender las causas perdidas y por su tira y afloja con Elena Castro, la cuarta protagonista, que entrará a formar parte del bufete tras vencer a Gonzalo en un juicio en el que demostró su implicación en los casos. Elena fue novia de Alex hace mucho tiempo y ahora tendrán que trabajar juntos.",
+      "year": 2005,
+      "poster": "https://image.tmdb.org/t/p/w342/lgFqKpBIJbb1oqMO2fBGaH1GB0V.jpg",
       "posterShape": "poster"
     },
     {
@@ -227,42 +252,17 @@
       "backdrop": "https://image.tmdb.org/t/p/original/LnVqyg8OdgAX2Wqm9aZZdp84cH.jpg"
     },
     {
-      "id": "tmdb:101786",
+      "id": "tmdb:236489",
       "type": "series",
-      "name": "La Barraca",
+      "name": "Un País Para Comerselo",
       "ids": {
-        "tmdb": 101786
+        "tmdb": 236489
       },
-      "overview": "La barraca es una serie de televisión dirigida por León Klimovsky y estrenada por Televisión española en 1979. La serie se basa en la novela homónima de Vicente Blasco Ibáñez, adaptada por Manuel Mur Oti y con música de Alfonso Santisteban. La sintonía de apertura, Si al final, estaba cantada por Victoria Abril. El 30 de marzo de 2009 la serie fue reestrenada en la página web de Radio Televisión Española,​ donde se pueden ver íntegros todos los capítulos y de forma permanente.",
-      "year": 1979,
-      "poster": "https://image.tmdb.org/t/p/w342/reQ6jlDPx6cBUcAvGTMn4pfoeX4.jpg",
+      "overview": "Un país para comérselo: una serie de documentales, protagonizados por Imanol Arias y por Juan Echanove, en la primera y segunda temporada, y Ana Duato, en la tercera y cuarta, que se adentran por las tierras de España para investigar la gastronomía y los paisajes, y para encontrar en la diversidad nuestras raíces comunes.",
+      "year": 2010,
+      "poster": "https://image.tmdb.org/t/p/w342/cwyGrvVkxviNoj1LH01lsUSMNyu.jpg",
       "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/5uz5tAALSsxoe3fCUbIv2HZtvY6.jpg"
-    },
-    {
-      "id": "tmdb:74416",
-      "type": "series",
-      "name": "Fortunata y Jacinta",
-      "ids": {
-        "tmdb": 74416
-      },
-      "overview": "El aristócrata Juan de Santa Cruz conoce a Fortunata, una muchacha de origen humilde, y entre ambos surge un amor apasionado; pero su madre decide casarle con su sobrina Jacinta.",
-      "year": 1980,
-      "poster": "https://image.tmdb.org/t/p/w342/k52kUTh5qda1mNcQX4VG5kVLJnI.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/36zMkv6ErriT3EbfkPkXoPTPeBi.jpg"
-    },
-    {
-      "id": "tmdb:71155",
-      "type": "series",
-      "name": "Al filo de la ley",
-      "ids": {
-        "tmdb": 71155
-      },
-      "overview": "El protagonista de la serie es Gonzalo Álvarez, el dueño del bufete, que es muy conocido en la profesión por su eficacia, suele centrarse en los casos que dan fama y dinero al bufete, aunque también lucha contra las injusticias sociales. Su mano derecha es Patricia Muñoz, una abogada fría, cínica y brillante que arrasa en los juicios con su estilo impecable y sus argumentos irrefutables, su ojo derecho será Alex Villar, el hijo de Ricardo Villar, un antiguo socio de Gonzalo que murió en extrañas circunstancias durante la transición. Alex destacará por defender las causas perdidas y por su tira y afloja con Elena Castro, la cuarta protagonista, que entrará a formar parte del bufete tras vencer a Gonzalo en un juicio en el que demostró su implicación en los casos. Elena fue novia de Alex hace mucho tiempo y ahora tendrán que trabajar juntos.",
-      "year": 2005,
-      "poster": "https://image.tmdb.org/t/p/w342/lgFqKpBIJbb1oqMO2fBGaH1GB0V.jpg",
-      "posterShape": "poster"
+      "backdrop": "https://image.tmdb.org/t/p/original/ufGW7mhOG2Gbn0tRmB5LHW5JZKo.jpg"
     },
     {
       "id": "tmdb:62975",
