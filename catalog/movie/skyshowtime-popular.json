@@ -43,20 +43,6 @@
       "logo": "https://image.tmdb.org/t/p/w500/q1wWpsQ8rSfwstJsAh5NoodtpLI.png"
     },
     {
-      "id": "tmdb:16869",
-      "type": "movie",
-      "name": "Malditos bastardos",
-      "ids": {
-        "tmdb": 16869
-      },
-      "overview": "Segunda Guerra Mundial. Durante la ocupación de Francia por los alemanes, Shosanna Dreyfus presencia la ejecución de su familia por orden del coronel nazi Hans Landa. Ella consigue huir a París, donde adopta una nueva identidad como propietaria de un cine. En otro lugar de Europa, el teniente Aldo Raine adiestra a un grupo de soldados judíos \"Los bastardos\" para atacar objetivos concretos. Los hombres de Raine y una actriz alemana, que trabaja para los aliados, deben llevar a cabo una misión que hará caer a los jefes del Tercer Reich. El destino quiere que todos se encuentren bajo la marquesina de un cine donde Shosanna espera para vengarse.",
-      "year": 2009,
-      "poster": "https://image.tmdb.org/t/p/w342/zO4RPoYUv8S0na2K1Sff9wU3Sg2.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/t4pXMqWkYQdwSNS0V5UT6XX6goI.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/ynL1F2jvOnimVDulMvaHKHzxNw1.png"
-    },
-    {
       "id": "tmdb:13",
       "type": "movie",
       "name": "Forrest Gump",
@@ -83,6 +69,20 @@
       "posterShape": "poster",
       "backdrop": "https://image.tmdb.org/t/p/original/HxkJiGgCJ2HMMdhadajrR1q8pB.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/jzl1BrLytFdkBDlT54ZrKSsHfZw.png"
+    },
+    {
+      "id": "tmdb:16869",
+      "type": "movie",
+      "name": "Malditos bastardos",
+      "ids": {
+        "tmdb": 16869
+      },
+      "overview": "Segunda Guerra Mundial. Durante la ocupación de Francia por los alemanes, Shosanna Dreyfus presencia la ejecución de su familia por orden del coronel nazi Hans Landa. Ella consigue huir a París, donde adopta una nueva identidad como propietaria de un cine. En otro lugar de Europa, el teniente Aldo Raine adiestra a un grupo de soldados judíos \"Los bastardos\" para atacar objetivos concretos. Los hombres de Raine y una actriz alemana, que trabaja para los aliados, deben llevar a cabo una misión que hará caer a los jefes del Tercer Reich. El destino quiere que todos se encuentren bajo la marquesina de un cine donde Shosanna espera para vengarse.",
+      "year": 2009,
+      "poster": "https://image.tmdb.org/t/p/w342/zO4RPoYUv8S0na2K1Sff9wU3Sg2.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/t4pXMqWkYQdwSNS0V5UT6XX6goI.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/ynL1F2jvOnimVDulMvaHKHzxNw1.png"
     },
     {
       "id": "tmdb:980431",
@@ -113,34 +113,6 @@
       "logo": "https://image.tmdb.org/t/p/w500/gOhYHh1qdjqa2cOTjuN3t09Q9gW.png"
     },
     {
-      "id": "tmdb:240",
-      "type": "movie",
-      "name": "El padrino II",
-      "ids": {
-        "tmdb": 240
-      },
-      "overview": "Continuación de la saga de los Corleone con dos historias paralelas: la elección de Michael Corleone como jefe de los negocios familiares y los orígenes del patriarca, el ya fallecido Don Vito, primero en Sicilia y luego en Estados Unidos, donde, empezando desde abajo, llegó a ser un poderosísimo jefe de la mafia de Nueva York.",
-      "year": 1974,
-      "poster": "https://image.tmdb.org/t/p/w342/mbry0W5PRylSUHsYzdiY2FSJwze.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/oTeNCx1a5Y2StS8YygrpM31fMxn.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/e2lzBYacPUdAqBCUXsUHW1aD5Ui.png"
-    },
-    {
-      "id": "tmdb:105",
-      "type": "movie",
-      "name": "Regreso al futuro",
-      "ids": {
-        "tmdb": 105
-      },
-      "overview": "El adolescente Marty McFly es amigo de Doc, un científico al que todos toman por loco. Cuando Doc crea una máquina para viajar en el tiempo, un error fortuito hace que Marty llegue a 1955, año en el que sus futuros padres aún no se habían conocido. Después de impedir su primer encuentro, deberá conseguir que se conozcan y se casen; de lo contrario, su existencia no sería posible.",
-      "year": 1985,
-      "poster": "https://image.tmdb.org/t/p/w342/owk40tn1sFJmC7bhamEpmhdZPKa.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/2JY9wBftUuZIKvQD24Hg4PPKYsw.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/5JXadtO0qMHVfyec6ixR9Tmge3x.png"
-    },
-    {
       "id": "tmdb:936075",
       "type": "movie",
       "name": "Michael",
@@ -169,18 +141,32 @@
       "logo": "https://image.tmdb.org/t/p/w500/w6dMatJzyyVtmE8JVGnNjviapnv.png"
     },
     {
-      "id": "tmdb:808",
+      "id": "tmdb:105",
       "type": "movie",
-      "name": "Shrek",
+      "name": "Regreso al futuro",
       "ids": {
-        "tmdb": 808
+        "tmdb": 105
       },
-      "overview": "Hace mucho, mucho tiempo, en una lejanísima ciénaga vivía un intratable ogro llamado Shrek. Pero de repente, un día, su absoluta soledad se ve interrumpida por una invasión de sorprendentes personajes de cuento. Hay ratoncitos ciegos en su comida, un enorme y malísimo lobo en su cama, tres cerditos sin hogar y otros muchos seres increíbles que han sido deportados de su reino por el malvado Lord Farquaad. Para conseguir salvar su terreno, y de paso a sí mismo, Shrek hace un pacto con Farquaad y emprende viaje para conseguir que la preciosa princesa Fiona sea la novia del Lord. En tan importante misión le acompañan un burro chistoso, dispuesto a hacer cualquier cosa por Shrek. Todo, menos estarse calladito. Rescatar a la princesa de una dragona enamoradiza que suelta fuego al respirar va a resultar una tontería comparado con lo que ocurre cuando el oscuro secreto que la joven guardaba es revelado.",
-      "year": 2001,
-      "poster": "https://image.tmdb.org/t/p/w342/gR8k4gDube2H4caQTDkgiJueRCz.jpg",
+      "overview": "El adolescente Marty McFly es amigo de Doc, un científico al que todos toman por loco. Cuando Doc crea una máquina para viajar en el tiempo, un error fortuito hace que Marty llegue a 1955, año en el que sus futuros padres aún no se habían conocido. Después de impedir su primer encuentro, deberá conseguir que se conozcan y se casen; de lo contrario, su existencia no sería posible.",
+      "year": 1985,
+      "poster": "https://image.tmdb.org/t/p/w342/owk40tn1sFJmC7bhamEpmhdZPKa.jpg",
       "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/aITkQxpL0MKdPrFqEokupEO2OD7.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/cG7OAQ70wQHI3Ala2fen5r3hOlY.png"
+      "backdrop": "https://image.tmdb.org/t/p/original/2JY9wBftUuZIKvQD24Hg4PPKYsw.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/5JXadtO0qMHVfyec6ixR9Tmge3x.png"
+    },
+    {
+      "id": "tmdb:240",
+      "type": "movie",
+      "name": "El padrino II",
+      "ids": {
+        "tmdb": 240
+      },
+      "overview": "Continuación de la saga de los Corleone con dos historias paralelas: la elección de Michael Corleone como jefe de los negocios familiares y los orígenes del patriarca, el ya fallecido Don Vito, primero en Sicilia y luego en Estados Unidos, donde, empezando desde abajo, llegó a ser un poderosísimo jefe de la mafia de Nueva York.",
+      "year": 1974,
+      "poster": "https://image.tmdb.org/t/p/w342/mbry0W5PRylSUHsYzdiY2FSJwze.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/oTeNCx1a5Y2StS8YygrpM31fMxn.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/e2lzBYacPUdAqBCUXsUHW1aD5Ui.png"
     },
     {
       "id": "tmdb:424",
@@ -195,6 +181,20 @@
       "posterShape": "poster",
       "backdrop": "https://image.tmdb.org/t/p/original/doTbKYSihM8NUJ1nSrUutbiDGOY.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/3zYgwmVJgV0rz7aIlVFREEJuxbm.png"
+    },
+    {
+      "id": "tmdb:808",
+      "type": "movie",
+      "name": "Shrek",
+      "ids": {
+        "tmdb": 808
+      },
+      "overview": "Hace mucho, mucho tiempo, en una lejanísima ciénaga vivía un intratable ogro llamado Shrek. Pero de repente, un día, su absoluta soledad se ve interrumpida por una invasión de sorprendentes personajes de cuento. Hay ratoncitos ciegos en su comida, un enorme y malísimo lobo en su cama, tres cerditos sin hogar y otros muchos seres increíbles que han sido deportados de su reino por el malvado Lord Farquaad. Para conseguir salvar su terreno, y de paso a sí mismo, Shrek hace un pacto con Farquaad y emprende viaje para conseguir que la preciosa princesa Fiona sea la novia del Lord. En tan importante misión le acompañan un burro chistoso, dispuesto a hacer cualquier cosa por Shrek. Todo, menos estarse calladito. Rescatar a la princesa de una dragona enamoradiza que suelta fuego al respirar va a resultar una tontería comparado con lo que ocurre cuando el oscuro secreto que la joven guardaba es revelado.",
+      "year": 2001,
+      "poster": "https://image.tmdb.org/t/p/w342/gR8k4gDube2H4caQTDkgiJueRCz.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/aITkQxpL0MKdPrFqEokupEO2OD7.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/cG7OAQ70wQHI3Ala2fen5r3hOlY.png"
     },
     {
       "id": "tmdb:98",
@@ -239,20 +239,6 @@
       "logo": "https://image.tmdb.org/t/p/w500/zM9COozSFJqIGXhNWiwuitxk6QP.png"
     },
     {
-      "id": "tmdb:857",
-      "type": "movie",
-      "name": "Salvar al soldado Ryan",
-      "ids": {
-        "tmdb": 857
-      },
-      "overview": "Segunda Guerra Mundial, 1944. Tras el desembarco de los Aliados en Normandía, a un grupo de soldados americanos se le encomienda una peligrosa misión: poner a salvo al soldado James Ryan. Los hombres de la patrulla del capitán John Miller deben arriesgar sus vidas para encontrar a este soldado, cuyos tres hermanos han muerto en la guerra. Lo único que se sabe del soldado Ryan es que se lanzó con su escuadrón de paracaidistas detrás de las líneas enemigas.",
-      "year": 1998,
-      "poster": "https://image.tmdb.org/t/p/w342/dcKfD8xWf8XnS3tHVp7v331wdNT.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/huSFCfl3MK91EJHTEon0rhTjzCz.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/ykrOjR8kwwQ03QPfHSHkfetw8vu.png"
-    },
-    {
       "id": "tmdb:575265",
       "type": "movie",
       "name": "Misión: Imposible - Sentencia final",
@@ -267,32 +253,18 @@
       "logo": "https://image.tmdb.org/t/p/w500/q7R1iTKFhYAevIj2ODUTPsFg4G8.png"
     },
     {
-      "id": "tmdb:6977",
+      "id": "tmdb:857",
       "type": "movie",
-      "name": "No es país para viejos",
+      "name": "Salvar al soldado Ryan",
       "ids": {
-        "tmdb": 6977
+        "tmdb": 857
       },
-      "overview": "El veterano de la Guerra de Vietnam ahora cazador Llewellyn Moss descubre por casualidad una sangrienta escena en algún lugar de la frontera entre Texas y México, mientras estaba cazando algunos animales en el árido paisaje. Se trata de un negocio que se cerró mal entre contrabandistas de drogas y algunos hombres locales de la zona, provocando la muerte de varios de ellos. Además de los cuerpos y paquetes de heroína, Llewellyn descubre en una maleta algo más de dos millones de dólares. Cuando Llewellyn toma la maleta con el dinero, provoca una reacción en cadena de catastrófica violencia y una carrera sangrienta de los que quieren darle caza.",
-      "year": 2007,
-      "poster": "https://image.tmdb.org/t/p/w342/x9sQnOXhvec93L6cfWMGIx7BS4h.jpg",
+      "overview": "Segunda Guerra Mundial, 1944. Tras el desembarco de los Aliados en Normandía, a un grupo de soldados americanos se le encomienda una peligrosa misión: poner a salvo al soldado James Ryan. Los hombres de la patrulla del capitán John Miller deben arriesgar sus vidas para encontrar a este soldado, cuyos tres hermanos han muerto en la guerra. Lo único que se sabe del soldado Ryan es que se lanzó con su escuadrón de paracaidistas detrás de las líneas enemigas.",
+      "year": 1998,
+      "poster": "https://image.tmdb.org/t/p/w342/dcKfD8xWf8XnS3tHVp7v331wdNT.jpg",
       "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/3gqrxjbXUWI1fi3wCEtBIXqCeJN.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/zlBQtRXKCGmyqcVMNFYLw1eLPfd.png"
-    },
-    {
-      "id": "tmdb:10191",
-      "type": "movie",
-      "name": "Cómo entrenar a tu dragón",
-      "ids": {
-        "tmdb": 10191
-      },
-      "overview": "Ambientada en el mítico mundo de los rudos vikingos y los dragones salvajes, y basada en el libro infantil de Cressida Cowell, esta comedia de acción narra la historia de Hipo, un vikingo adolescente que no encaja exactamente en la antiquísima reputación de su tribu como cazadores de dragones. El mundo de Hipo se trastoca al encontrar a un dragón que le desafía a él y a sus compañeros vikingos, a ver el mundo desde un punto de vista totalmente diferente.",
-      "year": 2010,
-      "poster": "https://image.tmdb.org/t/p/w342/vUF9bN3pT99IgdRMSInG0YSqPCN.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/dvNg4EzuhsSyNpVeMzHR3ep59sJ.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/kApyKGMzbhUybpdBZf2GUZJC4my.png"
+      "backdrop": "https://image.tmdb.org/t/p/original/huSFCfl3MK91EJHTEon0rhTjzCz.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/ykrOjR8kwwQ03QPfHSHkfetw8vu.png"
     },
     {
       "id": "tmdb:489",
@@ -307,6 +279,20 @@
       "posterShape": "poster",
       "backdrop": "https://image.tmdb.org/t/p/original/kIg7Pb9SU90QUDEaL0RnF2QV1c1.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/ckzfDl27l5UThXy1GUO5G3PQmlq.png"
+    },
+    {
+      "id": "tmdb:10191",
+      "type": "movie",
+      "name": "Cómo entrenar a tu dragón",
+      "ids": {
+        "tmdb": 10191
+      },
+      "overview": "Ambientada en el mítico mundo de los rudos vikingos y los dragones salvajes, y basada en el libro infantil de Cressida Cowell, esta comedia de acción narra la historia de Hipo, un vikingo adolescente que no encaja exactamente en la antiquísima reputación de su tribu como cazadores de dragones. El mundo de Hipo se trastoca al encontrar a un dragón que le desafía a él y a sus compañeros vikingos, a ver el mundo desde un punto de vista totalmente diferente.",
+      "year": 2010,
+      "poster": "https://image.tmdb.org/t/p/w342/vUF9bN3pT99IgdRMSInG0YSqPCN.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/dvNg4EzuhsSyNpVeMzHR3ep59sJ.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/kApyKGMzbhUybpdBZf2GUZJC4my.png"
     },
     {
       "id": "tmdb:20352",
@@ -337,6 +323,20 @@
       "logo": "https://image.tmdb.org/t/p/w500/cG21XcsSGnwuwbARB1dkZjTIG30.png"
     },
     {
+      "id": "tmdb:6977",
+      "type": "movie",
+      "name": "No es país para viejos",
+      "ids": {
+        "tmdb": 6977
+      },
+      "overview": "El veterano de la Guerra de Vietnam ahora cazador Llewellyn Moss descubre por casualidad una sangrienta escena en algún lugar de la frontera entre Texas y México, mientras estaba cazando algunos animales en el árido paisaje. Se trata de un negocio que se cerró mal entre contrabandistas de drogas y algunos hombres locales de la zona, provocando la muerte de varios de ellos. Además de los cuerpos y paquetes de heroína, Llewellyn descubre en una maleta algo más de dos millones de dólares. Cuando Llewellyn toma la maleta con el dinero, provoca una reacción en cadena de catastrófica violencia y una carrera sangrienta de los que quieren darle caza.",
+      "year": 2007,
+      "poster": "https://image.tmdb.org/t/p/w342/x9sQnOXhvec93L6cfWMGIx7BS4h.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/3gqrxjbXUWI1fi3wCEtBIXqCeJN.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/zlBQtRXKCGmyqcVMNFYLw1eLPfd.png"
+    },
+    {
       "id": "tmdb:578",
       "type": "movie",
       "name": "Tiburón",
@@ -349,34 +349,6 @@
       "posterShape": "poster",
       "backdrop": "https://image.tmdb.org/t/p/original/4oEI7gHVlMGGKvbJVUQbS2gKBNe.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/4Cnu0SvBTJmJvUHBXBmA6jYNOkU.png"
-    },
-    {
-      "id": "tmdb:1234821",
-      "type": "movie",
-      "name": "Jurassic World: El renacer",
-      "ids": {
-        "tmdb": 1234821
-      },
-      "overview": "Cinco años después de los eventos de \"Dominion\", la ecología del planeta ha demostrado ser insoportable para los dinosaurios, donde los pocos que quedan viven aislados en las regiones ecuatoriales. Zora Bennett es contratada para dirigir a un equipo de especialistas cuyo objetivo es conseguir el material genético de las tres criaturas más grandes, las cuales tienen en su ADN la clave para fabricar un medicamento que aportará grandes beneficios a la humanidad. Pero la operación se cruzará con una familia cuyo barco volcó y todos acabarán en una isla prohibida ocupada por dinosaurios de numerosas especies, donde tendrán que hacer lo imposible para sobrevivir.",
-      "year": 2025,
-      "poster": "https://image.tmdb.org/t/p/w342/2sbGd7kDhMicDkT097FR9a2JyGU.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/bvZ4vdcVQEIDm5NLCb4ZxIn2WqN.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/aSdhD1eDGbWN0sd6IedxFBEY4cc.png"
-    },
-    {
-      "id": "tmdb:85",
-      "type": "movie",
-      "name": "En busca del arca perdida",
-      "ids": {
-        "tmdb": 85
-      },
-      "overview": "Año 1936, Indiana Jones es un profesor de arqueología, dispuesto a correr peligrosas aventuras con tal de conseguir valiosas reliquias históricas. Después de una infructuosa misión en Sudamérica, el gobierno estadounidense le encarga la búsqueda del Arca de la Alianza, donde se conservan las Tablas de la Ley que Dios entregó a Moisés. Según la leyenda, quien las posea tendrá un poder absoluto, razón por la cual también la buscan los nazis.",
-      "year": 1981,
-      "poster": "https://image.tmdb.org/t/p/w342/tECLVwLCMexSkls33RTCwedRZ6d.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/klNR7FUpYPepTUcIKNp9WhyiczJ.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/ql6eKGJhaovo0QnJLnwtebddSGq.png"
     },
     {
       "id": "tmdb:9502",
@@ -393,18 +365,46 @@
       "logo": "https://image.tmdb.org/t/p/w500/8WKDWnKfoG0IdhBikwif9XWlRrX.png"
     },
     {
-      "id": "tmdb:601",
+      "id": "tmdb:454626",
       "type": "movie",
-      "name": "E.T., el extraterrestre",
+      "name": "Sonic: La película",
       "ids": {
-        "tmdb": 601
+        "tmdb": 454626
       },
-      "overview": "Un pequeño ser de otro planeta se queda abandonado en la Tierra cuando su nave se marcha olvidándose de él. Tiene miedo. Está completamente solo, pero se hará amigo de un niño, que lo esconde en su casa. El niño y sus hermanos intentarán encontrar la forma de que el pequeño extraterrestre regrese a su planeta antes de que los científicos y la policía lo encuentren.",
-      "year": 1982,
-      "poster": "https://image.tmdb.org/t/p/w342/ojvKem8WUzRK5PLvO7wTuAFinnz.jpg",
+      "overview": "Sonic, el descarado erizo azul basado en la famosa serie de videojuegos de Sega, vivirá aventuras y desventuras cuando conoce a su amigo humano y policía, Tom Wachowski. Sonic y Tom unirán sus fuerzas para tratar de detener los planes del malvado Dr. Robotnik, que intenta atrapar a Sonic con el fin de emplear sus inmensos poderes para dominar el mundo.",
+      "year": 2020,
+      "poster": "https://image.tmdb.org/t/p/w342/rK25c71fYVi0Bv7RrTChK7NAQjC.jpg",
       "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/swr1MOdJuionDNYfeR5zvAmnvVJ.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/jlgA3wk1zxCdsCZHWFpaR1KzBci.png"
+      "backdrop": "https://image.tmdb.org/t/p/original/1NNFH01APbTRj3xbxRM3xqM3OuN.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/lJGjuEDQZbXtwTbRjLJOBnSFtvo.png"
+    },
+    {
+      "id": "tmdb:85",
+      "type": "movie",
+      "name": "En busca del arca perdida",
+      "ids": {
+        "tmdb": 85
+      },
+      "overview": "Año 1936, Indiana Jones es un profesor de arqueología, dispuesto a correr peligrosas aventuras con tal de conseguir valiosas reliquias históricas. Después de una infructuosa misión en Sudamérica, el gobierno estadounidense le encarga la búsqueda del Arca de la Alianza, donde se conservan las Tablas de la Ley que Dios entregó a Moisés. Según la leyenda, quien las posea tendrá un poder absoluto, razón por la cual también la buscan los nazis.",
+      "year": 1981,
+      "poster": "https://image.tmdb.org/t/p/w342/tECLVwLCMexSkls33RTCwedRZ6d.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/klNR7FUpYPepTUcIKNp9WhyiczJ.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/ql6eKGJhaovo0QnJLnwtebddSGq.png"
+    },
+    {
+      "id": "tmdb:1234821",
+      "type": "movie",
+      "name": "Jurassic World: El renacer",
+      "ids": {
+        "tmdb": 1234821
+      },
+      "overview": "Cinco años después de los eventos de \"Dominion\", la ecología del planeta ha demostrado ser insoportable para los dinosaurios, donde los pocos que quedan viven aislados en las regiones ecuatoriales. Zora Bennett es contratada para dirigir a un equipo de especialistas cuyo objetivo es conseguir el material genético de las tres criaturas más grandes, las cuales tienen en su ADN la clave para fabricar un medicamento que aportará grandes beneficios a la humanidad. Pero la operación se cruzará con una familia cuyo barco volcó y todos acabarán en una isla prohibida ocupada por dinosaurios de numerosas especies, donde tendrán que hacer lo imposible para sobrevivir.",
+      "year": 2025,
+      "poster": "https://image.tmdb.org/t/p/w342/2sbGd7kDhMicDkT097FR9a2JyGU.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/bvZ4vdcVQEIDm5NLCb4ZxIn2WqN.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/aSdhD1eDGbWN0sd6IedxFBEY4cc.png"
     },
     {
       "id": "tmdb:1273221",
@@ -421,32 +421,18 @@
       "logo": "https://image.tmdb.org/t/p/w500/dc4eVKjO1t5P2RqeH0D9WAM2Gt4.png"
     },
     {
-      "id": "tmdb:1091",
+      "id": "tmdb:601",
       "type": "movie",
-      "name": "La cosa (El enigma de otro mundo)",
+      "name": "E.T., el extraterrestre",
       "ids": {
-        "tmdb": 1091
+        "tmdb": 601
       },
-      "overview": "En una estación experimental de la Antártida, un equipo de investigadores descubre a un ente extraño venido del espacio, que según todos los indicios ha permanecido enterrado en la nieve durante más de 100.000 años. Al descongelarse, experimenta una metamorfosis sorprendente...",
+      "overview": "Un pequeño ser de otro planeta se queda abandonado en la Tierra cuando su nave se marcha olvidándose de él. Tiene miedo. Está completamente solo, pero se hará amigo de un niño, que lo esconde en su casa. El niño y sus hermanos intentarán encontrar la forma de que el pequeño extraterrestre regrese a su planeta antes de que los científicos y la policía lo encuentren.",
       "year": 1982,
-      "poster": "https://image.tmdb.org/t/p/w342/5hkM27bPdkgQli5g5zR5pp9bkNZ.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/ojvKem8WUzRK5PLvO7wTuAFinnz.jpg",
       "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/jc15MdrYXPu30EVjk7dgOOoRDpq.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/cmriRydEcCNux47zsfd1JvD3ER1.png"
-    },
-    {
-      "id": "tmdb:454626",
-      "type": "movie",
-      "name": "Sonic: La película",
-      "ids": {
-        "tmdb": 454626
-      },
-      "overview": "Sonic, el descarado erizo azul basado en la famosa serie de videojuegos de Sega, vivirá aventuras y desventuras cuando conoce a su amigo humano y policía, Tom Wachowski. Sonic y Tom unirán sus fuerzas para tratar de detener los planes del malvado Dr. Robotnik, que intenta atrapar a Sonic con el fin de emplear sus inmensos poderes para dominar el mundo.",
-      "year": 2020,
-      "poster": "https://image.tmdb.org/t/p/w342/rK25c71fYVi0Bv7RrTChK7NAQjC.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/1NNFH01APbTRj3xbxRM3xqM3OuN.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/lJGjuEDQZbXtwTbRjLJOBnSFtvo.png"
+      "backdrop": "https://image.tmdb.org/t/p/original/swr1MOdJuionDNYfeR5zvAmnvVJ.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/jlgA3wk1zxCdsCZHWFpaR1KzBci.png"
     },
     {
       "id": "tmdb:82702",
@@ -475,6 +461,20 @@
       "posterShape": "poster",
       "backdrop": "https://image.tmdb.org/t/p/original/v6xZRHhkRAuS5PS7PWiTy965Ril.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/7w3bs2ep4yEWJnjm5Us2NnWQk0a.png"
+    },
+    {
+      "id": "tmdb:1091",
+      "type": "movie",
+      "name": "La cosa (El enigma de otro mundo)",
+      "ids": {
+        "tmdb": 1091
+      },
+      "overview": "En una estación experimental de la Antártida, un equipo de investigadores descubre a un ente extraño venido del espacio, que según todos los indicios ha permanecido enterrado en la nieve durante más de 100.000 años. Al descongelarse, experimenta una metamorfosis sorprendente...",
+      "year": 1982,
+      "poster": "https://image.tmdb.org/t/p/w342/5hkM27bPdkgQli5g5zR5pp9bkNZ.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/jc15MdrYXPu30EVjk7dgOOoRDpq.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/cmriRydEcCNux47zsfd1JvD3ER1.png"
     },
     {
       "id": "tmdb:242",
@@ -519,18 +519,18 @@
       "logo": "https://image.tmdb.org/t/p/w500/3xIgLhQhqQOeRXbYIOi4rYkFulH.png"
     },
     {
-      "id": "tmdb:615457",
+      "id": "tmdb:1159559",
       "type": "movie",
-      "name": "Nadie",
+      "name": "Scream 7",
       "ids": {
-        "tmdb": 615457
+        "tmdb": 1159559
       },
-      "overview": "Hutch Mansell, un padre de familia que aguanta con resignación y sin defenderse los golpes de la vida. Un don nadie.  Una noche, cuando dos ladrones entran en su casa, Hutch decide no actuar y no trata de defenderse ni al él mismo ni a su familia, convencido de que solo así evitará una escalada de violencia. Tras el ataque, su hija adolescente Blake no oculta su decepción, y su esposa Becca se aleja todavía más.",
-      "year": 2021,
-      "poster": "https://image.tmdb.org/t/p/w342/ddO5a3tMPpQutSDQO1bESgLWadB.jpg",
+      "overview": "Cuando un nuevo asesino Ghostface aparece en el tranquilo pueblo donde Sidney Prescott ha construido una nueva vida, sus peores miedos se hacen realidad cuando su hija se convierte en el siguiente objetivo. Decidida a proteger a su familia, Sidney debe enfrentarse a los horrores de su pasado para poner fin a la masacre de una vez por todas.",
+      "year": 2026,
+      "poster": "https://image.tmdb.org/t/p/w342/hflipaW7mtfKZM9WFEyzUdFsgSk.jpg",
       "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/zgPjlFCpjD25ysNOUYhrYBi7op2.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/2Np0AG1h2TN20WYwrfhEaYZqo40.png"
+      "backdrop": "https://image.tmdb.org/t/p/original/rbd7F1dgHcFjJ5xNttpyhuzigEb.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/1HXrIujSjhWKthsj94BnrjqwZr5.png"
     },
     {
       "id": "tmdb:4232",
@@ -547,6 +547,20 @@
       "logo": "https://image.tmdb.org/t/p/w500/lWEBXjjzQBzGBCwziUI8ir5ZIcR.png"
     },
     {
+      "id": "tmdb:615457",
+      "type": "movie",
+      "name": "Nadie",
+      "ids": {
+        "tmdb": 615457
+      },
+      "overview": "Hutch Mansell, un padre de familia que aguanta con resignación y sin defenderse los golpes de la vida. Un don nadie.  Una noche, cuando dos ladrones entran en su casa, Hutch decide no actuar y no trata de defenderse ni al él mismo ni a su familia, convencido de que solo así evitará una escalada de violencia. Tras el ataque, su hija adolescente Blake no oculta su decepción, y su esposa Becca se aleja todavía más.",
+      "year": 2021,
+      "poster": "https://image.tmdb.org/t/p/w342/ddO5a3tMPpQutSDQO1bESgLWadB.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/zgPjlFCpjD25ysNOUYhrYBi7op2.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/2Np0AG1h2TN20WYwrfhEaYZqo40.png"
+    },
+    {
       "id": "tmdb:953",
       "type": "movie",
       "name": "Madagascar",
@@ -561,18 +575,18 @@
       "logo": "https://image.tmdb.org/t/p/w500/4WxLPaAiWA2bCEW76XRwt09hmBJ.png"
     },
     {
-      "id": "tmdb:1159559",
+      "id": "tmdb:10625",
       "type": "movie",
-      "name": "Scream 7",
+      "name": "Chicas malas",
       "ids": {
-        "tmdb": 1159559
+        "tmdb": 10625
       },
-      "overview": "Cuando un nuevo asesino Ghostface aparece en el tranquilo pueblo donde Sidney Prescott ha construido una nueva vida, sus peores miedos se hacen realidad cuando su hija se convierte en el siguiente objetivo. Decidida a proteger a su familia, Sidney debe enfrentarse a los horrores de su pasado para poner fin a la masacre de una vez por todas.",
-      "year": 2026,
-      "poster": "https://image.tmdb.org/t/p/w342/hflipaW7mtfKZM9WFEyzUdFsgSk.jpg",
+      "overview": "Una joven adolescente, Cady, acostumbrada a vivir en África con sus padres, zoólogos, se encuentra una nueva jungla cuando se muda a Illinois. Allí acude a la escuela pública, donde se enamorará del ex-novio de la chica más popular del colegio. Las chicas comenzarán a hacer la vida imposible a Cady, y ésta no tendrá otro remedio que usar sus mismas tácticas para mantenerse a flote.",
+      "year": 2004,
+      "poster": "https://image.tmdb.org/t/p/w342/fVHCoj809sonJJDvOF9hqCVZPRx.jpg",
       "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/rbd7F1dgHcFjJ5xNttpyhuzigEb.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/1HXrIujSjhWKthsj94BnrjqwZr5.png"
+      "backdrop": "https://image.tmdb.org/t/p/original/wCsI2O3Rx9rkNOrBGQyo09dOCw5.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/vwcTggmP0R4MtVrQJoD29llCuZz.png"
     },
     {
       "id": "tmdb:353081",
@@ -603,20 +617,6 @@
       "logo": "https://image.tmdb.org/t/p/w500/plktBdsWqDzYWafQ3hZ0JqaVU71.png"
     },
     {
-      "id": "tmdb:93456",
-      "type": "movie",
-      "name": "Gru 2. Mi villano favorito",
-      "ids": {
-        "tmdb": 93456
-      },
-      "overview": "La película de animación de los estudios Universal, giraba en torno a una apacible y colorida población en la que vivía el malvado Gru. Ayudado por su batallón de Minions, unos pequeños seres de color amarillo, intentaron robar la Luna, aunque no todo acabó como esperaban. Tres niñas curiosas y algo traviesas se cruzaron en su camino, entorpeciéndole todos sus planes y conviertiendo su objetivo en una alocada hazaña interestelar.  Ahora, 'Gru, mi villano favorito 2', narra una nueva aventura en la que Gru volverá a estar acompañado de simpáticos humanoides.",
-      "year": 2013,
-      "poster": "https://image.tmdb.org/t/p/w342/hhksXOBVJ6Mu2BwAFgPJwZxNisd.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/hXWoaNetJgyRG4xSnhAaEEsZAKT.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/3cNwVYC0goKRiAZNIGzFkHwDGtU.png"
-    },
-    {
       "id": "tmdb:335797",
       "type": "movie",
       "name": "¡Canta!",
@@ -645,18 +645,32 @@
       "logo": "https://image.tmdb.org/t/p/w500/4IKkOzdAOz6LZWmPjEHlpufblYH.png"
     },
     {
-      "id": "tmdb:10625",
+      "id": "tmdb:310131",
       "type": "movie",
-      "name": "Chicas malas",
+      "name": "La bruja",
       "ids": {
-        "tmdb": 10625
+        "tmdb": 310131
       },
-      "overview": "Una joven adolescente, Cady, acostumbrada a vivir en África con sus padres, zoólogos, se encuentra una nueva jungla cuando se muda a Illinois. Allí acude a la escuela pública, donde se enamorará del ex-novio de la chica más popular del colegio. Las chicas comenzarán a hacer la vida imposible a Cady, y ésta no tendrá otro remedio que usar sus mismas tácticas para mantenerse a flote.",
-      "year": 2004,
-      "poster": "https://image.tmdb.org/t/p/w342/fVHCoj809sonJJDvOF9hqCVZPRx.jpg",
+      "overview": "Nueva Inglaterra en el año 1630. Una familia de colonos cristiana, formada por un matrimonio y sus cinco hijos, vive cerca de un bosque que, según las creencias populares, está controlado por un mal sobrenatural. Cuando su hijo recién nacido desaparece y los cultivos no crecen, los miembros de la familia se rebelan los unos contra los otros. Más allá de sus peores temores, un mal sobrenatural les acecha en el bosque cercano.",
+      "year": 2016,
+      "poster": "https://image.tmdb.org/t/p/w342/yN7zUze3fkbGNNHI1JYVpRixzAx.jpg",
       "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/wCsI2O3Rx9rkNOrBGQyo09dOCw5.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/vwcTggmP0R4MtVrQJoD29llCuZz.png"
+      "backdrop": "https://image.tmdb.org/t/p/original/lHZkarNPdllVp2WA6xsM5mETBAC.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/A3NbxtaXNOTMwZcdZvUCcTl25vj.png"
+    },
+    {
+      "id": "tmdb:93456",
+      "type": "movie",
+      "name": "Gru 2. Mi villano favorito",
+      "ids": {
+        "tmdb": 93456
+      },
+      "overview": "La película de animación de los estudios Universal, giraba en torno a una apacible y colorida población en la que vivía el malvado Gru. Ayudado por su batallón de Minions, unos pequeños seres de color amarillo, intentaron robar la Luna, aunque no todo acabó como esperaban. Tres niñas curiosas y algo traviesas se cruzaron en su camino, entorpeciéndole todos sus planes y conviertiendo su objetivo en una alocada hazaña interestelar.  Ahora, 'Gru, mi villano favorito 2', narra una nueva aventura en la que Gru volverá a estar acompañado de simpáticos humanoides.",
+      "year": 2013,
+      "poster": "https://image.tmdb.org/t/p/w342/hhksXOBVJ6Mu2BwAFgPJwZxNisd.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/hXWoaNetJgyRG4xSnhAaEEsZAKT.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/3cNwVYC0goKRiAZNIGzFkHwDGtU.png"
     },
     {
       "id": "tmdb:87",
@@ -673,32 +687,18 @@
       "logo": "https://image.tmdb.org/t/p/w500/rUqugZkR5R55Z0mVcb3uu3IOYbY.png"
     },
     {
-      "id": "tmdb:9647",
+      "id": "tmdb:122906",
       "type": "movie",
-      "name": "Los fantasmas atacan al jefe",
+      "name": "Una cuestión de tiempo",
       "ids": {
-        "tmdb": 9647
+        "tmdb": 122906
       },
-      "overview": "La desbordante alegría de las fiestas de Nochebuena va a hacer que Frank Cross sufra unas visiones fantasmagóricas en esta divertida sátira de “Un Cuento de Navidad” de Charles Dickens. Cross, que ha hecho una carrera meteórica desde lo más recóndito del departamento de envíos de una cadena de TV hasta la presidencia, es tacaño, desagradable, ingrato, implacable y con un cruel sentido del humor, cualidades idóneas para un miserable de hoy en día. Antes de que la noche termine, será visitado por un desconcertante taxista neoyorquino del pasado, un hada del presente un tanto estrafalaria y, finalmente, un sádico, enorme y descabezado mensajero del futuro.",
-      "year": 1988,
-      "poster": "https://image.tmdb.org/t/p/w342/imUdf26emrefm78nvVUs6FizUi3.jpg",
+      "overview": "La trama de la película gira en torno a un joven llamado Tim Lake. El protagonista y su familia tienen el curioso don de poder viajar a través del tiempo. Al descubrir esta cualidad, Tim empieza a beneficiarse de ello para cambiar diferentes aspectos de su vida. Se enamora de una chica, Mary, a la que conoce tras transladarse a vivir a Londres por motivos de trabajo. Su historia de amor se verá beneficiada gracias al don de Tim, sin embargo, el protagonista no tardará en darse cuenta de que su habilidad no es capaz de ampararle en algunos problemas y cuestiones familiares.",
+      "year": 2013,
+      "poster": "https://image.tmdb.org/t/p/w342/6b8zipp2Z4Io5RVuaATBNKtlbE6.jpg",
       "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/Jao8uXELdyV2nSrNzS35InDdAW.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/dyHbJHoCbLiF7i26gaDH3kW5qMn.png"
-    },
-    {
-      "id": "tmdb:270946",
-      "type": "movie",
-      "name": "Los pingüinos de Madagascar",
-      "ids": {
-        "tmdb": 270946
-      },
-      "overview": "Skypper, Kowalsky, Rico y Cabo, los superagentes pingüinos, tienen que salvar el mundo en una misión para la que llevan prepárandose toda la vida. Dicha misión tendrán que realizarla junto al denominado equipo \"Viento del norte\", un comando de élite especializado en salvar animales que no pueden defenderse por si solos.",
-      "year": 2014,
-      "poster": "https://image.tmdb.org/t/p/w342/lEnUxCpQUyntm2eLBzCTv3bfplV.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/qS1Kr7kVYSeABMbJdmAiYVPOI1f.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/4IGC296noenbOFLI8QcH4tZAL5F.png"
+      "backdrop": "https://image.tmdb.org/t/p/original/hdsy54MSaIfGUy2K8hsIU8Vxfhq.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/tCDrHCcIbaqaYmUP94PRI9xn86O.png"
     }
   ]
 }
