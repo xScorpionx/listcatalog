@@ -1,6 +1,20 @@
 {
   "metas": [
     {
+      "id": "tmdb:1408",
+      "type": "series",
+      "name": "House",
+      "ids": {
+        "tmdb": 1408
+      },
+      "overview": "House M. D. es un drama médico Estadounidense que se emitió originalmente por la cadena Fox durante ocho temporadas, desde el 16 de noviembre de 2004 al 21 de mayo de 2012. El protagonista de la serie es el Dr. Gregory House, un médico nada convencional, genio, misántropo y adicto a las drogas que dirige un equipo de diagnósticos en el \"Princeton-Plainsboro Teaching Hospital\" (nombre ficticio) en Nueva Jersey.",
+      "year": 2004,
+      "poster": "https://image.tmdb.org/t/p/w342/8yG2CZwRfZAkIGVLhy8aW1VXTJX.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/AvzQTmocCNTeicH1K3v6pzS1NYb.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/7CIeyTV0pZ6HXjJkfgRIiuf5yxh.png"
+    },
+    {
       "id": "tmdb:2734",
       "type": "series",
       "name": "Ley y orden: Unidad de Víctimas Especiales",
@@ -13,6 +27,20 @@
       "posterShape": "poster",
       "backdrop": "https://image.tmdb.org/t/p/original/yvL2f005raFggxs2lSkRtYyXIVQ.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/jLNfWoqjSTwI4qbZF7BVdAPIpqL.png"
+    },
+    {
+      "id": "tmdb:44217",
+      "type": "series",
+      "name": "Vikingos",
+      "ids": {
+        "tmdb": 44217
+      },
+      "overview": "Sigue las aventuras de Ragnar Lothbrok, el héroe más grande de su época. La serie narra las sagas de la banda de hermanos vikingos de Ragnar y su familia, cuando él se levanta para convertirse en el rey de las tribus vikingas. Además de ser un guerrero valiente, Ragnar encarna las tradiciones nórdicas de la devoción a los dioses, la leyenda dice que él era un descendiente directo de Odín, el dios de la guerra y los guerreros.",
+      "year": 2013,
+      "poster": "https://image.tmdb.org/t/p/w342/m8iQ4ZObxGbSu0cs8xTOVTeZ9QX.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/xE4aFitCuQ3o9WeVcWw1DZHsvv0.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/cMakaU4nbybkKOYhq47O8bFNRw2.png"
     },
     {
       "id": "tmdb:4656",
@@ -71,20 +99,6 @@
       "logo": "https://image.tmdb.org/t/p/w500/78PbfkqaZMnlIiWf3WT8HTSvDhs.png"
     },
     {
-      "id": "tmdb:502",
-      "type": "series",
-      "name": "Barrio Sesamo",
-      "ids": {
-        "tmdb": 502
-      },
-      "overview": "Barrio Sésamo fue una serie de programas infantiles emitidos por la primera cadena de TVE, entre 1979 y 2000. Aunque todos tuvieron el mismo esquema de tele-teatro infantil, con actores (en el caso de los protagonistas, disfrazados) acompañados de tiras de guiñol, sólo las dos primeras entregas eran productos de la familia Henson. El Barrio Sésamo español incluía los sketches del programa en el que se había basado, el Sesame Street (1969) del creador estadounidense de marionetas Jim Henson, en el que diversos personajes de guiñol acabarían por convertirse en auténticas estrellas del mundo del espectáculo y el show-bussiness.",
-      "year": 1969,
-      "poster": "https://image.tmdb.org/t/p/w342/23VG5Ryb9ET7JFoBwVstF0KglGT.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/pXVlStpKX5xh04UPgDafRjtNi3j.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/b4ZhunEpCI8NsPP4UeUs3spN6U.svg"
-    },
-    {
       "id": "tmdb:60572",
       "type": "series",
       "name": "Pokémon",
@@ -99,6 +113,20 @@
       "logo": "https://image.tmdb.org/t/p/w500/kG20opDyyDt4mXTqvnKxSdwfGF5.png"
     },
     {
+      "id": "tmdb:502",
+      "type": "series",
+      "name": "Barrio Sesamo",
+      "ids": {
+        "tmdb": 502
+      },
+      "overview": "Barrio Sésamo fue una serie de programas infantiles emitidos por la primera cadena de TVE, entre 1979 y 2000. Aunque todos tuvieron el mismo esquema de tele-teatro infantil, con actores (en el caso de los protagonistas, disfrazados) acompañados de tiras de guiñol, sólo las dos primeras entregas eran productos de la familia Henson. El Barrio Sésamo español incluía los sketches del programa en el que se había basado, el Sesame Street (1969) del creador estadounidense de marionetas Jim Henson, en el que diversos personajes de guiñol acabarían por convertirse en auténticas estrellas del mundo del espectáculo y el show-bussiness.",
+      "year": 1969,
+      "poster": "https://image.tmdb.org/t/p/w342/23VG5Ryb9ET7JFoBwVstF0KglGT.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/pXVlStpKX5xh04UPgDafRjtNi3j.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/b4ZhunEpCI8NsPP4UeUs3spN6U.svg"
+    },
+    {
       "id": "tmdb:79744",
       "type": "series",
       "name": "The Rookie",
@@ -109,8 +137,22 @@
       "year": 2018,
       "poster": "https://image.tmdb.org/t/p/w342/g39Rn6PcZjK2yLzz5Z5oBKSpsZR.jpg",
       "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/3DChAVaTEBsW5l2hllwPsXlJlTI.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/original/j6WrOMn1dNV65GY9e5aRPOe49G8.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/1oiOZxgAvJbCpw6FIK3eUCfmipY.png"
+    },
+    {
+      "id": "tmdb:60625",
+      "type": "series",
+      "name": "Rick y Morty",
+      "ids": {
+        "tmdb": 60625
+      },
+      "overview": "Comedia animada que narra las aventuras de un científico loco Rick Sánchez, que regresa después de 20 años para vivir con su hija, su marido y sus hijos Morty y Summer.",
+      "year": 2013,
+      "poster": "https://image.tmdb.org/t/p/w342/arSWOHGl9uQvhDrWjgyl3aaypca.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/nI357vvdzyGlckenBnqCMhwapBO.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/cgwwn49FzTmc8kv4PGKQx4btbb3.png"
     },
     {
       "id": "tmdb:1911",
@@ -141,34 +183,6 @@
       "logo": "https://image.tmdb.org/t/p/w500/2M9H9guNvsACVVjNgVRZqjkN8UH.png"
     },
     {
-      "id": "tmdb:60625",
-      "type": "series",
-      "name": "Rick y Morty",
-      "ids": {
-        "tmdb": 60625
-      },
-      "overview": "Comedia animada que narra las aventuras de un científico loco Rick Sánchez, que regresa después de 20 años para vivir con su hija, su marido y sus hijos Morty y Summer.",
-      "year": 2013,
-      "poster": "https://image.tmdb.org/t/p/w342/arSWOHGl9uQvhDrWjgyl3aaypca.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/nI357vvdzyGlckenBnqCMhwapBO.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/cgwwn49FzTmc8kv4PGKQx4btbb3.png"
-    },
-    {
-      "id": "tmdb:46298",
-      "type": "series",
-      "name": "Hunter × Hunter",
-      "ids": {
-        "tmdb": 46298
-      },
-      "overview": "Gon Frecks, un niño de 12 años, vive con su tía Mito y su abuela en Isla Ballena, huérfano de madre y según su tía también de padre. Un día Gon es atacado por un oso del bosque, pero es salvado por un cazador quien le explica que está en busca de su maestro para así convertirse en un cazador, él es quien le dice que su padre Gin está vivo. Enterado de esto Gon decide convertirse en cazador para poder encontrar a su padre.",
-      "year": 2011,
-      "poster": "https://image.tmdb.org/t/p/w342/43wEsSJxuV8SZuipKpolOsuGVRZ.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/fv4IfnMTVLZSGnL8zKCTnmtl8L7.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/jTzF5T8Ob6oZRinUCnhbLqrxFsM.png"
-    },
-    {
       "id": "tmdb:6809",
       "type": "series",
       "name": "El hormiguero",
@@ -183,60 +197,18 @@
       "logo": "https://image.tmdb.org/t/p/w500/oh4wxKE7mxgscLa57kR1tQbslly.png"
     },
     {
-      "id": "tmdb:1396",
+      "id": "tmdb:37606",
       "type": "series",
-      "name": "Breaking Bad",
+      "name": "El asombroso mundo de Gumball",
       "ids": {
-        "tmdb": 1396
+        "tmdb": 37606
       },
-      "overview": "Un profesor de química con cáncer terminal se asocia con un exalumno suyo para fabricar y vender metanfetamina a fin de que su familia no pase apuros económicos.",
-      "year": 2008,
-      "poster": "https://image.tmdb.org/t/p/w342/anFx9aTOOYqgS3v7x3R84Kz67ly.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/hwIAR9FDsKULo8efoOUuxsFtO2u.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/chw44B2VnLha8iiTdyZcIW0ZELC.png"
-    },
-    {
-      "id": "tmdb:4604",
-      "type": "series",
-      "name": "Smallville",
-      "ids": {
-        "tmdb": 4604
-      },
-      "overview": "Serie que narra los inicios de Superman -Clark Kent- en su pueblo natal, Smallville. Allí vivía con sus padres, estudiaba en el instituto local y conoció a su primera novia, Lana Lang, y a su futuro rival, Lex Luthor.",
-      "year": 2001,
-      "poster": "https://image.tmdb.org/t/p/w342/pUhJGETy2sec4vEkiqJ9eGeIywc.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/6S96UbbeBiVdvVjNbVgItkKrzEM.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/ePZAsSSkT2G0j1F1U13ZE675N6I.png"
-    },
-    {
-      "id": "tmdb:1408",
-      "type": "series",
-      "name": "House",
-      "ids": {
-        "tmdb": 1408
-      },
-      "overview": "House M. D. es un drama médico Estadounidense que se emitió originalmente por la cadena Fox durante ocho temporadas, desde el 16 de noviembre de 2004 al 21 de mayo de 2012. El protagonista de la serie es el Dr. Gregory House, un médico nada convencional, genio, misántropo y adicto a las drogas que dirige un equipo de diagnósticos en el \"Princeton-Plainsboro Teaching Hospital\" (nombre ficticio) en Nueva Jersey.",
-      "year": 2004,
-      "poster": "https://image.tmdb.org/t/p/w342/8yG2CZwRfZAkIGVLhy8aW1VXTJX.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/AvzQTmocCNTeicH1K3v6pzS1NYb.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/7CIeyTV0pZ6HXjJkfgRIiuf5yxh.png"
-    },
-    {
-      "id": "tmdb:34307",
-      "type": "series",
-      "name": "Shameless",
-      "ids": {
-        "tmdb": 34307
-      },
-      "overview": "En la peculiar familia Gallagher, Frank, un padre soltero y alcohólico, intenta educar a sus seis inteligentes, salvajes e independientes hijos.\n\nEs un remake estadounidense de la serie británica del mismo nombre.",
+      "overview": "Narra las divertidas aventuras de Gumball y su peculiar familia en el idílico pueblecito de Elmore. Un papá conejo rosa de 1,95 metros, una madre que se gana la vida vendiendo arco iris, un gato azul muy torpe y una conejita con un cerebro superdotado componen la familia protagonista. No hay que olvidar a Darwin, un pez rojo que se convirtió en miembro del clan el día en que le crecieron piernas y pulmones. Así es el asombroso mundo de Gumball.",
       "year": 2011,
-      "poster": "https://image.tmdb.org/t/p/w342/Yi3WVT6hOkPahOwwvmLmif1jhs.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/al3wD1MqEfwifOBBFnBM5uOl9OT.jpg",
       "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/xWjcrAh2DBGTdJoFcjkLhkMgHXR.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/mwTXcvhEb2JH3DzdFuXo45w6kIB.png"
+      "backdrop": "https://image.tmdb.org/t/p/original/6o3Tthb72w0jyGMcwgmQfFp9KZF.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/n3V2kI3fgNNswQLoxZy84zCkY65.png"
     },
     {
       "id": "tmdb:1405",
@@ -253,6 +225,48 @@
       "logo": "https://image.tmdb.org/t/p/w500/rwjo9lVSmBJkZtHgyNfsYMHYBL4.png"
     },
     {
+      "id": "tmdb:46298",
+      "type": "series",
+      "name": "Hunter × Hunter",
+      "ids": {
+        "tmdb": 46298
+      },
+      "overview": "Gon Frecks, un niño de 12 años, vive con su tía Mito y su abuela en Isla Ballena, huérfano de madre y según su tía también de padre. Un día Gon es atacado por un oso del bosque, pero es salvado por un cazador quien le explica que está en busca de su maestro para así convertirse en un cazador, él es quien le dice que su padre Gin está vivo. Enterado de esto Gon decide convertirse en cazador para poder encontrar a su padre.",
+      "year": 2011,
+      "poster": "https://image.tmdb.org/t/p/w342/43wEsSJxuV8SZuipKpolOsuGVRZ.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/fv4IfnMTVLZSGnL8zKCTnmtl8L7.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/jTzF5T8Ob6oZRinUCnhbLqrxFsM.png"
+    },
+    {
+      "id": "tmdb:4604",
+      "type": "series",
+      "name": "Smallville",
+      "ids": {
+        "tmdb": 4604
+      },
+      "overview": "Serie que narra los inicios de Superman -Clark Kent- en su pueblo natal, Smallville. Allí vivía con sus padres, estudiaba en el instituto local y conoció a su primera novia, Lana Lang, y a su futuro rival, Lex Luthor.",
+      "year": 2001,
+      "poster": "https://image.tmdb.org/t/p/w342/pUhJGETy2sec4vEkiqJ9eGeIywc.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/6S96UbbeBiVdvVjNbVgItkKrzEM.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/ePZAsSSkT2G0j1F1U13ZE675N6I.png"
+    },
+    {
+      "id": "tmdb:1396",
+      "type": "series",
+      "name": "Breaking Bad",
+      "ids": {
+        "tmdb": 1396
+      },
+      "overview": "Un profesor de química con cáncer terminal se asocia con un exalumno suyo para fabricar y vender metanfetamina a fin de que su familia no pase apuros económicos.",
+      "year": 2008,
+      "poster": "https://image.tmdb.org/t/p/w342/anFx9aTOOYqgS3v7x3R84Kz67ly.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/hwIAR9FDsKULo8efoOUuxsFtO2u.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/chw44B2VnLha8iiTdyZcIW0ZELC.png"
+    },
+    {
       "id": "tmdb:1668",
       "type": "series",
       "name": "Friends",
@@ -265,34 +279,6 @@
       "posterShape": "poster",
       "backdrop": "https://image.tmdb.org/t/p/original/3OvgTWCAzAegqCxRIpew157keIy.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/yk1Xj2CdDYtRZfFIDWSvWIXU7WS.png"
-    },
-    {
-      "id": "tmdb:45140",
-      "type": "series",
-      "name": "Teen Titans Go!",
-      "ids": {
-        "tmdb": 45140
-      },
-      "overview": "Los Jóvenes Titanes en Acción es una serie de animación que sigue las aventuras de los Jóvenes Titanes cuando no están salvando el mundo mientras viven juntos como adolescentes sin adultos que se entrometan. Las situaciones son, a diferencia de la mayoría de las series superheróicas, cómicas, alocadas y paródicas; por ejemplo, bromas juveniles que alcanzan nuevas cotas de peligrosidad, obtener el permiso de conducir tras destrozar el Batimóvil o lavar los trajes tras mancharlos al luchar contra sus enemigos.",
-      "year": 2013,
-      "poster": "https://image.tmdb.org/t/p/w342/dFRzEMjRuAF778RnYg6VsMMlKwx.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/rKnRWBTvsGnXaB6RaHb4LXEsEVu.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/zM48XYJT9k5aL0LC2yVE771WIkS.png"
-    },
-    {
-      "id": "tmdb:1400",
-      "type": "series",
-      "name": "Seinfeld",
-      "ids": {
-        "tmdb": 1400
-      },
-      "overview": "El cómico Jerry Seinfeld y sus excéntricos amigos (Constanza, Kramer y Elaine) viven en Nueva York y les pasan innumerables peripecias en esta genial comedia de situación donde la menor excusa sirve para regalarnos un delirante episodio. Batió todos los récords de audiencia que se pusieron por delante, y aún hoy en día sus reposiciones siguen contando con innumerables seguidores, no en vano \"Seinfeld\" es una verdadera leyenda de la televisión americana. \"Media hora acerca de nada\", así definió Jerry Seinfeld su teleserie cuando la presentó a los ejecutivos de la NBC, a comienzos de 1990. Contra todo pronóstico, ellos aceptaron. No en vano Seinfeld era ya por entonces uno de los cómicos más populares de Estados Unidos. ¿Su secreto? Sacar punta a las rutinas de cada día hasta convertirlas en reflexiones filosóficas dignas de figurar en un tratado sobre las grandezas y las miserias humanas.",
-      "year": 1989,
-      "poster": "https://image.tmdb.org/t/p/w342/aCw8ONfyz3AhngVQa1E2Ss4KSUQ.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/w64zs5JFKHOw5eVcP0NAZiFUb2M.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/5vkwGaERx7T3osv9yuzllFODMZM.png"
     },
     {
       "id": "tmdb:46952",
@@ -309,18 +295,18 @@
       "logo": "https://image.tmdb.org/t/p/w500/7RxcTHowJTMFTZzQvJyvrZYYEZ9.png"
     },
     {
-      "id": "tmdb:65334",
+      "id": "tmdb:34307",
       "type": "series",
-      "name": "Miraculous: Las aventuras de Ladybug",
+      "name": "Shameless",
       "ids": {
-        "tmdb": 65334
+        "tmdb": 34307
       },
-      "overview": "Cuando París corre peligro, Marinette se convierte en Ladybug. Lo que no sabe, es que su apuesto amigo Adrien es Cat Noir, otro superhéroe al servicio de la ciudad.",
-      "year": 2015,
-      "poster": "https://image.tmdb.org/t/p/w342/z9n5ZOECtbug5h07kq7RxoLRBOZ.jpg",
+      "overview": "En la peculiar familia Gallagher, Frank, un padre soltero y alcohólico, intenta educar a sus seis inteligentes, salvajes e independientes hijos.\n\nEs un remake estadounidense de la serie británica del mismo nombre.",
+      "year": 2011,
+      "poster": "https://image.tmdb.org/t/p/w342/Yi3WVT6hOkPahOwwvmLmif1jhs.jpg",
       "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/kNoBz2WEjqQWx3VIRIhs8IRPUkL.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/3Uv9B9r4wg0rpNf7pTjBzoDU5mh.png"
+      "backdrop": "https://image.tmdb.org/t/p/original/xWjcrAh2DBGTdJoFcjkLhkMgHXR.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/mwTXcvhEb2JH3DzdFuXo45w6kIB.png"
     },
     {
       "id": "tmdb:57532",
@@ -335,6 +321,48 @@
       "posterShape": "poster",
       "backdrop": "https://image.tmdb.org/t/p/original/fYwHlOmwZDP6zJdVtOGkuOqSYOc.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/69OO29stgd4eEpVkrvMUot2wTam.png"
+    },
+    {
+      "id": "tmdb:1400",
+      "type": "series",
+      "name": "Seinfeld",
+      "ids": {
+        "tmdb": 1400
+      },
+      "overview": "El cómico Jerry Seinfeld y sus excéntricos amigos (Constanza, Kramer y Elaine) viven en Nueva York y les pasan innumerables peripecias en esta genial comedia de situación donde la menor excusa sirve para regalarnos un delirante episodio. Batió todos los récords de audiencia que se pusieron por delante, y aún hoy en día sus reposiciones siguen contando con innumerables seguidores, no en vano \"Seinfeld\" es una verdadera leyenda de la televisión americana. \"Media hora acerca de nada\", así definió Jerry Seinfeld su teleserie cuando la presentó a los ejecutivos de la NBC, a comienzos de 1990. Contra todo pronóstico, ellos aceptaron. No en vano Seinfeld era ya por entonces uno de los cómicos más populares de Estados Unidos. ¿Su secreto? Sacar punta a las rutinas de cada día hasta convertirlas en reflexiones filosóficas dignas de figurar en un tratado sobre las grandezas y las miserias humanas.",
+      "year": 1989,
+      "poster": "https://image.tmdb.org/t/p/w342/aCw8ONfyz3AhngVQa1E2Ss4KSUQ.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/w64zs5JFKHOw5eVcP0NAZiFUb2M.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/5vkwGaERx7T3osv9yuzllFODMZM.png"
+    },
+    {
+      "id": "tmdb:45140",
+      "type": "series",
+      "name": "Teen Titans Go!",
+      "ids": {
+        "tmdb": 45140
+      },
+      "overview": "Los Jóvenes Titanes en Acción es una serie de animación que sigue las aventuras de los Jóvenes Titanes cuando no están salvando el mundo mientras viven juntos como adolescentes sin adultos que se entrometan. Las situaciones son, a diferencia de la mayoría de las series superheróicas, cómicas, alocadas y paródicas; por ejemplo, bromas juveniles que alcanzan nuevas cotas de peligrosidad, obtener el permiso de conducir tras destrozar el Batimóvil o lavar los trajes tras mancharlos al luchar contra sus enemigos.",
+      "year": 2013,
+      "poster": "https://image.tmdb.org/t/p/w342/dFRzEMjRuAF778RnYg6VsMMlKwx.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/rKnRWBTvsGnXaB6RaHb4LXEsEVu.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/zM48XYJT9k5aL0LC2yVE771WIkS.png"
+    },
+    {
+      "id": "tmdb:65334",
+      "type": "series",
+      "name": "Miraculous: Las aventuras de Ladybug",
+      "ids": {
+        "tmdb": 65334
+      },
+      "overview": "Cuando París corre peligro, Marinette se convierte en Ladybug. Lo que no sabe, es que su apuesto amigo Adrien es Cat Noir, otro superhéroe al servicio de la ciudad.",
+      "year": 2015,
+      "poster": "https://image.tmdb.org/t/p/w342/z9n5ZOECtbug5h07kq7RxoLRBOZ.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/kNoBz2WEjqQWx3VIRIhs8IRPUkL.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/3Uv9B9r4wg0rpNf7pTjBzoDU5mh.png"
     },
     {
       "id": "tmdb:71790",
@@ -379,34 +407,6 @@
       "logo": "https://image.tmdb.org/t/p/w500/tEmqJ1k4MdjuaKaetn8wGyZGcyC.png"
     },
     {
-      "id": "tmdb:18165",
-      "type": "series",
-      "name": "Crónicas vampíricas",
-      "ids": {
-        "tmdb": 18165
-      },
-      "overview": "\"Crónicas Vampíricas\" cuenta la historia de dos hermanos vampiros obsesionados con la misma chica en un pequeño pueblo, donde seres sobrenaturales viven en secreto entre sus residentes.",
-      "year": 2009,
-      "poster": "https://image.tmdb.org/t/p/w342/rKNnzmOA1REgxODY5wVe5UEr70w.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/AggNcNvNPHcLlV8JJubn6KJSeVP.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/lnNiH0Tx2SpG6cG6I3WjYQZHTS6.png"
-    },
-    {
-      "id": "tmdb:31991",
-      "type": "series",
-      "name": "WWE NXT",
-      "ids": {
-        "tmdb": 31991
-      },
-      "overview": "Wrestlers will portray heroes or villains as they follow a series of events that build tension and culminate in a wrestling match or series of matches.",
-      "year": 2010,
-      "poster": "https://image.tmdb.org/t/p/w342/9nLBX5Bf7PW4FAaWJLXpFFdeTlV.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/pRpsVvrOrzCTQGZlI0IeeQojoel.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/k0lJrDhoyuW6GWEWmHR7E2dZ1ic.png"
-    },
-    {
       "id": "tmdb:4629",
       "type": "series",
       "name": "Stargate SG-1",
@@ -419,76 +419,6 @@
       "posterShape": "poster",
       "backdrop": "https://image.tmdb.org/t/p/original/4drB6vv1lpwcnclwIeJc8MCGn1R.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/AllIGHcRvZX6tEobLIngEl1QaN9.png"
-    },
-    {
-      "id": "tmdb:66732",
-      "type": "series",
-      "name": "Stranger Things",
-      "ids": {
-        "tmdb": 66732
-      },
-      "overview": "A raíz de la desaparición de un niño, un pueblo desvela un misterio relacionado con experimentos secretos, fuerzas sobrenaturales aterradoras y una niña muy extraña.",
-      "year": 2016,
-      "poster": "https://image.tmdb.org/t/p/w342/AsPD90QEQsIAtSxfSjV3fN7XFpt.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/89T83vE1ol8wcI879LutCqv7hMa.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/txLRbQm4eTBbCOK1Kzmh1f6l9Bh.png"
-    },
-    {
-      "id": "tmdb:209867",
-      "type": "series",
-      "name": "Frieren: Tras finalizar el viaje",
-      "ids": {
-        "tmdb": 209867
-      },
-      "overview": "La maga Frieren formaba parte del grupo del héroe Himmel, quienes derrotaron al Rey Demonio tras un viaje de 10 años y devolvieron la paz al reino. Frieren es una elfa de más de mil años de vida, así que al despedirse de Himmel y sus compañeros promete que regresará para verlos y parte de viaje sola. Al cabo de cincuenta años, Frieren cumple su promesa y acude a visitar a Himmel y al resto. Aunque ella no ha cambiado, Himmel y los demás han envejecido y están en el final de sus vidas. Cuando Himmel muere, Frieren se arrepiente de no haber pasado más tiempo a su lado conociéndolo, así que emprende un viaje para conocer mejor a sus antiguos compañeros, a las personas y descubrir más del mundo.",
-      "year": 2023,
-      "poster": "https://image.tmdb.org/t/p/w342/3NyQpXmkaBVWgYM8miDHEFqGMCB.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/9873hKCWHK6QBPQ4sPhpZs5E52T.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/aGO49hn32NLo1ECdnHbfQvvm2VB.png"
-    },
-    {
-      "id": "tmdb:1402",
-      "type": "series",
-      "name": "The Walking Dead",
-      "ids": {
-        "tmdb": 1402
-      },
-      "overview": "El oficial Rick Grimes se despierta del coma para descubrir que el mundo está en ruinas y debe guiar a un grupo de sobrevivientes para permanecer con vida.",
-      "year": 2010,
-      "poster": "https://image.tmdb.org/t/p/w342/hUblG1KZCTRpHc3wqqoU0DW98Q3.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/mu1zFlKK7pQbGbkCHDyRRQ6RMRW.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/7CIJHjFz2fh4bo6kg1gfE51oENa.png"
-    },
-    {
-      "id": "tmdb:1549",
-      "type": "series",
-      "name": "WWE Friday Night SmackDown",
-      "ids": {
-        "tmdb": 1549
-      },
-      "overview": "The superstars of World Wrestling Entertainment's \"SmackDown\" brand collide each and every Friday on WWE Friday Night SmackDown.",
-      "year": 1999,
-      "poster": "https://image.tmdb.org/t/p/w342/nO1dO7DjG9A3FyiJWSMo0GoaKQW.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/5Dw2JRrw2vDjSVp49rpUqgTS8o0.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/zsBHJnbT8g71a5QleFFGgX243DF.png"
-    },
-    {
-      "id": "tmdb:12225",
-      "type": "series",
-      "name": "Peppa Pig",
-      "ids": {
-        "tmdb": 12225
-      },
-      "overview": "La protagonista de esta serie es Peppa, una cerdita de rasgos antropomórficos que vive con su hermanito George y sus padres: Mamá (Mummy) Pig y Papá (Daddy) Pig. Tiene como escenario principal su hogar, es ahí donde ocurren las tramas de los episodios. En algunos episodios, se muestra a su familia saliendo de casa, paseando con su coche, en casa de sus amigos o estando ya en otro lugar.",
-      "year": 2004,
-      "poster": "https://image.tmdb.org/t/p/w342/iwKVo3HlsyVNXCzFEkd0xHz3kGi.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/bosCVIUEG4S5v0SDcuNBnwcMB1J.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/4ROhs4WEFyLn68mjrF9TkFrGzyH.png"
     },
     {
       "id": "tmdb:45790",
@@ -505,6 +435,34 @@
       "logo": "https://image.tmdb.org/t/p/w500/bfcHax3WxaoqiRXzCkKjmd2myR8.png"
     },
     {
+      "id": "tmdb:18165",
+      "type": "series",
+      "name": "Crónicas vampíricas",
+      "ids": {
+        "tmdb": 18165
+      },
+      "overview": "\"Crónicas Vampíricas\" cuenta la historia de dos hermanos vampiros obsesionados con la misma chica en un pequeño pueblo, donde seres sobrenaturales viven en secreto entre sus residentes.",
+      "year": 2009,
+      "poster": "https://image.tmdb.org/t/p/w342/rKNnzmOA1REgxODY5wVe5UEr70w.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/AggNcNvNPHcLlV8JJubn6KJSeVP.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/lnNiH0Tx2SpG6cG6I3WjYQZHTS6.png"
+    },
+    {
+      "id": "tmdb:1402",
+      "type": "series",
+      "name": "The Walking Dead",
+      "ids": {
+        "tmdb": 1402
+      },
+      "overview": "El oficial Rick Grimes se despierta del coma para descubrir que el mundo está en ruinas y debe guiar a un grupo de sobrevivientes para permanecer con vida.",
+      "year": 2010,
+      "poster": "https://image.tmdb.org/t/p/w342/hUblG1KZCTRpHc3wqqoU0DW98Q3.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/mu1zFlKK7pQbGbkCHDyRRQ6RMRW.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/7CIJHjFz2fh4bo6kg1gfE51oENa.png"
+    },
+    {
       "id": "tmdb:46296",
       "type": "series",
       "name": "Spartacus",
@@ -519,18 +477,18 @@
       "logo": "https://image.tmdb.org/t/p/w500/uw5XFr8iR7ejcb4zWqrA7bUwxqq.svg"
     },
     {
-      "id": "tmdb:37680",
+      "id": "tmdb:66732",
       "type": "series",
-      "name": "Suits: la clave del éxito",
+      "name": "Stranger Things",
       "ids": {
-        "tmdb": 37680
+        "tmdb": 66732
       },
-      "overview": "Michael Ross se gana la vida sobre la delgada línea de la legalidad. Es un joven con una inteligencia abrumadora, pero las malas compañías con las que se junta en la universidad le hicieron salirse y buscar una opción más vistosa a corto plazo, mejorar su economía.\n\nEntre sus triquiñuelas destaca el número de veces que se presenta en nombre de otros a los exámenes de acceso a la facultad de derecho.\n\nEl azar le acabará situando en el despacho de uno de los abogados más jóvenes y brillantes de Manhattan, Harvey Specter.\n\nLa inteligencia y dotes de Michael le asombrarán tanto que le tomará como su pupilo, a pesar de que no tenga la licenciatura. Juntos trabajarán mano a mano, ocultándole al resto del mundo la verdad: que juntos sólo suman un único título universitario.",
-      "year": 2011,
-      "poster": "https://image.tmdb.org/t/p/w342/nZsdLWlvZgA5waLpKl9koRg1VbJ.jpg",
+      "overview": "A raíz de la desaparición de un niño, un pueblo desvela un misterio relacionado con experimentos secretos, fuerzas sobrenaturales aterradoras y una niña muy extraña.",
+      "year": 2016,
+      "poster": "https://image.tmdb.org/t/p/w342/AsPD90QEQsIAtSxfSjV3fN7XFpt.jpg",
       "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/azbe6PAQhyoZZyawKeOHKGketzL.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/qh5ohhkmUPEN7ozZHtN97d9QZJO.png"
+      "backdrop": "https://image.tmdb.org/t/p/original/89T83vE1ol8wcI879LutCqv7hMa.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/txLRbQm4eTBbCOK1Kzmh1f6l9Bh.png"
     },
     {
       "id": "tmdb:46260",
@@ -547,18 +505,18 @@
       "logo": "https://image.tmdb.org/t/p/w500/kaZ99sfclCKWnUgmW7AYrok03Am.png"
     },
     {
-      "id": "tmdb:31910",
+      "id": "tmdb:1549",
       "type": "series",
-      "name": "Naruto Shippuden",
+      "name": "WWE Friday Night SmackDown",
       "ids": {
-        "tmdb": 31910
+        "tmdb": 1549
       },
-      "overview": "La historia transcurre en un mundo dominado por aldeas ninja. En las cuales el papel del ninja se traduce como el poder de cada país. Cada uno de estos cuenta con su aldea oculta que es donde estudian, entrenan, graduan y forman cada ninja. Los ninjas utilizan todo tipo de artes marciales desde la lucha cuerpo a cuerpo a ilusiones o técnicas secretas como por ejemplo la manipulación de elementos.  El protagonista es un joven aspirante a ninja Uzumaki Naruto, un muchacho que sueña en convertirse algun dia en el líder de su aldea (Hokage). Será para él una tarea difícil ya que cuando era solo un bebé le fué confiado en su interior el poder de un ser malvado, que antaño causo grandes males en su aldea (Konoha) y el cual irá poco a poco descubriendo y dominando. Por culpa de ese poder Naruto pasa una dura infancia con desprecio y negación por parte de los vecinos de su aldea...",
-      "year": 2007,
-      "poster": "https://image.tmdb.org/t/p/w342/ews8shcDbRG3tY33dF0jClNvgIK.jpg",
+      "overview": "The superstars of World Wrestling Entertainment's \"SmackDown\" brand collide each and every Friday on WWE Friday Night SmackDown.",
+      "year": 1999,
+      "poster": "https://image.tmdb.org/t/p/w342/nO1dO7DjG9A3FyiJWSMo0GoaKQW.jpg",
       "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/iIqND8Ll1y7FJQ1uyAQL8mGbDgU.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/5fHucuDcgj301sS7yicHVZNGqsT.svg"
+      "backdrop": "https://image.tmdb.org/t/p/original/5Dw2JRrw2vDjSVp49rpUqgTS8o0.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/zsBHJnbT8g71a5QleFFGgX243DF.png"
     },
     {
       "id": "tmdb:71712",
@@ -575,18 +533,88 @@
       "logo": "https://image.tmdb.org/t/p/w500/sOubuf2WYnAiK09TNoV1e4QDAWI.png"
     },
     {
-      "id": "tmdb:44217",
+      "id": "tmdb:209867",
       "type": "series",
-      "name": "Vikingos",
+      "name": "Frieren: Tras finalizar el viaje",
       "ids": {
-        "tmdb": 44217
+        "tmdb": 209867
       },
-      "overview": "Sigue las aventuras de Ragnar Lothbrok, el héroe más grande de su época. La serie narra las sagas de la banda de hermanos vikingos de Ragnar y su familia, cuando él se levanta para convertirse en el rey de las tribus vikingas. Además de ser un guerrero valiente, Ragnar encarna las tradiciones nórdicas de la devoción a los dioses, la leyenda dice que él era un descendiente directo de Odín, el dios de la guerra y los guerreros.",
-      "year": 2013,
-      "poster": "https://image.tmdb.org/t/p/w342/m8iQ4ZObxGbSu0cs8xTOVTeZ9QX.jpg",
+      "overview": "La maga Frieren formaba parte del grupo del héroe Himmel, quienes derrotaron al Rey Demonio tras un viaje de 10 años y devolvieron la paz al reino. Frieren es una elfa de más de mil años de vida, así que al despedirse de Himmel y sus compañeros promete que regresará para verlos y parte de viaje sola. Al cabo de cincuenta años, Frieren cumple su promesa y acude a visitar a Himmel y al resto. Aunque ella no ha cambiado, Himmel y los demás han envejecido y están en el final de sus vidas. Cuando Himmel muere, Frieren se arrepiente de no haber pasado más tiempo a su lado conociéndolo, así que emprende un viaje para conocer mejor a sus antiguos compañeros, a las personas y descubrir más del mundo.",
+      "year": 2023,
+      "poster": "https://image.tmdb.org/t/p/w342/3NyQpXmkaBVWgYM8miDHEFqGMCB.jpg",
       "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/xE4aFitCuQ3o9WeVcWw1DZHsvv0.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/cMakaU4nbybkKOYhq47O8bFNRw2.png"
+      "backdrop": "https://image.tmdb.org/t/p/original/9873hKCWHK6QBPQ4sPhpZs5E52T.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/aGO49hn32NLo1ECdnHbfQvvm2VB.png"
+    },
+    {
+      "id": "tmdb:12225",
+      "type": "series",
+      "name": "Peppa Pig",
+      "ids": {
+        "tmdb": 12225
+      },
+      "overview": "La protagonista de esta serie es Peppa, una cerdita de rasgos antropomórficos que vive con su hermanito George y sus padres: Mamá (Mummy) Pig y Papá (Daddy) Pig. Tiene como escenario principal su hogar, es ahí donde ocurren las tramas de los episodios. En algunos episodios, se muestra a su familia saliendo de casa, paseando con su coche, en casa de sus amigos o estando ya en otro lugar.",
+      "year": 2004,
+      "poster": "https://image.tmdb.org/t/p/w342/iwKVo3HlsyVNXCzFEkd0xHz3kGi.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/bosCVIUEG4S5v0SDcuNBnwcMB1J.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/4ROhs4WEFyLn68mjrF9TkFrGzyH.png"
+    },
+    {
+      "id": "tmdb:12225",
+      "type": "series",
+      "name": "Peppa Pig",
+      "ids": {
+        "tmdb": 12225
+      },
+      "overview": "La protagonista de esta serie es Peppa, una cerdita de rasgos antropomórficos que vive con su hermanito George y sus padres: Mamá (Mummy) Pig y Papá (Daddy) Pig. Tiene como escenario principal su hogar, es ahí donde ocurren las tramas de los episodios. En algunos episodios, se muestra a su familia saliendo de casa, paseando con su coche, en casa de sus amigos o estando ya en otro lugar.",
+      "year": 2004,
+      "poster": "https://image.tmdb.org/t/p/w342/iwKVo3HlsyVNXCzFEkd0xHz3kGi.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/bosCVIUEG4S5v0SDcuNBnwcMB1J.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/4ROhs4WEFyLn68mjrF9TkFrGzyH.png"
+    },
+    {
+      "id": "tmdb:31910",
+      "type": "series",
+      "name": "Naruto Shippuden",
+      "ids": {
+        "tmdb": 31910
+      },
+      "overview": "La historia transcurre en un mundo dominado por aldeas ninja. En las cuales el papel del ninja se traduce como el poder de cada país. Cada uno de estos cuenta con su aldea oculta que es donde estudian, entrenan, graduan y forman cada ninja. Los ninjas utilizan todo tipo de artes marciales desde la lucha cuerpo a cuerpo a ilusiones o técnicas secretas como por ejemplo la manipulación de elementos.  El protagonista es un joven aspirante a ninja Uzumaki Naruto, un muchacho que sueña en convertirse algun dia en el líder de su aldea (Hokage). Será para él una tarea difícil ya que cuando era solo un bebé le fué confiado en su interior el poder de un ser malvado, que antaño causo grandes males en su aldea (Konoha) y el cual irá poco a poco descubriendo y dominando. Por culpa de ese poder Naruto pasa una dura infancia con desprecio y negación por parte de los vecinos de su aldea...",
+      "year": 2007,
+      "poster": "https://image.tmdb.org/t/p/w342/ews8shcDbRG3tY33dF0jClNvgIK.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/iIqND8Ll1y7FJQ1uyAQL8mGbDgU.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/5fHucuDcgj301sS7yicHVZNGqsT.svg"
+    },
+    {
+      "id": "tmdb:37680",
+      "type": "series",
+      "name": "Suits: la clave del éxito",
+      "ids": {
+        "tmdb": 37680
+      },
+      "overview": "Michael Ross se gana la vida sobre la delgada línea de la legalidad. Es un joven con una inteligencia abrumadora, pero las malas compañías con las que se junta en la universidad le hicieron salirse y buscar una opción más vistosa a corto plazo, mejorar su economía.\n\nEntre sus triquiñuelas destaca el número de veces que se presenta en nombre de otros a los exámenes de acceso a la facultad de derecho.\n\nEl azar le acabará situando en el despacho de uno de los abogados más jóvenes y brillantes de Manhattan, Harvey Specter.\n\nLa inteligencia y dotes de Michael le asombrarán tanto que le tomará como su pupilo, a pesar de que no tenga la licenciatura. Juntos trabajarán mano a mano, ocultándole al resto del mundo la verdad: que juntos sólo suman un único título universitario.",
+      "year": 2011,
+      "poster": "https://image.tmdb.org/t/p/w342/nZsdLWlvZgA5waLpKl9koRg1VbJ.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/azbe6PAQhyoZZyawKeOHKGketzL.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/qh5ohhkmUPEN7ozZHtN97d9QZJO.png"
+    },
+    {
+      "id": "tmdb:37854",
+      "type": "series",
+      "name": "One Piece",
+      "ids": {
+        "tmdb": 37854
+      },
+      "overview": "Esta historia se sitúa en el momento más álgido de la Gran Era de los Piratas, cuando el joven Monkey D. Luffy quiere llegar a ser el Rey de los Piratas y hacerse al fin con un legendario tesoro, el One Piece.",
+      "year": 1999,
+      "poster": "https://image.tmdb.org/t/p/w342/revXibqFO4JrwmLe34MKth1GVrd.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/kphUAM2fM7EMKM34OqqDUiT8mmG.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/9gpPRqhgPzxdhvgixODD8ox2JkS.png"
     },
     {
       "id": "tmdb:1411",
@@ -603,46 +631,18 @@
       "logo": "https://image.tmdb.org/t/p/w500/fMnD6iTWfrVWyQnKqPqTcPpy2iX.png"
     },
     {
-      "id": "tmdb:38693",
+      "id": "tmdb:194916",
       "type": "series",
-      "name": "LEGO Ninjago: Maestros del Spinjitzu",
+      "name": "Chiikawa",
       "ids": {
-        "tmdb": 38693
+        "tmdb": 194916
       },
-      "overview": "Kai, Jay, Cole y Zane deben perfeccionar sus poderes elementales y armas Spinjitzu para proteger las tierras de Ninjago.",
-      "year": 2012,
-      "poster": "https://image.tmdb.org/t/p/w342/wz6ZqlyndVpdRayZi1gbYHWcqFi.jpg",
+      "overview": "Un grupo de lindos y pequeños amigos pasa sus días riendo y ayudándose los unos a los otros mientras viven y juegan en un mundo un poco extraño.",
+      "year": 2022,
+      "poster": "https://image.tmdb.org/t/p/w342/xKtKavR6l1DhXRVwsQBFx5zUclW.jpg",
       "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/vDcXsAxnCl4BRm9FFNgZoiq7keH.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/6XyFTGLb1JfJJ5zGy5Qi6elcROg.png"
-    },
-    {
-      "id": "tmdb:269",
-      "type": "series",
-      "name": "One Tree Hill",
-      "ids": {
-        "tmdb": 269
-      },
-      "overview": "Los protagonistas son dos adolescentes con vidas paralelas, aunque muy diferentes, que viven en un pueblo de Carolina del Norte. Los une un oscuro secreto: son hijos del mismo padre. Después de crecer en ambientes muy distintos, de repente, sus vidas se cruzan.",
-      "year": 2003,
-      "poster": "https://image.tmdb.org/t/p/w342/sOrelBaAhp7DZbPTivDwKEyPslC.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/hbto4yhvXWBKxtJ6SzcNWLljVgE.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/bP2U3QpT1YI6Ft48ftluPozhzz0.png"
-    },
-    {
-      "id": "tmdb:71728",
-      "type": "series",
-      "name": "El joven Sheldon",
-      "ids": {
-        "tmdb": 71728
-      },
-      "overview": "En esta serie derivada de 'Big Bang', Sheldon Cooper tiene 9 años y se salta cuatro cursos para entrar directamente a la secundaria junto con su hermano mayor, menos listo que él. La vida en ella no será fácil, ya que sus compañeros, sus padres, su hermana melliza, su abuela y sus vecinos no entienden a Sheldon.",
-      "year": 2017,
-      "poster": "https://image.tmdb.org/t/p/w342/Jxl5Z1JBWnd2JWJUgYsm8FIzG4.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/u9kAT44X0Sy67iy4DLyzPbRgfAJ.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/vlGNSkzlUGfNxBFmQ1Ayrobrcsy.png"
+      "backdrop": "https://image.tmdb.org/t/p/original/fgrqTPyqqotRGvn51gKAj2RyOcb.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/fAyItE631YVnzRqd6X2ggy8SLC4.png"
     },
     {
       "id": "tmdb:4586",
@@ -659,6 +659,20 @@
       "logo": "https://image.tmdb.org/t/p/w500/8NL55PGAE1zcjN1LXdqO7PF1aWO.png"
     },
     {
+      "id": "tmdb:38693",
+      "type": "series",
+      "name": "LEGO Ninjago: Maestros del Spinjitzu",
+      "ids": {
+        "tmdb": 38693
+      },
+      "overview": "Kai, Jay, Cole y Zane deben perfeccionar sus poderes elementales y armas Spinjitzu para proteger las tierras de Ninjago.",
+      "year": 2012,
+      "poster": "https://image.tmdb.org/t/p/w342/wz6ZqlyndVpdRayZi1gbYHWcqFi.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/vDcXsAxnCl4BRm9FFNgZoiq7keH.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/6XyFTGLb1JfJJ5zGy5Qi6elcROg.png"
+    },
+    {
       "id": "tmdb:68073",
       "type": "series",
       "name": "Una casa de locos",
@@ -673,32 +687,18 @@
       "logo": "https://image.tmdb.org/t/p/w500/7yBJ4MGs2TFBIgvzVekRVecDNDo.png"
     },
     {
-      "id": "tmdb:93405",
+      "id": "tmdb:269",
       "type": "series",
-      "name": "El juego del calamar",
+      "name": "One Tree Hill",
       "ids": {
-        "tmdb": 93405
+        "tmdb": 269
       },
-      "overview": "Cientos de personas con problemas de dinero aceptan una invitación rarísima para competir en juegos infantiles. Dentro los esperan un tentador premio y desafíos letales.",
-      "year": 2021,
-      "poster": "https://image.tmdb.org/t/p/w342/g72YfmqUU0AlbDXRiYmDZWs28f7.jpg",
+      "overview": "Los protagonistas son dos adolescentes con vidas paralelas, aunque muy diferentes, que viven en un pueblo de Carolina del Norte. Los une un oscuro secreto: son hijos del mismo padre. Después de crecer en ambientes muy distintos, de repente, sus vidas se cruzan.",
+      "year": 2003,
+      "poster": "https://image.tmdb.org/t/p/w342/sOrelBaAhp7DZbPTivDwKEyPslC.jpg",
       "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/g8ycl0j14uesH7CgqQfEyVPOLNz.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/vc2BFDjcepXMy4TmspfXaForara.png"
-    },
-    {
-      "id": "tmdb:194916",
-      "type": "series",
-      "name": "Chiikawa",
-      "ids": {
-        "tmdb": 194916
-      },
-      "overview": "Un grupo de lindos y pequeños amigos pasa sus días riendo y ayudándose los unos a los otros mientras viven y juegan en un mundo un poco extraño.",
-      "year": 2022,
-      "poster": "https://image.tmdb.org/t/p/w342/xKtKavR6l1DhXRVwsQBFx5zUclW.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/fgrqTPyqqotRGvn51gKAj2RyOcb.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/fAyItE631YVnzRqd6X2ggy8SLC4.png"
+      "backdrop": "https://image.tmdb.org/t/p/original/hbto4yhvXWBKxtJ6SzcNWLljVgE.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/bP2U3QpT1YI6Ft48ftluPozhzz0.png"
     }
   ]
 }
