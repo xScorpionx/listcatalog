@@ -29,6 +29,20 @@
       "logo": "https://image.tmdb.org/t/p/w500/qSCic3CZeAJXs9Wg2HKV668Cqwd.png"
     },
     {
+      "id": "tmdb:33",
+      "type": "movie",
+      "name": "Sin perdón",
+      "ids": {
+        "tmdb": 33
+      },
+      "overview": "William Munny es un pistolero retirado, viudo y padre de familia, que tiene dificultades económicas para sacar adelante a su hijos. Su única salida es hacer un último trabajo. En compañía de un viejo colega y de un joven inexperto, Munny tendrá que matar a dos hombres que cortaron la cara a una prostituta.",
+      "year": 1992,
+      "poster": "https://image.tmdb.org/t/p/w342/bhcVwMko4DbSELZapIQv4mmdPKY.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/EVEYOSPmnvPY2AbQsqHL8Crd58.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/68SVakAGEqw6B5MBf7tcI4r6d23.png"
+    },
+    {
       "id": "tmdb:1581",
       "type": "movie",
       "name": "The Holiday (Vacaciones)",
@@ -41,20 +55,6 @@
       "posterShape": "poster",
       "backdrop": "https://image.tmdb.org/t/p/original/pBnoGFZH3xjrc19byYllD3kAjIT.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/q1wWpsQ8rSfwstJsAh5NoodtpLI.png"
-    },
-    {
-      "id": "tmdb:1585",
-      "type": "movie",
-      "name": "¡Qué bello es vivir!",
-      "ids": {
-        "tmdb": 1585
-      },
-      "overview": "George Bailey es un honrado y modesto ciudadano que dirige y mantiene a flote un pequeño banco familiar, a pesar de los intentos de un poderoso banquero por arruinarlo. El dia de Nochebuena de 1945, abrumado por la repentina desaparición de una importante suma de dinero, que supondría no solo la quiebra de su banco sino también un gran escándalo, decide suicidarse, pero cuando está a punto de hacerlo ocurre algo extraordinario.",
-      "year": 1946,
-      "poster": "https://image.tmdb.org/t/p/w342/63W4MsB8e5whhPNyxhRVTzSsCje.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/zdV0msvh9SPCbZniBEwm4fKEQZ.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/h0U8zAUaEgwrMtwtzgxtHkVVTMl.png"
     },
     {
       "id": "tmdb:508",
@@ -71,18 +71,18 @@
       "logo": "https://image.tmdb.org/t/p/w500/2XMBZCDjHRShdEhUC5btOJazCos.png"
     },
     {
-      "id": "tmdb:105",
+      "id": "tmdb:1585",
       "type": "movie",
-      "name": "Regreso al Futuro",
+      "name": "¡Qué bello es vivir!",
       "ids": {
-        "tmdb": 105
+        "tmdb": 1585
       },
-      "overview": "El adolescente Marty McFly es amigo de Doc, un científico al que todos toman por loco. Cuando Doc crea una máquina para viajar en el tiempo, un error fortuito hace que Marty llegue a 1955, año en el que sus futuros padres aún no se habían conocido. Después de impedir su primer encuentro, deberá conseguir que se conozcan y se casen; de lo contrario, su existencia no sería posible.",
-      "year": 1985,
-      "poster": "https://image.tmdb.org/t/p/w342/ueL9wJhMkoR2OGPpVu4ArF0nwVn.jpg",
+      "overview": "George Bailey es un honrado y modesto ciudadano que dirige y mantiene a flote un pequeño banco familiar, a pesar de los intentos de un poderoso banquero por arruinarlo. El dia de Nochebuena de 1945, abrumado por la repentina desaparición de una importante suma de dinero, que supondría no solo la quiebra de su banco sino también un gran escándalo, decide suicidarse, pero cuando está a punto de hacerlo ocurre algo extraordinario.",
+      "year": 1946,
+      "poster": "https://image.tmdb.org/t/p/w342/63W4MsB8e5whhPNyxhRVTzSsCje.jpg",
       "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/2JY9wBftUuZIKvQD24Hg4PPKYsw.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/5JXadtO0qMHVfyec6ixR9Tmge3x.png"
+      "backdrop": "https://image.tmdb.org/t/p/original/zdV0msvh9SPCbZniBEwm4fKEQZ.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/h0U8zAUaEgwrMtwtzgxtHkVVTMl.png"
     },
     {
       "id": "tmdb:389",
@@ -99,6 +99,34 @@
       "logo": "https://image.tmdb.org/t/p/w500/qjZjRv255J1D8Ggc1biFaJnwyoq.png"
     },
     {
+      "id": "tmdb:105",
+      "type": "movie",
+      "name": "Regreso al Futuro",
+      "ids": {
+        "tmdb": 105
+      },
+      "overview": "El adolescente Marty McFly es amigo de Doc, un científico al que todos toman por loco. Cuando Doc crea una máquina para viajar en el tiempo, un error fortuito hace que Marty llegue a 1955, año en el que sus futuros padres aún no se habían conocido. Después de impedir su primer encuentro, deberá conseguir que se conozcan y se casen; de lo contrario, su existencia no sería posible.",
+      "year": 1985,
+      "poster": "https://image.tmdb.org/t/p/w342/ueL9wJhMkoR2OGPpVu4ArF0nwVn.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/2JY9wBftUuZIKvQD24Hg4PPKYsw.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/5JXadtO0qMHVfyec6ixR9Tmge3x.png"
+    },
+    {
+      "id": "tmdb:1401459",
+      "type": "movie",
+      "name": "Fjord",
+      "ids": {
+        "tmdb": 1401459
+      },
+      "overview": "Los Gheorghius, una pareja rumano‑noruega muy devota, se instala en un pueblo remoto junto a un fiordo, donde entablan una estrecha amistad con sus vecinos, los Halbergs. Sus hijos se hacen amigos pese a haber sido educados de forma muy distinta. Todo cambia cuando la adolescente Elia Gheorghiu aparece en el colegio con moratones, y la comunidad se pregunta si la educación tradicional que reciben los hijos de los Gheorghiu puede estar relacionada.",
+      "year": 2026,
+      "poster": "https://image.tmdb.org/t/p/w342/9L7ND90Rl6RANG5l0Z5ZfsI3RET.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/rCYzSP07jCA1HuFvrwgaEAPHitT.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/8ZlxLIIFpmoPU9AlOC9QEk4Kv1n.svg"
+    },
+    {
       "id": "tmdb:240",
       "type": "movie",
       "name": "El padrino II",
@@ -111,6 +139,20 @@
       "posterShape": "poster",
       "backdrop": "https://image.tmdb.org/t/p/original/oTeNCx1a5Y2StS8YygrpM31fMxn.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/e2lzBYacPUdAqBCUXsUHW1aD5Ui.png"
+    },
+    {
+      "id": "tmdb:497",
+      "type": "movie",
+      "name": "La milla verde",
+      "ids": {
+        "tmdb": 497
+      },
+      "overview": "En el sur de los Estados Unidos, en plena Depresión, Paul Edgecomb es un vigilante penitenciario a cargo de la Milla Verde, un pasillo que separa las celdas de los reclusos condenados a la silla eléctrica. Esperando su ejecución está John Coffey, un gigantesco negro acusado de asesinar brutalmente a dos hermanas de nueve años. Tras una personalidad ingenua, Coffey esconde un don sobrenatural prodigioso. A medida que transcurre la historia, Paul Edgecomb aprende que los milagros ocurren... incluso en los lugares más insospechados.",
+      "year": 1999,
+      "poster": "https://image.tmdb.org/t/p/w342/aBQiJRxGRrX0mXFMjxyzWYFtEnf.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/umunWbkQ6xMWlGOpp4Tt0QuhMSz.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/n5TXES9Y0NmyjbueDaD6tgrsA80.png"
     },
     {
       "id": "tmdb:98",
@@ -141,20 +183,6 @@
       "logo": "https://image.tmdb.org/t/p/w500/zDaNBOixW4EzEsX3MEhd2AJQpfC.png"
     },
     {
-      "id": "tmdb:497",
-      "type": "movie",
-      "name": "La milla verde",
-      "ids": {
-        "tmdb": 497
-      },
-      "overview": "En el sur de los Estados Unidos, en plena Depresión, Paul Edgecomb es un vigilante penitenciario a cargo de la Milla Verde, un pasillo que separa las celdas de los reclusos condenados a la silla eléctrica. Esperando su ejecución está John Coffey, un gigantesco negro acusado de asesinar brutalmente a dos hermanas de nueve años. Tras una personalidad ingenua, Coffey esconde un don sobrenatural prodigioso. A medida que transcurre la historia, Paul Edgecomb aprende que los milagros ocurren... incluso en los lugares más insospechados.",
-      "year": 1999,
-      "poster": "https://image.tmdb.org/t/p/w342/aBQiJRxGRrX0mXFMjxyzWYFtEnf.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/umunWbkQ6xMWlGOpp4Tt0QuhMSz.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/n5TXES9Y0NmyjbueDaD6tgrsA80.png"
-    },
-    {
       "id": "tmdb:62",
       "type": "movie",
       "name": "2001. Una odisea del espacio",
@@ -167,20 +195,6 @@
       "posterShape": "poster",
       "backdrop": "https://image.tmdb.org/t/p/original/wDBquZTCX7AuXWHyVywxO68wLtS.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/bNXe3OI9HIpkPXfak99jG8K9X1d.png"
-    },
-    {
-      "id": "tmdb:424",
-      "type": "movie",
-      "name": "La lista de Schindler",
-      "ids": {
-        "tmdb": 424
-      },
-      "overview": "Oskar Schindler, un hombre de enorme astucia y talento para las relaciones públicas, organiza un ambicioso plan para ganarse la simpatía de los nazis. Después de la invasión de Polonia por los alemanes, consigue, gracias a sus relaciones con los nazis, la propiedad de una fábrica de Cracovia. Allí emplea a cientos de operarios judíos, cuya explotación le hace prosperar rápidamente. Su gerente, también judío, es el verdadero director en la sombra, pues Schindler no tiene el menor conocimiento industrial.",
-      "year": 1993,
-      "poster": "https://image.tmdb.org/t/p/w342/3Ho0pXsnMxpGJWqdOi0KDNdaTkT.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/doTbKYSihM8NUJ1nSrUutbiDGOY.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/3zYgwmVJgV0rz7aIlVFREEJuxbm.png"
     },
     {
       "id": "tmdb:78",
@@ -197,6 +211,20 @@
       "logo": "https://image.tmdb.org/t/p/w500/jTsTm7VGsYAjHphXRuLdFq54CJQ.png"
     },
     {
+      "id": "tmdb:424",
+      "type": "movie",
+      "name": "La lista de Schindler",
+      "ids": {
+        "tmdb": 424
+      },
+      "overview": "Oskar Schindler, un hombre de enorme astucia y talento para las relaciones públicas, organiza un ambicioso plan para ganarse la simpatía de los nazis. Después de la invasión de Polonia por los alemanes, consigue, gracias a sus relaciones con los nazis, la propiedad de una fábrica de Cracovia. Allí emplea a cientos de operarios judíos, cuya explotación le hace prosperar rápidamente. Su gerente, también judío, es el verdadero director en la sombra, pues Schindler no tiene el menor conocimiento industrial.",
+      "year": 1993,
+      "poster": "https://image.tmdb.org/t/p/w342/3Ho0pXsnMxpGJWqdOi0KDNdaTkT.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/doTbKYSihM8NUJ1nSrUutbiDGOY.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/3zYgwmVJgV0rz7aIlVFREEJuxbm.png"
+    },
+    {
       "id": "tmdb:927",
       "type": "movie",
       "name": "Gremlins",
@@ -209,20 +237,6 @@
       "posterShape": "poster",
       "backdrop": "https://image.tmdb.org/t/p/original/5xLzoTHwBlcfYNNFo19I39KNqTD.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/pC4yMTDailjuGZO6JOqG5Ot0G63.png"
-    },
-    {
-      "id": "tmdb:841",
-      "type": "movie",
-      "name": "Dune",
-      "ids": {
-        "tmdb": 841
-      },
-      "overview": "Por orden imperial la familia Atreides deberá hacerse cargo de la explotación del desértico planeta de Arrakis, conocido también como Dune, el único planeta donde se encuentra 'la especia', una potente droga que, además, es necesaria para los vuelos espaciales.",
-      "year": 1984,
-      "poster": "https://image.tmdb.org/t/p/w342/sk4eTjGfp58RLRr67qzFUbX9EPl.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/ioYz9yIIwnK6cGMJhYohUdPjmoV.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/dNSP25nmQjlinPhkTLzp2dEBw7C.png"
     },
     {
       "id": "tmdb:38",
@@ -239,18 +253,18 @@
       "logo": "https://image.tmdb.org/t/p/w500/lnCHPBafPTztZ3OFt3axPNqGjhE.png"
     },
     {
-      "id": "tmdb:933260",
+      "id": "tmdb:841",
       "type": "movie",
-      "name": "La sustancia",
+      "name": "Dune",
       "ids": {
-        "tmdb": 933260
+        "tmdb": 841
       },
-      "overview": "'Tú, pero mejor en todos los sentidos'. Esa es la promesa de la sustancia, un producto revolucionario basado en la división celular, que crea un alter ego más joven, más bello, más perfecto.",
-      "year": 2024,
-      "poster": "https://image.tmdb.org/t/p/w342/w1PiIqM89r4AM7CiMEP4VLCEFUn.jpg",
+      "overview": "Por orden imperial la familia Atreides deberá hacerse cargo de la explotación del desértico planeta de Arrakis, conocido también como Dune, el único planeta donde se encuentra 'la especia', una potente droga que, además, es necesaria para los vuelos espaciales.",
+      "year": 1984,
+      "poster": "https://image.tmdb.org/t/p/w342/sk4eTjGfp58RLRr67qzFUbX9EPl.jpg",
       "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/5ChQ84lkuix0Rl8PqOKXTQgjI8l.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/bVnwy0nR5RLvQ2vDPo5VLO9nCsj.png"
+      "backdrop": "https://image.tmdb.org/t/p/original/ioYz9yIIwnK6cGMJhYohUdPjmoV.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/dNSP25nmQjlinPhkTLzp2dEBw7C.png"
     },
     {
       "id": "tmdb:111",
@@ -295,32 +309,32 @@
       "logo": "https://image.tmdb.org/t/p/w500/bPSzeI9oMzxl5HxNDeIK7eu2Fzq.png"
     },
     {
-      "id": "tmdb:345",
+      "id": "tmdb:933260",
       "type": "movie",
-      "name": "Eyes Wide Shut",
+      "name": "La sustancia",
       "ids": {
-        "tmdb": 345
+        "tmdb": 933260
       },
-      "overview": "William Harford es un respetable médico neoyorquino cuya vida parece ir muy bien: está casado con una preciosa mujer, tiene una hija y tiene un trabajo que le gusta. Pero, al día siguiente de asistir a una fiesta, su esposa Alice le habla de unas fantasías eróticas y de cómo estuvo a punto de romper su matrimonio por un desconocido. Abrumado por esta confesión, acaba entrando en un local, donde un antiguo compañero le habla de una congregación secreta dedicada al hedonismo y al placer sin límites. A partir de entonces un mundo dominado por el sexo y el erotismo se abre ante él.",
-      "year": 1999,
-      "poster": "https://image.tmdb.org/t/p/w342/yPRAwhPyB0njl6hnuu3LG2iP9Nb.jpg",
+      "overview": "'Tú, pero mejor en todos los sentidos'. Esa es la promesa de la sustancia, un producto revolucionario basado en la división celular, que crea un alter ego más joven, más bello, más perfecto.",
+      "year": 2024,
+      "poster": "https://image.tmdb.org/t/p/w342/w1PiIqM89r4AM7CiMEP4VLCEFUn.jpg",
       "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/7ZWeSo5pihLEN9j6VZ8WsTEtnB8.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/iGP5p7wIVr09DucjtuNdTkCjBsT.png"
+      "backdrop": "https://image.tmdb.org/t/p/original/5ChQ84lkuix0Rl8PqOKXTQgjI8l.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/bVnwy0nR5RLvQ2vDPo5VLO9nCsj.png"
     },
     {
-      "id": "tmdb:1398655",
+      "id": "tmdb:77",
       "type": "movie",
-      "name": "Blue Film",
+      "name": "Memento",
       "ids": {
-        "tmdb": 1398655
+        "tmdb": 77
       },
-      "overview": "Aaron Eagle, un joven fetichista que transmite vídeo en tiempo real por internet a través de su cámara web, acepta pasar la noche con un cliente anónimo, pero descubre un inquietante vínculo con su pasado.",
-      "year": 2026,
-      "poster": "https://image.tmdb.org/t/p/w342/7wECL45CnlFWsiadBHwArgVJ1nL.jpg",
+      "overview": "Leonard Shelby sigue la pista del hombre que violó y asesinó a su mujer. Sin embargo, la dificultad de localizar al asesino de su esposa se ve agravada por el hecho de que padece una forma rara e intratable de pérdida de memoria a corto plazo. Aunque puede recordar detalles de la vida antes de su accidente, Leonard no puede recordar qué ha pasado hace quince minutos, adónde va o por qué.",
+      "year": 2000,
+      "poster": "https://image.tmdb.org/t/p/w342/fKTPH2WvH8nHTXeBYBVhawtRqtR.jpg",
       "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/4IrRMdQPQlfQfZaIjINMYfMwYtp.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/qKn1qxKUrqer9zkr1RxfcV4SeQ3.png"
+      "backdrop": "https://image.tmdb.org/t/p/original/tgHtpKBIsnfg4pm7FIs0K36H05b.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/hlh8G7r8iOqJmpRbN8j9IvtMgc9.png"
     },
     {
       "id": "tmdb:28",
@@ -351,46 +365,32 @@
       "logo": "https://image.tmdb.org/t/p/w500/kutSxzzZDC46d4Gwkjm7buSauV8.png"
     },
     {
-      "id": "tmdb:77",
+      "id": "tmdb:578",
       "type": "movie",
-      "name": "Memento",
+      "name": "Tiburón",
       "ids": {
-        "tmdb": 77
+        "tmdb": 578
       },
-      "overview": "Leonard Shelby sigue la pista del hombre que violó y asesinó a su mujer. Sin embargo, la dificultad de localizar al asesino de su esposa se ve agravada por el hecho de que padece una forma rara e intratable de pérdida de memoria a corto plazo. Aunque puede recordar detalles de la vida antes de su accidente, Leonard no puede recordar qué ha pasado hace quince minutos, adónde va o por qué.",
-      "year": 2000,
-      "poster": "https://image.tmdb.org/t/p/w342/fKTPH2WvH8nHTXeBYBVhawtRqtR.jpg",
+      "overview": "En la costa de un pequeño pueblo del Este de Estados Unidos, un enorme tiburón ataca a varias personas. Temiendo las fatales consecuencias que esto puede provocar en el negocio turístico, el alcalde se niega a cerrar las playas y a difundir la noticia. Pero un nuevo ataque del tiburón, en la propia playa, termina con la vida de otro bañista. El terror se ha hecho público, así que un veterano cazador de tiburones, un científico y el jefe de la policía local se unen para dar caza al temible escualo...",
+      "year": 1975,
+      "poster": "https://image.tmdb.org/t/p/w342/aCqHb3eFQV8raX30OfGurqPlpjh.jpg",
       "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/tgHtpKBIsnfg4pm7FIs0K36H05b.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/hlh8G7r8iOqJmpRbN8j9IvtMgc9.png"
+      "backdrop": "https://image.tmdb.org/t/p/original/4oEI7gHVlMGGKvbJVUQbS2gKBNe.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/4Cnu0SvBTJmJvUHBXBmA6jYNOkU.png"
     },
     {
-      "id": "tmdb:539",
+      "id": "tmdb:345",
       "type": "movie",
-      "name": "Psicosis",
+      "name": "Eyes Wide Shut",
       "ids": {
-        "tmdb": 539
+        "tmdb": 345
       },
-      "overview": "Una joven secretaria, tras cometer un robo, se marcha de la ciudad y conduce durante horas, parando para descansar en un pequeño motel de carretera regentado por un joven llamado Norman. Todo parece normal y tranquilo en el apartado motel y en la casa de al lado en la que viven Norman y su madre pero, mientras está en la ducha, la joven es asesinada salvajemente a cuchilladas.",
-      "year": 1960,
-      "poster": "https://image.tmdb.org/t/p/w342/xFbnc2QPG5H5gYWsGbZT4q8Akya.jpg",
+      "overview": "William Harford es un respetable médico neoyorquino cuya vida parece ir muy bien: está casado con una preciosa mujer, tiene una hija y tiene un trabajo que le gusta. Pero, al día siguiente de asistir a una fiesta, su esposa Alice le habla de unas fantasías eróticas y de cómo estuvo a punto de romper su matrimonio por un desconocido. Abrumado por esta confesión, acaba entrando en un local, donde un antiguo compañero le habla de una congregación secreta dedicada al hedonismo y al placer sin límites. A partir de entonces un mundo dominado por el sexo y el erotismo se abre ante él.",
+      "year": 1999,
+      "poster": "https://image.tmdb.org/t/p/w342/yPRAwhPyB0njl6hnuu3LG2iP9Nb.jpg",
       "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/vzXQEAmXIEWAtPCgB81bAS6EJCy.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/tbDsTlf1M37hAMPvfJwiDMP0tbl.png"
-    },
-    {
-      "id": "tmdb:242",
-      "type": "movie",
-      "name": "El padrino III",
-      "ids": {
-        "tmdb": 242
-      },
-      "overview": "Michael Corleone, heredero del imperio de don Vito Corleone, intenta rehabilitarse socialmente y legitimar todas las posesiones de la familia negociando con el Vaticano. Después de luchar toda su vida se encuentra cansado y centra todas sus esperanzas en encontrar un sucesor que se haga cargo de los negocios. Vincent, el hijo ilegítimo de su hermano Sonny, parece ser el elegido.",
-      "year": 1990,
-      "poster": "https://image.tmdb.org/t/p/w342/l2D8Gzuzw8hN41UthdqM9Osu9I3.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/8zhviPFJx25k8PbUOUL5sLOy9XE.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/ohUCQEptv3y9iP9Q77iXcr7R8Ky.svg"
+      "backdrop": "https://image.tmdb.org/t/p/original/7ZWeSo5pihLEN9j6VZ8WsTEtnB8.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/iGP5p7wIVr09DucjtuNdTkCjBsT.png"
     },
     {
       "id": "tmdb:146233",
@@ -407,88 +407,32 @@
       "logo": "https://image.tmdb.org/t/p/w500/qGqq5zwljVKv8KIWpAwCZh5h52H.png"
     },
     {
-      "id": "tmdb:578",
+      "id": "tmdb:539",
       "type": "movie",
-      "name": "Tiburón",
+      "name": "Psicosis",
       "ids": {
-        "tmdb": 578
+        "tmdb": 539
       },
-      "overview": "En la costa de un pequeño pueblo del Este de Estados Unidos, un enorme tiburón ataca a varias personas. Temiendo las fatales consecuencias que esto puede provocar en el negocio turístico, el alcalde se niega a cerrar las playas y a difundir la noticia. Pero un nuevo ataque del tiburón, en la propia playa, termina con la vida de otro bañista. El terror se ha hecho público, así que un veterano cazador de tiburones, un científico y el jefe de la policía local se unen para dar caza al temible escualo...",
-      "year": 1975,
-      "poster": "https://image.tmdb.org/t/p/w342/aCqHb3eFQV8raX30OfGurqPlpjh.jpg",
+      "overview": "Una joven secretaria, tras cometer un robo, se marcha de la ciudad y conduce durante horas, parando para descansar en un pequeño motel de carretera regentado por un joven llamado Norman. Todo parece normal y tranquilo en el apartado motel y en la casa de al lado en la que viven Norman y su madre pero, mientras está en la ducha, la joven es asesinada salvajemente a cuchilladas.",
+      "year": 1960,
+      "poster": "https://image.tmdb.org/t/p/w342/xFbnc2QPG5H5gYWsGbZT4q8Akya.jpg",
       "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/4oEI7gHVlMGGKvbJVUQbS2gKBNe.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/4Cnu0SvBTJmJvUHBXBmA6jYNOkU.png"
+      "backdrop": "https://image.tmdb.org/t/p/original/vzXQEAmXIEWAtPCgB81bAS6EJCy.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/tbDsTlf1M37hAMPvfJwiDMP0tbl.png"
     },
     {
-      "id": "tmdb:103",
+      "id": "tmdb:1398655",
       "type": "movie",
-      "name": "Taxi Driver",
+      "name": "Blue Film",
       "ids": {
-        "tmdb": 103
+        "tmdb": 1398655
       },
-      "overview": "Para sobrellevar el insomnio crónico que sufre después de su regreso de Vietnam, Travis decide trabajar como taxista nocturno. Como individuo tiene poco contacto con la gente, pero observa la violencia y desolación en la que se hunde la ciudad de Nueva York. Travis anota en su diario todas sus impresiones, hasta que un día decide pasar a la acción.",
-      "year": 1976,
-      "poster": "https://image.tmdb.org/t/p/w342/9G26DnAeMbA4sp58Gi0Vze6eQv4.jpg",
+      "overview": "Aaron Eagle, un joven fetichista que transmite vídeo en tiempo real por internet a través de su cámara web, acepta pasar la noche con un cliente anónimo, pero descubre un inquietante vínculo con su pasado.",
+      "year": 2026,
+      "poster": "https://image.tmdb.org/t/p/w342/7wECL45CnlFWsiadBHwArgVJ1nL.jpg",
       "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/eWdEXjM7oIVIBI91C1ki4eTiWSU.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/5jdAstL71FuDsG10HVI5a8NXftJ.png"
-    },
-    {
-      "id": "tmdb:490132",
-      "type": "movie",
-      "name": "Green Book",
-      "ids": {
-        "tmdb": 490132
-      },
-      "overview": "Años 60. Cuando Tony Lip, un rudo italoamericano del Bronx, es contratado como chófer del virtuoso pianista negro Don Shirley durante una gira de conciertos por el Sur de Estados Unidos, deberá confiar en \"El libro verde\", una guía de los pocos establecimientos seguros para los afroamericanos, para encontrar alojamiento. Son dos personas que tendrán que hacer frente al racismo y los prejuicios, pero a las que la bondad y el sentido del humor unirán, obligándoles a dejar de lado las diferencias para sobrevivir y prosperar en el viaje de su vida.",
-      "year": 2018,
-      "poster": "https://image.tmdb.org/t/p/w342/od2A7qPtpimcYfqfKXkpHqoKyuS.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/uE0BjP0Vn8BgZeRDT8aZKQjoRMb.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/dfzHfMu3VeHbb1SW8nrQf7Pncru.png"
-    },
-    {
-      "id": "tmdb:601",
-      "type": "movie",
-      "name": "E.T., el extraterrestre",
-      "ids": {
-        "tmdb": 601
-      },
-      "overview": "Un pequeño ser de otro planeta se queda abandonado en la Tierra cuando su nave se marcha olvidándose de él. Tiene miedo. Está completamente solo, pero se hará amigo de un niño, que lo esconde en su casa. El niño y sus hermanos intentarán encontrar la forma de que el pequeño extraterrestre regrese a su planeta antes de que los científicos y la policía lo encuentren.",
-      "year": 1982,
-      "poster": "https://image.tmdb.org/t/p/w342/ojvKem8WUzRK5PLvO7wTuAFinnz.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/swr1MOdJuionDNYfeR5zvAmnvVJ.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/jlgA3wk1zxCdsCZHWFpaR1KzBci.png"
-    },
-    {
-      "id": "tmdb:607",
-      "type": "movie",
-      "name": "Hombres de negro",
-      "ids": {
-        "tmdb": 607
-      },
-      "overview": "Los hombres de negro son agentes especiales cuya misión consiste en controlar a los alienígenas, aquí deberán hacer frente al extraterrestre Edgar el Insecto para que no se apropie de la galaxia de otra especie.",
-      "year": 1997,
-      "poster": "https://image.tmdb.org/t/p/w342/gkcT1QmvspJ34rKgFUvv0ho0VrD.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/2JGG3O9pRXNm1pbEzvvUNsweRHK.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/cq62bmRBBQDnEaWQ6OuIZGVCW2d.png"
-    },
-    {
-      "id": "tmdb:1091",
-      "type": "movie",
-      "name": "La cosa (El enigma de otro mundo)",
-      "ids": {
-        "tmdb": 1091
-      },
-      "overview": "En una estación experimental de la Antártida, un equipo de investigadores descubre a un ente extraño venido del espacio, que según todos los indicios ha permanecido enterrado en la nieve durante más de 100.000 años. Al descongelarse, experimenta una metamorfosis sorprendente...",
-      "year": 1982,
-      "poster": "https://image.tmdb.org/t/p/w342/5hkM27bPdkgQli5g5zR5pp9bkNZ.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/jc15MdrYXPu30EVjk7dgOOoRDpq.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/cmriRydEcCNux47zsfd1JvD3ER1.png"
+      "backdrop": "https://image.tmdb.org/t/p/original/4IrRMdQPQlfQfZaIjINMYfMwYtp.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/qKn1qxKUrqer9zkr1RxfcV4SeQ3.png"
     },
     {
       "id": "tmdb:346",
@@ -505,32 +449,74 @@
       "logo": "https://image.tmdb.org/t/p/w500/yqY4uUQhSzZsTHIVzJ9voeKiTDj.png"
     },
     {
-      "id": "tmdb:64690",
+      "id": "tmdb:490132",
       "type": "movie",
-      "name": "Drive",
+      "name": "Green Book",
       "ids": {
-        "tmdb": 64690
+        "tmdb": 490132
       },
-      "overview": "Durante el día, Driver trabaja en un taller y es conductor especialista de cine, pero, algunas noches de forma esporádica, trabaja como chófer para delincuentes. Shannon, su mentor y jefe, que conoce bien su talento al volante, le busca directores de cine y televisión o criminales que necesiten al mejor conductor para sus fugas, llevándose la correspondiente comisión. Pero el mundo de Driver cambia el día en que conoce a Irene, una guapa vecina que tiene un hijo pequeño y a su marido en la cárcel.",
-      "year": 2011,
-      "poster": "https://image.tmdb.org/t/p/w342/bmtWCavGHazxdt0LxWxjRgVyMh9.jpg",
+      "overview": "Años 60. Cuando Tony Lip, un rudo italoamericano del Bronx, es contratado como chófer del virtuoso pianista negro Don Shirley durante una gira de conciertos por el Sur de Estados Unidos, deberá confiar en \"El libro verde\", una guía de los pocos establecimientos seguros para los afroamericanos, para encontrar alojamiento. Son dos personas que tendrán que hacer frente al racismo y los prejuicios, pero a las que la bondad y el sentido del humor unirán, obligándoles a dejar de lado las diferencias para sobrevivir y prosperar en el viaje de su vida.",
+      "year": 2018,
+      "poster": "https://image.tmdb.org/t/p/w342/od2A7qPtpimcYfqfKXkpHqoKyuS.jpg",
       "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/wbetGIOEsWSUu43E2xcFrYngT0O.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/fyQJgRixor6LVkk2DHQGijKkAWa.png"
+      "backdrop": "https://image.tmdb.org/t/p/original/uE0BjP0Vn8BgZeRDT8aZKQjoRMb.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/dfzHfMu3VeHbb1SW8nrQf7Pncru.png"
     },
     {
-      "id": "tmdb:185",
+      "id": "tmdb:103",
       "type": "movie",
-      "name": "La naranja mecánica",
+      "name": "Taxi Driver",
       "ids": {
-        "tmdb": 185
+        "tmdb": 103
       },
-      "overview": "Gran Bretaña, en un futuro indeterminado. Alex es un joven muy agresivo que tiene dos pasiones: la violencia desaforada y Beethoven. Es el jefe de la banda de los drugos, que dan rienda suelta a sus instintos más salvajes apaleando, violando y aterrorizando a la población. Cuando esa escalada de terror llega hasta el asesinato, Alex es detenido y, en prisión, se someterá voluntariamente a una innovadora experiencia de reeducación que pretende anular drásticamente cualquier atisbo de conducta antisocial.",
-      "year": 1971,
-      "poster": "https://image.tmdb.org/t/p/w342/p40pYh2EBPoyVyqw6qy2PAZkFVA.jpg",
+      "overview": "Para sobrellevar el insomnio crónico que sufre después de su regreso de Vietnam, Travis decide trabajar como taxista nocturno. Como individuo tiene poco contacto con la gente, pero observa la violencia y desolación en la que se hunde la ciudad de Nueva York. Travis anota en su diario todas sus impresiones, hasta que un día decide pasar a la acción.",
+      "year": 1976,
+      "poster": "https://image.tmdb.org/t/p/w342/9G26DnAeMbA4sp58Gi0Vze6eQv4.jpg",
       "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/f43VdMWKwuDOW1eo7REXHkSLx4Q.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/vmHJ1wSMpBSDSZKGjbcwCevPuSD.png"
+      "backdrop": "https://image.tmdb.org/t/p/original/eWdEXjM7oIVIBI91C1ki4eTiWSU.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/5jdAstL71FuDsG10HVI5a8NXftJ.png"
+    },
+    {
+      "id": "tmdb:1091",
+      "type": "movie",
+      "name": "La cosa (El enigma de otro mundo)",
+      "ids": {
+        "tmdb": 1091
+      },
+      "overview": "En una estación experimental de la Antártida, un equipo de investigadores descubre a un ente extraño venido del espacio, que según todos los indicios ha permanecido enterrado en la nieve durante más de 100.000 años. Al descongelarse, experimenta una metamorfosis sorprendente...",
+      "year": 1982,
+      "poster": "https://image.tmdb.org/t/p/w342/5hkM27bPdkgQli5g5zR5pp9bkNZ.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/jc15MdrYXPu30EVjk7dgOOoRDpq.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/cmriRydEcCNux47zsfd1JvD3ER1.png"
+    },
+    {
+      "id": "tmdb:242",
+      "type": "movie",
+      "name": "El padrino III",
+      "ids": {
+        "tmdb": 242
+      },
+      "overview": "Michael Corleone, heredero del imperio de don Vito Corleone, intenta rehabilitarse socialmente y legitimar todas las posesiones de la familia negociando con el Vaticano. Después de luchar toda su vida se encuentra cansado y centra todas sus esperanzas en encontrar un sucesor que se haga cargo de los negocios. Vincent, el hijo ilegítimo de su hermano Sonny, parece ser el elegido.",
+      "year": 1990,
+      "poster": "https://image.tmdb.org/t/p/w342/l2D8Gzuzw8hN41UthdqM9Osu9I3.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/8zhviPFJx25k8PbUOUL5sLOy9XE.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/ohUCQEptv3y9iP9Q77iXcr7R8Ky.svg"
+    },
+    {
+      "id": "tmdb:607",
+      "type": "movie",
+      "name": "Hombres de negro",
+      "ids": {
+        "tmdb": 607
+      },
+      "overview": "Los hombres de negro son agentes especiales cuya misión consiste en controlar a los alienígenas, aquí deberán hacer frente al extraterrestre Edgar el Insecto para que no se apropie de la galaxia de otra especie.",
+      "year": 1997,
+      "poster": "https://image.tmdb.org/t/p/w342/gkcT1QmvspJ34rKgFUvv0ho0VrD.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/2JGG3O9pRXNm1pbEzvvUNsweRHK.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/cq62bmRBBQDnEaWQ6OuIZGVCW2d.png"
     },
     {
       "id": "tmdb:1359",
@@ -547,6 +533,62 @@
       "logo": "https://image.tmdb.org/t/p/w500/d4O3qzYmTJWaR0PnCzVXwhuZNML.png"
     },
     {
+      "id": "tmdb:64690",
+      "type": "movie",
+      "name": "Drive",
+      "ids": {
+        "tmdb": 64690
+      },
+      "overview": "Durante el día, Driver trabaja en un taller y es conductor especialista de cine, pero, algunas noches de forma esporádica, trabaja como chófer para delincuentes. Shannon, su mentor y jefe, que conoce bien su talento al volante, le busca directores de cine y televisión o criminales que necesiten al mejor conductor para sus fugas, llevándose la correspondiente comisión. Pero el mundo de Driver cambia el día en que conoce a Irene, una guapa vecina que tiene un hijo pequeño y a su marido en la cárcel.",
+      "year": 2011,
+      "poster": "https://image.tmdb.org/t/p/w342/bmtWCavGHazxdt0LxWxjRgVyMh9.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/wbetGIOEsWSUu43E2xcFrYngT0O.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/fyQJgRixor6LVkk2DHQGijKkAWa.png"
+    },
+    {
+      "id": "tmdb:601",
+      "type": "movie",
+      "name": "E.T., el extraterrestre",
+      "ids": {
+        "tmdb": 601
+      },
+      "overview": "Un pequeño ser de otro planeta se queda abandonado en la Tierra cuando su nave se marcha olvidándose de él. Tiene miedo. Está completamente solo, pero se hará amigo de un niño, que lo esconde en su casa. El niño y sus hermanos intentarán encontrar la forma de que el pequeño extraterrestre regrese a su planeta antes de que los científicos y la policía lo encuentren.",
+      "year": 1982,
+      "poster": "https://image.tmdb.org/t/p/w342/ojvKem8WUzRK5PLvO7wTuAFinnz.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/swr1MOdJuionDNYfeR5zvAmnvVJ.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/jlgA3wk1zxCdsCZHWFpaR1KzBci.png"
+    },
+    {
+      "id": "tmdb:64690",
+      "type": "movie",
+      "name": "Drive",
+      "ids": {
+        "tmdb": 64690
+      },
+      "overview": "Durante el día, Driver trabaja en un taller y es conductor especialista de cine, pero, algunas noches de forma esporádica, trabaja como chófer para delincuentes. Shannon, su mentor y jefe, que conoce bien su talento al volante, le busca directores de cine y televisión o criminales que necesiten al mejor conductor para sus fugas, llevándose la correspondiente comisión. Pero el mundo de Driver cambia el día en que conoce a Irene, una guapa vecina que tiene un hijo pequeño y a su marido en la cárcel.",
+      "year": 2011,
+      "poster": "https://image.tmdb.org/t/p/w342/bmtWCavGHazxdt0LxWxjRgVyMh9.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/wbetGIOEsWSUu43E2xcFrYngT0O.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/fyQJgRixor6LVkk2DHQGijKkAWa.png"
+    },
+    {
+      "id": "tmdb:601",
+      "type": "movie",
+      "name": "E.T., el extraterrestre",
+      "ids": {
+        "tmdb": 601
+      },
+      "overview": "Un pequeño ser de otro planeta se queda abandonado en la Tierra cuando su nave se marcha olvidándose de él. Tiene miedo. Está completamente solo, pero se hará amigo de un niño, que lo esconde en su casa. El niño y sus hermanos intentarán encontrar la forma de que el pequeño extraterrestre regrese a su planeta antes de que los científicos y la policía lo encuentren.",
+      "year": 1982,
+      "poster": "https://image.tmdb.org/t/p/w342/ojvKem8WUzRK5PLvO7wTuAFinnz.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/swr1MOdJuionDNYfeR5zvAmnvVJ.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/jlgA3wk1zxCdsCZHWFpaR1KzBci.png"
+    },
+    {
       "id": "tmdb:152601",
       "type": "movie",
       "name": "Her",
@@ -561,32 +603,18 @@
       "logo": "https://image.tmdb.org/t/p/w500/8OIzsxAap3MKpJM1ykw9TTSx5ej.png"
     },
     {
-      "id": "tmdb:10997",
+      "id": "tmdb:854",
       "type": "movie",
-      "name": "Adiós a mi concubina",
+      "name": "La máscara",
       "ids": {
-        "tmdb": 10997
+        "tmdb": 854
       },
-      "overview": "China, 1925. Los militares gobiernan Pekín y, aunque en la ciudad la situación política es inestable, hay una constante en la vida cotidiana: la ópera, un espectáculo donde incluso los personajes femeninos deben ser representados por hombres. Entre los nuevos muchachos destinados a ser estrellas de la ópera de Pekín se encuentran el delicado Douzi y Shitou, que le toma bajo su protección. Ambos forjan una gran amistad, y Douzi se enamora profundamente del chico mayor. Como Douzi tiene la belleza de una mujer, le forman en papeles femeninos, mientras que al atlético Shitou le entrenan principalmente para papeles militares. Entre las óperas que estudian se encuentra \"Adiós a mi concubina\"...",
-      "year": 1993,
-      "poster": "https://image.tmdb.org/t/p/w342/pHe4sPQHlfWsYxPGW9A0lvMO0hn.jpg",
+      "overview": "Stanley es un ingenuo empleado de banca incapaz de enterarse de cuándo se aprovechan de él, al que su jefe mangonea, al que su casera humilla, y al que solamente su perro parece ser capaz de aguantar. Su amigo Charlie le invita a ir al cabaret Coco Bongo para intentar estimularle y conseguir que espabile, pero antes de que eso ocurra, aparece la bella Tina Carlyle, que entra en el banco para hablar con Stanley y de paso fotografiar la caja fuerte con una mini cámara. Es entonces cuando Stanley encuentra una máscara que le da grandes poderes y que también le quita todos sus miedos: ahora es libre de actuar como quiera.",
+      "year": 1994,
+      "poster": "https://image.tmdb.org/t/p/w342/sW0tABq2gGGzdwHKhBs2hupEK11.jpg",
       "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/p9Zqnj6qkTRtLjE8JkoVAiQ2ApV.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/tHZXBKpIGgc1nDFqMDkGaIWjXj1.png"
-    },
-    {
-      "id": "tmdb:273248",
-      "type": "movie",
-      "name": "Los odiosos ocho",
-      "ids": {
-        "tmdb": 273248
-      },
-      "overview": "Seis, ocho o doce años después de la Guerra de Secesión, una diligencia avanza a toda velocidad por el invernal paisaje de Wyoming. Los pasajeros, el cazarrecompensas John Ruth y su fugitiva Daisy Domergue, intentan llegar rápidamente al pueblo de Red Rock, donde Ruth, conocido en estos lares como 'el Verdugo', entregará a Domergue a la justicia. Por el camino, se encuentran con dos desconocidos: el mayor Marquis Warren, un antiguo soldado negro de la Unión convertido en cazarrecompensas de mala reputación, y Chris Mannix, un renegado sureño que afirma ser el nuevo sheriff del pueblo. Como una ventisca está a punto de alcanzarlos, Ruth, Domergue, Warren y Mannix se refugian en la Mercería de Minnie, una parada para diligencias de un puerto de montaña. Cuando llegan al local de Minnie, en lugar de recibirlos su dueña, se topan con cuatro rostros desconocidos.",
-      "year": 2015,
-      "poster": "https://image.tmdb.org/t/p/w342/7DYGdFT4gtiD5BI6xyOU6v0XXvi.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/kl61neJXXnoH4QLgQoNFSzaayeP.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/338mAFyedvIBm6UC8xslBF8phO4.png"
+      "backdrop": "https://image.tmdb.org/t/p/original/vQ8xZZXFOrgRzW9AWKOUKTSO4YK.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/epjWNX4THom04vDPv54MJtg8Uam.png"
     },
     {
       "id": "tmdb:510",
@@ -603,46 +631,18 @@
       "logo": "https://image.tmdb.org/t/p/w500/hyh70mLvjOikYGZE4IIv6u2utH6.png"
     },
     {
-      "id": "tmdb:500",
+      "id": "tmdb:273248",
       "type": "movie",
-      "name": "Reservoir Dogs",
+      "name": "Los odiosos ocho",
       "ids": {
-        "tmdb": 500
+        "tmdb": 273248
       },
-      "overview": "Una banda organizada formada por seis individuos es contratada para dar un golpe. Anteriormente varios de los miembros no se conocían entre sí, por lo que entre ellos usan nombres en clave. El objetivo: atracar una empresa para llevarse unos diamantes. Pero, antes de que suene la alarma, la policía ya está allí. Algunos mueren en el atraco, y el resto se reúne en el lugar convenido.",
-      "year": 1992,
-      "poster": "https://image.tmdb.org/t/p/w342/hxmJqXFFnXLlvPIdCW2k3UGLCgZ.jpg",
+      "overview": "Seis, ocho o doce años después de la Guerra de Secesión, una diligencia avanza a toda velocidad por el invernal paisaje de Wyoming. Los pasajeros, el cazarrecompensas John Ruth y su fugitiva Daisy Domergue, intentan llegar rápidamente al pueblo de Red Rock, donde Ruth, conocido en estos lares como 'el Verdugo', entregará a Domergue a la justicia. Por el camino, se encuentran con dos desconocidos: el mayor Marquis Warren, un antiguo soldado negro de la Unión convertido en cazarrecompensas de mala reputación, y Chris Mannix, un renegado sureño que afirma ser el nuevo sheriff del pueblo. Como una ventisca está a punto de alcanzarlos, Ruth, Domergue, Warren y Mannix se refugian en la Mercería de Minnie, una parada para diligencias de un puerto de montaña. Cuando llegan al local de Minnie, en lugar de recibirlos su dueña, se topan con cuatro rostros desconocidos.",
+      "year": 2015,
+      "poster": "https://image.tmdb.org/t/p/w342/7DYGdFT4gtiD5BI6xyOU6v0XXvi.jpg",
       "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/cCps8tW9GpojNBnijNIiD8U8Yhp.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/zKOKdpLLwVf1ab015NjgghYskEP.png"
-    },
-    {
-      "id": "tmdb:915935",
-      "type": "movie",
-      "name": "Anatomía de una caída",
-      "ids": {
-        "tmdb": 915935
-      },
-      "overview": "Sandra, una escritora alemana, vive con su marido Samuel y su hijo ciego, Daniel, en un chalé en medio de los Alpes franceses. Cuando Samuel fallece en misteriosas circunstancias, la investigación no puede determinar si se trata de un suicidio o de un homicidio. Sandra es arrestada y juzgada por asesinato, y el proceso pone su tumultuosa relación y su ambigua personalidad en el punto de mira.",
-      "year": 2023,
-      "poster": "https://image.tmdb.org/t/p/w342/vGzjaQyv4NPjhgI0hHmKXz3Orjs.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/xaSpW7zWnabhS0J0OJqrhRCo39E.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/y03VJQqOgmPuJcNBN1W0f3L28Dy.png"
-    },
-    {
-      "id": "tmdb:644",
-      "type": "movie",
-      "name": "A.I. Inteligencia Artificial",
-      "ids": {
-        "tmdb": 644
-      },
-      "overview": "En un futuro donde los avances científicos hacen posible la existencia, los humanos confían todos los aspectos de sus vidas a sofisticados robots denominados Mecas. La emoción es la última frontera en la evolución de las máquinas. Pero cuando un avanzado niño robótico llamado David es programado para amar, los humanos no están preparados para las consecuencias.",
-      "year": 2001,
-      "poster": "https://image.tmdb.org/t/p/w342/5WeNxarV4DNRnuBvUmj5CuwIMbJ.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/gpYUhkpVQo3uf5NLjG9SEh8s3Dg.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/kTqe7OKZeuZVAOW69M1CjySw041.png"
+      "backdrop": "https://image.tmdb.org/t/p/original/kl61neJXXnoH4QLgQoNFSzaayeP.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/338mAFyedvIBm6UC8xslBF8phO4.png"
     },
     {
       "id": "tmdb:823219",
@@ -659,46 +659,46 @@
       "logo": "https://image.tmdb.org/t/p/w500/3SyIzFtJngTityAelYxsvweD3Q1.png"
     },
     {
-      "id": "tmdb:1755291",
+      "id": "tmdb:10997",
       "type": "movie",
-      "name": "NAZA",
+      "name": "Adiós a mi concubina",
       "ids": {
-        "tmdb": 1755291
+        "tmdb": 10997
       },
-      "overview": "Rodada por la noche en los tejados de Tel Aviv, el documental revela con todo detalle los mecanismos que hay detrás del asesinato en masa y deliberado de civiles palestinos en Gaza por parte de las tropas de Israel. Naza es la palabra utilizada por el ejército israelí para denominar a las víctimas civiles como 'daños colaterales'.",
-      "year": 2026,
-      "poster": "https://image.tmdb.org/t/p/w342/urM4MnCGIsCxowqDnwExSUtVKAg.jpg",
+      "overview": "China, 1925. Los militares gobiernan Pekín y, aunque en la ciudad la situación política es inestable, hay una constante en la vida cotidiana: la ópera, un espectáculo donde incluso los personajes femeninos deben ser representados por hombres. Entre los nuevos muchachos destinados a ser estrellas de la ópera de Pekín se encuentran el delicado Douzi y Shitou, que le toma bajo su protección. Ambos forjan una gran amistad, y Douzi se enamora profundamente del chico mayor. Como Douzi tiene la belleza de una mujer, le forman en papeles femeninos, mientras que al atlético Shitou le entrenan principalmente para papeles militares. Entre las óperas que estudian se encuentra \"Adiós a mi concubina\"...",
+      "year": 1993,
+      "poster": "https://image.tmdb.org/t/p/w342/pHe4sPQHlfWsYxPGW9A0lvMO0hn.jpg",
       "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/zzGSyhtXwY27WYKE5SvqrhgTPqG.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/zHX6bjRHLksTdNlEODj1pyISJQD.png"
+      "backdrop": "https://image.tmdb.org/t/p/original/p9Zqnj6qkTRtLjE8JkoVAiQ2ApV.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/tHZXBKpIGgc1nDFqMDkGaIWjXj1.png"
     },
     {
-      "id": "tmdb:284",
+      "id": "tmdb:500",
       "type": "movie",
-      "name": "El apartamento",
+      "name": "Reservoir Dogs",
       "ids": {
-        "tmdb": 284
+        "tmdb": 500
       },
-      "overview": "C.C. Baxter es un modesto pero ambicioso empleado de una compañía de seguros de Manhattan. Está soltero y vive solo en un discreto apartamento que presta ocasionalmente a sus superiores para sus citas amorosas. Tiene la esperanza de que estos favores le sirvan para mejorar su posición en la empresa. Pero la situación cambia cuando se enamora de una ascensorista que resulta ser la amante de uno de los jefes que usan su apartamento.",
-      "year": 1960,
-      "poster": "https://image.tmdb.org/t/p/w342/2kJMgHi8vNY8a0UJiBU3HEyiqOa.jpg",
+      "overview": "Una banda organizada formada por seis individuos es contratada para dar un golpe. Anteriormente varios de los miembros no se conocían entre sí, por lo que entre ellos usan nombres en clave. El objetivo: atracar una empresa para llevarse unos diamantes. Pero, antes de que suene la alarma, la policía ya está allí. Algunos mueren en el atraco, y el resto se reúne en el lugar convenido.",
+      "year": 1992,
+      "poster": "https://image.tmdb.org/t/p/w342/hxmJqXFFnXLlvPIdCW2k3UGLCgZ.jpg",
       "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/fZmPRv1Rrr8xjNBIj32AM94apMc.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/iubGm4iDnAiFTMsf3cHHwWAxUMG.png"
+      "backdrop": "https://image.tmdb.org/t/p/original/cCps8tW9GpojNBnijNIiD8U8Yhp.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/zKOKdpLLwVf1ab015NjgghYskEP.png"
     },
     {
-      "id": "tmdb:854",
+      "id": "tmdb:185",
       "type": "movie",
-      "name": "La máscara",
+      "name": "La naranja mecánica",
       "ids": {
-        "tmdb": 854
+        "tmdb": 185
       },
-      "overview": "Stanley es un ingenuo empleado de banca incapaz de enterarse de cuándo se aprovechan de él, al que su jefe mangonea, al que su casera humilla, y al que solamente su perro parece ser capaz de aguantar. Su amigo Charlie le invita a ir al cabaret Coco Bongo para intentar estimularle y conseguir que espabile, pero antes de que eso ocurra, aparece la bella Tina Carlyle, que entra en el banco para hablar con Stanley y de paso fotografiar la caja fuerte con una mini cámara. Es entonces cuando Stanley encuentra una máscara que le da grandes poderes y que también le quita todos sus miedos: ahora es libre de actuar como quiera.",
-      "year": 1994,
-      "poster": "https://image.tmdb.org/t/p/w342/sW0tABq2gGGzdwHKhBs2hupEK11.jpg",
+      "overview": "Gran Bretaña, en un futuro indeterminado. Alex es un joven muy agresivo que tiene dos pasiones: la violencia desaforada y Beethoven. Es el jefe de la banda de los drugos, que dan rienda suelta a sus instintos más salvajes apaleando, violando y aterrorizando a la población. Cuando esa escalada de terror llega hasta el asesinato, Alex es detenido y, en prisión, se someterá voluntariamente a una innovadora experiencia de reeducación que pretende anular drásticamente cualquier atisbo de conducta antisocial.",
+      "year": 1971,
+      "poster": "https://image.tmdb.org/t/p/w342/p40pYh2EBPoyVyqw6qy2PAZkFVA.jpg",
       "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/vQ8xZZXFOrgRzW9AWKOUKTSO4YK.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/epjWNX4THom04vDPv54MJtg8Uam.png"
+      "backdrop": "https://image.tmdb.org/t/p/original/f43VdMWKwuDOW1eo7REXHkSLx4Q.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/vmHJ1wSMpBSDSZKGjbcwCevPuSD.png"
     }
   ]
 }

@@ -1,6 +1,34 @@
 {
   "metas": [
     {
+      "id": "tmdb:429",
+      "type": "movie",
+      "name": "El bueno, el feo y el malo",
+      "ids": {
+        "tmdb": 429
+      },
+      "overview": "Durante la Guerra de Secesión, tres cazadores de recompensas se lanzan a la búsqueda de un tesoro que ninguno de los tres truhanes puede localizar sin la ayuda de los otros dos. Tuco sabe que el tesoro se encuentra en un cementerio, mientras que Joe conoce el nombre inscrito en la tumba que lo esconde. Mientras tanto, Sentenza no duda en matar a mujeres y niños para conseguir su meta. De esta forma, los tres hombres colaboran en apariencia, pero al final intentarán eliminarse mutuamente.",
+      "year": 1966,
+      "poster": "https://image.tmdb.org/t/p/w342/fSWnIXsxA47smMLwRELSWkxbVJ.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/kouqQu2IXc4opZm97J92aRsdWW9.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/e0brYd78ykMjc6r2i0R46cEuPSW.png"
+    },
+    {
+      "id": "tmdb:360920",
+      "type": "movie",
+      "name": "El Grinch",
+      "ids": {
+        "tmdb": 360920
+      },
+      "overview": "El Grinch, la película de animación basada en el popular clásico navideño del Dr. Seuss, cuenta la historia de un cínico cascarrabias que se propone robar la Navidad hasta que el desbordante espíritu navideño de una niña le hace cambiar de opinión. Divertida, enternecedora y visualmente impactante, se trata de una historia universal sobre el indómito poder del optimismo.",
+      "year": 2018,
+      "poster": "https://image.tmdb.org/t/p/w342/eCHNCoat9L0Q3p4XjBQqV2Zn7Ux.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/HxkJiGgCJ2HMMdhadajrR1q8pB.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/jzl1BrLytFdkBDlT54ZrKSsHfZw.png"
+    },
+    {
       "id": "tmdb:1585",
       "type": "movie",
       "name": "¡Qué bello es vivir!",
@@ -41,20 +69,6 @@
       "posterShape": "poster",
       "backdrop": "https://image.tmdb.org/t/p/original/2aoHRjqEI8Fn2LuLh15gfZe5E65.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/bPSzeI9oMzxl5HxNDeIK7eu2Fzq.png"
-    },
-    {
-      "id": "tmdb:429",
-      "type": "movie",
-      "name": "El bueno, el feo y el malo",
-      "ids": {
-        "tmdb": 429
-      },
-      "overview": "Durante la Guerra de Secesión, tres cazadores de recompensas se lanzan a la búsqueda de un tesoro que ninguno de los tres truhanes puede localizar sin la ayuda de los otros dos. Tuco sabe que el tesoro se encuentra en un cementerio, mientras que Joe conoce el nombre inscrito en la tumba que lo esconde. Mientras tanto, Sentenza no duda en matar a mujeres y niños para conseguir su meta. De esta forma, los tres hombres colaboran en apariencia, pero al final intentarán eliminarse mutuamente.",
-      "year": 1966,
-      "poster": "https://image.tmdb.org/t/p/w342/fSWnIXsxA47smMLwRELSWkxbVJ.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/kouqQu2IXc4opZm97J92aRsdWW9.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/e0brYd78ykMjc6r2i0R46cEuPSW.png"
     },
     {
       "id": "tmdb:353486",
@@ -155,6 +169,20 @@
       "logo": "https://image.tmdb.org/t/p/w500/ai7T0EYyCL2guG3o62jwuECvEjK.png"
     },
     {
+      "id": "tmdb:22794",
+      "type": "movie",
+      "name": "Lluvia de albóndigas",
+      "ids": {
+        "tmdb": 22794
+      },
+      "overview": "Adaptación del libro homónimo de Judi Barrett, una parodia animada de los films de catástrofes, como Armageddon, Twister o Independence Day. El protagonista es Flint, un joven científico que sueña con inventar algo que le mejore la vida a todos sus vecinos. Tras muchos intentos consigue crear algo que realmente funciona: una máquina que hace caer comida del cielo.",
+      "year": 2009,
+      "poster": "https://image.tmdb.org/t/p/w342/cMs3pxK1xjse7fJooGZsWAlrk6Q.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/xJ7HFPTewcxpWSdiS2fB1MwTRl1.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/h6QrxGjIR9dUK5IbqWScbDQCdJR.png"
+    },
+    {
       "id": "tmdb:915935",
       "type": "movie",
       "name": "Anatomía de una caída",
@@ -169,18 +197,18 @@
       "logo": "https://image.tmdb.org/t/p/w500/y03VJQqOgmPuJcNBN1W0f3L28Dy.png"
     },
     {
-      "id": "tmdb:22794",
+      "id": "tmdb:646",
       "type": "movie",
-      "name": "Lluvia de albóndigas",
+      "name": "Agente 007 contra el Dr. No",
       "ids": {
-        "tmdb": 22794
+        "tmdb": 646
       },
-      "overview": "Adaptación del libro homónimo de Judi Barrett, una parodia animada de los films de catástrofes, como Armageddon, Twister o Independence Day. El protagonista es Flint, un joven científico que sueña con inventar algo que le mejore la vida a todos sus vecinos. Tras muchos intentos consigue crear algo que realmente funciona: una máquina que hace caer comida del cielo.",
-      "year": 2009,
-      "poster": "https://image.tmdb.org/t/p/w342/cMs3pxK1xjse7fJooGZsWAlrk6Q.jpg",
+      "overview": "James Bond llega a Jamaica con la misión de investigar los asesinatos de un agente especial británico y su secretaria. Pero, al mismo tiempo, descubre la existencia de una siniestra organización en la isla Crab Key. En esta ocasión su enemigo es el Doctor No, que, ayudado por su cómplice, el profesor Dent, se propone ejecutar un siniestro plan: desviar la trayectoria de los cohetes de Cabo Cañaveral.",
+      "year": 1962,
+      "poster": "https://image.tmdb.org/t/p/w342/51Sy8Uu8Qwz6WWeqY17zHqXZU5d.jpg",
       "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/xJ7HFPTewcxpWSdiS2fB1MwTRl1.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/h6QrxGjIR9dUK5IbqWScbDQCdJR.png"
+      "backdrop": "https://image.tmdb.org/t/p/original/sCN7yoYoIYdpy6cvOJHQ1soOrBq.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/dJVp3KwPLjyucnXAbkNGdO9dBjR.png"
     },
     {
       "id": "tmdb:666277",
@@ -239,18 +267,32 @@
       "logo": "https://image.tmdb.org/t/p/w500/rcUdwC04dzIJOXVgijqQSpQSH2x.png"
     },
     {
-      "id": "tmdb:646",
+      "id": "tmdb:217",
       "type": "movie",
-      "name": "Agente 007 contra el Dr. No",
+      "name": "Indiana Jones y el reino de la calavera de cristal",
       "ids": {
-        "tmdb": 646
+        "tmdb": 217
       },
-      "overview": "James Bond llega a Jamaica con la misión de investigar los asesinatos de un agente especial británico y su secretaria. Pero, al mismo tiempo, descubre la existencia de una siniestra organización en la isla Crab Key. En esta ocasión su enemigo es el Doctor No, que, ayudado por su cómplice, el profesor Dent, se propone ejecutar un siniestro plan: desviar la trayectoria de los cohetes de Cabo Cañaveral.",
-      "year": 1962,
-      "poster": "https://image.tmdb.org/t/p/w342/51Sy8Uu8Qwz6WWeqY17zHqXZU5d.jpg",
+      "overview": "Indiana Jones y el joven Mutt se proponen encontrar la Calavera de Cristal de Akator. Los agentes soviéticos tienen ese mismo objetivo. Liderados por la bella Irina Spalko, creen que el artilugio ayudará a su país a dominar el mundo si consiguen descifrar su secreto.",
+      "year": 2008,
+      "poster": "https://image.tmdb.org/t/p/w342/caC98g0VyWVztBStLu46rpKlbGw.jpg",
       "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/sCN7yoYoIYdpy6cvOJHQ1soOrBq.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/dJVp3KwPLjyucnXAbkNGdO9dBjR.png"
+      "backdrop": "https://image.tmdb.org/t/p/original/72AYG1Muic6pDyzwi2QLGHVf5QX.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/cqOjP9jcWl7e73JD69TRDqsvHgp.png"
+    },
+    {
+      "id": "tmdb:967847",
+      "type": "movie",
+      "name": "Cazafantasmas: Imperio helado",
+      "ids": {
+        "tmdb": 967847
+      },
+      "overview": "Después de los eventos de Oklahoma, el equipo de Cazafantasmas regresa a donde comenzó todo: ¡Nueva York! La historia de la familia Spengler continúa con un nuevo grupo de Cazafantasmas.",
+      "year": 2024,
+      "poster": "https://image.tmdb.org/t/p/w342/fIUqk6Pjo3uf5RiOGT19KQ53ekq.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/z3bs6hZ8rN5mW0MQmH7XBuWRTgL.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/8EuqSPcyxSE6yvjNR8JhVTBnk3l.png"
     },
     {
       "id": "tmdb:573435",
@@ -281,18 +323,18 @@
       "logo": "https://image.tmdb.org/t/p/w500/4VgOToNN6cVEJfYOabAS7HpDG2Y.png"
     },
     {
-      "id": "tmdb:217",
+      "id": "tmdb:658",
       "type": "movie",
-      "name": "Indiana Jones y el reino de la calavera de cristal",
+      "name": "James Bond contra Goldfinger",
       "ids": {
-        "tmdb": 217
+        "tmdb": 658
       },
-      "overview": "Indiana Jones y el joven Mutt se proponen encontrar la Calavera de Cristal de Akator. Los agentes soviéticos tienen ese mismo objetivo. Liderados por la bella Irina Spalko, creen que el artilugio ayudará a su país a dominar el mundo si consiguen descifrar su secreto.",
-      "year": 2008,
-      "poster": "https://image.tmdb.org/t/p/w342/caC98g0VyWVztBStLu46rpKlbGw.jpg",
+      "overview": "Un malvado magnate, Auric Goldfinger, quiere hacer estallar una bomba atómica en Fort Knox, donde está toda la reserva federal de oro de los Estados Unidos, para poder así incrementar enormemente el precio del metal dorado.",
+      "year": 1964,
+      "poster": "https://image.tmdb.org/t/p/w342/tA0AqFwuFvQCzLdBzEnIlK4RayX.jpg",
       "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/72AYG1Muic6pDyzwi2QLGHVf5QX.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/cqOjP9jcWl7e73JD69TRDqsvHgp.png"
+      "backdrop": "https://image.tmdb.org/t/p/original/ry3USCtgCiVgUemhCyc9Fyc36dH.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/j4IhXYbcB79kbIgkhiOXzonC8oW.png"
     },
     {
       "id": "tmdb:50646",
@@ -309,34 +351,6 @@
       "logo": "https://image.tmdb.org/t/p/w500/AncwdOUzbu1MrwCDVMLF6ZJnXQ6.png"
     },
     {
-      "id": "tmdb:658",
-      "type": "movie",
-      "name": "James Bond contra Goldfinger",
-      "ids": {
-        "tmdb": 658
-      },
-      "overview": "Un malvado magnate, Auric Goldfinger, quiere hacer estallar una bomba atómica en Fort Knox, donde está toda la reserva federal de oro de los Estados Unidos, para poder así incrementar enormemente el precio del metal dorado.",
-      "year": 1964,
-      "poster": "https://image.tmdb.org/t/p/w342/tA0AqFwuFvQCzLdBzEnIlK4RayX.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/ry3USCtgCiVgUemhCyc9Fyc36dH.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/j4IhXYbcB79kbIgkhiOXzonC8oW.png"
-    },
-    {
-      "id": "tmdb:4564",
-      "type": "movie",
-      "name": "Sexo en Nueva York",
-      "ids": {
-        "tmdb": 4564
-      },
-      "overview": "Carrie Bradshaw, columnista del \"New York Star\", nos cuenta su propia historia. Por su parte, las demás siguen viviendo al\r límite, compaginando trabajo e intensas relaciones, mientras descubren los secretos de la maternidad y el matrimonio.",
-      "year": 2008,
-      "poster": "https://image.tmdb.org/t/p/w342/2fltpOxzlxmSZuwJqb6GVbrNNWK.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/eEGx32HqXPZi0wS6vMQbVrw2y0B.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/vFgBfZUDEIdcfH7b0uyR1xYk2kD.png"
-    },
-    {
       "id": "tmdb:785084",
       "type": "movie",
       "name": "La ballena (The Whale)",
@@ -351,6 +365,34 @@
       "logo": "https://image.tmdb.org/t/p/w500/mLvFljM5eaPtwf0DEtQy2JqaUDE.png"
     },
     {
+      "id": "tmdb:11631",
+      "type": "movie",
+      "name": "Mamma Mia! La película",
+      "ids": {
+        "tmdb": 11631
+      },
+      "overview": "Versión cinematográfica del popular musical de ABBA. Una joven que ha crecido en una pequeña isla griega, ha sido educada por una madre rebelde y poco convencional, que siempre se ha negado a revelarle la identidad de su padre. Cuando, por fin, parece que la joven está a punto de saberlo, aparecen tres posibles candidatos.",
+      "year": 2008,
+      "poster": "https://image.tmdb.org/t/p/w342/4QthG4HsSQ30Uit2CpOz6YRikX1.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/eh7CBLdgekeSsX79wFMohfgLEwe.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/Av6kk0uREzac952vLV58kqr2oDv.png"
+    },
+    {
+      "id": "tmdb:762",
+      "type": "movie",
+      "name": "Los caballeros de la mesa cuadrada y sus locos seguidores",
+      "ids": {
+        "tmdb": 762
+      },
+      "overview": "El rey Arturo y sus caballeros reciben un encargo divino: partir en búsqueda del Santo Grial, para lo cual deberán luchar contra enemigos muy diversos: malignos caballeros rivales, bestias sanguinarias (que solo son visibles como dibujo animado), groseros caballeros franceses fortificando un castillo en Inglaterra, brujas, adivinos mefistofélicos, Scotland Yard, y hasta un conejo asesino y carnívoro (que muere destruido por una cómica reliquia traída de las Cruzadas: la \"Santa Granada de Mano de Antioquia\").",
+      "year": 1975,
+      "poster": "https://image.tmdb.org/t/p/w342/sbxnHlkHSeffxwzPhnfwd42ojqQ.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/5de0BbvrvLjBgrg4kWBlOAwr3Wv.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/dCg16DkBBPCZIHaLOCQ3ZUmgvt.png"
+    },
+    {
       "id": "tmdb:914",
       "type": "movie",
       "name": "El gran dictador",
@@ -363,20 +405,6 @@
       "posterShape": "poster",
       "backdrop": "https://image.tmdb.org/t/p/original/yHup5UOcNAgBiaGxs1Eh4LD6D5F.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/1NIPuwsm0gNmyDb5VEibpY5prge.png"
-    },
-    {
-      "id": "tmdb:239",
-      "type": "movie",
-      "name": "Con faldas y a lo loco",
-      "ids": {
-        "tmdb": 239
-      },
-      "overview": "Época de la Ley Seca (1920-1933). Joe y Jerry son dos músicos del montón que se ven obligados a huir después de ser testigos de un ajuste de cuentas entre dos bandas rivales. Como no encuentran trabajo y la mafia los persigue, deciden vestirse de mujeres y tocar en una orquesta femenina. Joe para conquistar a Sugar Kane, la cantante del grupo, finge ser un magnate impotente; mientras tanto, Jerry es cortejado por un millonario que quiere casarse con él.",
-      "year": 1959,
-      "poster": "https://image.tmdb.org/t/p/w342/y2DPBWFMiwVJeBq0vBX9Um8AqOE.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/bBaX79d2cEiZpqeHtOONEogPkmo.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/mVHcX1vWs9CpOplalsLINigCexF.png"
     },
     {
       "id": "tmdb:395834",
@@ -421,60 +449,18 @@
       "logo": "https://image.tmdb.org/t/p/w500/mkO1qAbBOb0QR83O85JMkaYxoXi.png"
     },
     {
-      "id": "tmdb:11631",
+      "id": "tmdb:872",
       "type": "movie",
-      "name": "Mamma Mia! La película",
+      "name": "Cantando bajo la lluvia",
       "ids": {
-        "tmdb": 11631
+        "tmdb": 872
       },
-      "overview": "Versión cinematográfica del popular musical de ABBA. Una joven que ha crecido en una pequeña isla griega, ha sido educada por una madre rebelde y poco convencional, que siempre se ha negado a revelarle la identidad de su padre. Cuando, por fin, parece que la joven está a punto de saberlo, aparecen tres posibles candidatos.",
-      "year": 2008,
-      "poster": "https://image.tmdb.org/t/p/w342/4QthG4HsSQ30Uit2CpOz6YRikX1.jpg",
+      "overview": "Antes de conocer a la aspirante a actriz Cathy Seldon, el ídolo del cine mudo Don Lockwood pensaba que lo tenía todo; fama, fortuna y éxito. Pero, tras conocerla, se da cuenta de que ella es lo que realmente faltaba en su vida. Con el nacimiento del cine sonoro, Don quiere filmar los musicales con Kathy, pero entre ambos se interpone la reina del cine mudo Lina Lamont.",
+      "year": 1952,
+      "poster": "https://image.tmdb.org/t/p/w342/5r8jD5R6EzpQ5VLodbzTNhvKcGw.jpg",
       "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/eh7CBLdgekeSsX79wFMohfgLEwe.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/Av6kk0uREzac952vLV58kqr2oDv.png"
-    },
-    {
-      "id": "tmdb:762",
-      "type": "movie",
-      "name": "Los caballeros de la mesa cuadrada y sus locos seguidores",
-      "ids": {
-        "tmdb": 762
-      },
-      "overview": "El rey Arturo y sus caballeros reciben un encargo divino: partir en búsqueda del Santo Grial, para lo cual deberán luchar contra enemigos muy diversos: malignos caballeros rivales, bestias sanguinarias (que solo son visibles como dibujo animado), groseros caballeros franceses fortificando un castillo en Inglaterra, brujas, adivinos mefistofélicos, Scotland Yard, y hasta un conejo asesino y carnívoro (que muere destruido por una cómica reliquia traída de las Cruzadas: la \"Santa Granada de Mano de Antioquia\").",
-      "year": 1975,
-      "poster": "https://image.tmdb.org/t/p/w342/sbxnHlkHSeffxwzPhnfwd42ojqQ.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/5de0BbvrvLjBgrg4kWBlOAwr3Wv.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/dCg16DkBBPCZIHaLOCQ3ZUmgvt.png"
-    },
-    {
-      "id": "tmdb:967847",
-      "type": "movie",
-      "name": "Cazafantasmas: Imperio helado",
-      "ids": {
-        "tmdb": 967847
-      },
-      "overview": "Después de los eventos de Oklahoma, el equipo de Cazafantasmas regresa a donde comenzó todo: ¡Nueva York! La historia de la familia Spengler continúa con un nuevo grupo de Cazafantasmas.",
-      "year": 2024,
-      "poster": "https://image.tmdb.org/t/p/w342/fIUqk6Pjo3uf5RiOGT19KQ53ekq.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/z3bs6hZ8rN5mW0MQmH7XBuWRTgL.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/8EuqSPcyxSE6yvjNR8JhVTBnk3l.png"
-    },
-    {
-      "id": "tmdb:3114",
-      "type": "movie",
-      "name": "Centauros del desierto",
-      "ids": {
-        "tmdb": 3114
-      },
-      "overview": "Texas. En 1868, tres años después de la guerra de Secesión, Ethan Edwards, un hombre solitario, vuelve derrotado a su hogar. La persecución de los comanches que han raptado a una de sus sobrinas se convertirá en un modo de vida para él y para Martin, un muchacho mestizo adoptado por su familia.",
-      "year": 1956,
-      "poster": "https://image.tmdb.org/t/p/w342/dmnGvL8GRP0hEG7Uph0FxXS9aiK.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/2YT3tfadc7OLL2Ubipd2tN9IvWa.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/19cmfhyJca0WMv7sDRObpjA7r4r.png"
+      "backdrop": "https://image.tmdb.org/t/p/original/hvj1gN9MRhTNsaCr3upb6gYChXF.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/r0tH8CvtNGhBpjSHZCFmJs7wFvC.png"
     },
     {
       "id": "tmdb:391",
@@ -491,20 +477,6 @@
       "logo": "https://image.tmdb.org/t/p/w500/dkg4P8OTyZzNOTCF0H6bHuz1hj9.png"
     },
     {
-      "id": "tmdb:872",
-      "type": "movie",
-      "name": "Cantando bajo la lluvia",
-      "ids": {
-        "tmdb": 872
-      },
-      "overview": "Antes de conocer a la aspirante a actriz Cathy Seldon, el ídolo del cine mudo Don Lockwood pensaba que lo tenía todo; fama, fortuna y éxito. Pero, tras conocerla, se da cuenta de que ella es lo que realmente faltaba en su vida. Con el nacimiento del cine sonoro, Don quiere filmar los musicales con Kathy, pero entre ambos se interpone la reina del cine mudo Lina Lamont.",
-      "year": 1952,
-      "poster": "https://image.tmdb.org/t/p/w342/5r8jD5R6EzpQ5VLodbzTNhvKcGw.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/hvj1gN9MRhTNsaCr3upb6gYChXF.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/r0tH8CvtNGhBpjSHZCFmJs7wFvC.png"
-    },
-    {
       "id": "tmdb:82693",
       "type": "movie",
       "name": "El lado bueno de las cosas",
@@ -517,6 +489,34 @@
       "posterShape": "poster",
       "backdrop": "https://image.tmdb.org/t/p/original/jfRxx7P8WPFf6OLBEFb11Nf6PAy.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/n8hpQw5ZBzoraDZxwUdZgNeqB26.png"
+    },
+    {
+      "id": "tmdb:239",
+      "type": "movie",
+      "name": "Con faldas y a lo loco",
+      "ids": {
+        "tmdb": 239
+      },
+      "overview": "Época de la Ley Seca (1920-1933). Joe y Jerry son dos músicos del montón que se ven obligados a huir después de ser testigos de un ajuste de cuentas entre dos bandas rivales. Como no encuentran trabajo y la mafia los persigue, deciden vestirse de mujeres y tocar en una orquesta femenina. Joe para conquistar a Sugar Kane, la cantante del grupo, finge ser un magnate impotente; mientras tanto, Jerry es cortejado por un millonario que quiere casarse con él.",
+      "year": 1959,
+      "poster": "https://image.tmdb.org/t/p/w342/y2DPBWFMiwVJeBq0vBX9Um8AqOE.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/bBaX79d2cEiZpqeHtOONEogPkmo.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/mVHcX1vWs9CpOplalsLINigCexF.png"
+    },
+    {
+      "id": "tmdb:3114",
+      "type": "movie",
+      "name": "Centauros del desierto",
+      "ids": {
+        "tmdb": 3114
+      },
+      "overview": "Texas. En 1868, tres años después de la guerra de Secesión, Ethan Edwards, un hombre solitario, vuelve derrotado a su hogar. La persecución de los comanches que han raptado a una de sus sobrinas se convertirá en un modo de vida para él y para Martin, un muchacho mestizo adoptado por su familia.",
+      "year": 1956,
+      "poster": "https://image.tmdb.org/t/p/w342/dmnGvL8GRP0hEG7Uph0FxXS9aiK.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/2YT3tfadc7OLL2Ubipd2tN9IvWa.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/19cmfhyJca0WMv7sDRObpjA7r4r.png"
     },
     {
       "id": "tmdb:583",
@@ -533,60 +533,18 @@
       "logo": "https://image.tmdb.org/t/p/w500/4ZcdJMXEQbdnNDxyJgFQ9x6kKLJ.png"
     },
     {
-      "id": "tmdb:595",
+      "id": "tmdb:4564",
       "type": "movie",
-      "name": "Matar a un ruiseñor",
+      "name": "Sexo en Nueva York",
       "ids": {
-        "tmdb": 595
+        "tmdb": 4564
       },
-      "overview": "En la época de la Gran Depresión, en una población sureña, Atticus Finch es un abogado que defiende a un hombre negro acusado de haber violado a una mujer blanca. Aunque la inocencia del hombre resulta evidente, el veredicto del jurado es tan previsible que ningún abogado aceptaría el caso, excepto Atticus Finch, el ciudadano más respetable de la ciudad. Su compasiva y valiente defensa de un inocente le granjea enemistades, pero le otorga el respeto y la admiración de sus dos hijos, huérfanos de madre.  Adaptación cinematográfica de la novela homónima de Harper Lee.",
-      "year": 1962,
-      "poster": "https://image.tmdb.org/t/p/w342/elLuuNim93XReUc6vvpC9B6IBGJ.jpg",
+      "overview": "Carrie Bradshaw, columnista del \"New York Star\", nos cuenta su propia historia. Por su parte, las demás siguen viviendo al\r límite, compaginando trabajo e intensas relaciones, mientras descubren los secretos de la maternidad y el matrimonio.",
+      "year": 2008,
+      "poster": "https://image.tmdb.org/t/p/w342/2fltpOxzlxmSZuwJqb6GVbrNNWK.jpg",
       "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/oelprrQ7cYX9RtN3tNMD7yoidys.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/zAxYECVlxG1Zxvj1EflSUATBdlx.png"
-    },
-    {
-      "id": "tmdb:980026",
-      "type": "movie",
-      "name": "La tierra prometida",
-      "ids": {
-        "tmdb": 980026
-      },
-      "overview": "En 1755, el empobrecido capitán Ludvig Kahlen se dispone a conquistar los duros e inhóspitos páramos daneses con un objetivo aparentemente imposible: crear una colonia en nombre del rey. A cambio, recibirá un nombre real que anhela con desesperación. Sin embargo, el único gobernante de la zona, el despiadado Frederik de Schinkel, cree arrogantemente que esa tierra le pertenece. Cuando de Schinkel se percata de que su criada Ann Barbara y su servil marido han escapado para refugiarse con Kahlen, el privilegiado y rencoroso gobernante jura venganza y promete hacer todo lo que esté a su alcance para ahuyentar al capitán. Pero Kahlen no se deja intimidar y emprende una batalla tan desigual que pondrá en riesgo no solo su vida, sino también a la familia de personas marginadas que se ha formado a su alrededor.",
-      "year": 2023,
-      "poster": "https://image.tmdb.org/t/p/w342/nEpXUsaUOzReUV2SWOWQuTFY5G4.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/tvdsNCbxZF8HZzE9MNkKmetr38d.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/gGS7xQSphGbL8BlYRktMGeWqiSP.png"
-    },
-    {
-      "id": "tmdb:1079091",
-      "type": "movie",
-      "name": "Romper el círculo",
-      "ids": {
-        "tmdb": 1079091
-      },
-      "overview": "Una mujer atraviesa las tumultuosas etapas de una relación abusiva. Tras mudarse a la ciudad de Boston después de la universidad, decide iniciar su propio negocio como florista y se enamora de un joven neurocirujano.",
-      "year": 2024,
-      "poster": "https://image.tmdb.org/t/p/w342/e0S9UXyuHE1JAoHZmyqRJISpyoS.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/vNHnS0zr5eWVyQ9EZXaC8byLU9B.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/48AUIelLTC7UpjyKreojMBD23dx.png"
-    },
-    {
-      "id": "tmdb:969492",
-      "type": "movie",
-      "name": "Misión hostil",
-      "ids": {
-        "tmdb": 969492
-      },
-      "overview": "Kinney, un controlador de apoyo aéreo con poca experiencia, se incorpora a un equipo Delta Force en una misión en Filipinas. Cuando el equipo queda atrapado sin armas, las oportunidades de sobrevivir dependen de la habilidad de Reaper, un piloto de drones de las Fuerzas Aéreas.",
-      "year": 2024,
-      "poster": "https://image.tmdb.org/t/p/w342/pRPI8pl9YOrHoDMCr1VLGgEk5PE.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/4zI9Wga7u3GehLmHPH0QrgSeSaL.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/fJqQ7V8WEpwO7piCsKAz2qbfeRb.png"
+      "backdrop": "https://image.tmdb.org/t/p/original/eEGx32HqXPZi0wS6vMQbVrw2y0B.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/vFgBfZUDEIdcfH7b0uyR1xYk2kD.png"
     },
     {
       "id": "tmdb:109451",
@@ -603,46 +561,46 @@
       "logo": "https://image.tmdb.org/t/p/w500/82o54U3m3quFyKWwW0nZrG8Ot5F.png"
     },
     {
-      "id": "tmdb:12556",
+      "id": "tmdb:980026",
       "type": "movie",
-      "name": "Los fantasmas de mis exnovias",
+      "name": "La tierra prometida",
       "ids": {
-        "tmdb": 12556
+        "tmdb": 980026
       },
-      "overview": "Connor Mead (Matthew McConaughey) es un conocido fotógrafo soltero, amante de la libertad e independencia, que es acosado por el fantasma de una novia del pasado en la boda de un hermano menor suyo.",
-      "year": 2009,
-      "poster": "https://image.tmdb.org/t/p/w342/qNsZv9ftfjsrymRalyjk9EWeHCC.jpg",
+      "overview": "En 1755, el empobrecido capitán Ludvig Kahlen se dispone a conquistar los duros e inhóspitos páramos daneses con un objetivo aparentemente imposible: crear una colonia en nombre del rey. A cambio, recibirá un nombre real que anhela con desesperación. Sin embargo, el único gobernante de la zona, el despiadado Frederik de Schinkel, cree arrogantemente que esa tierra le pertenece. Cuando de Schinkel se percata de que su criada Ann Barbara y su servil marido han escapado para refugiarse con Kahlen, el privilegiado y rencoroso gobernante jura venganza y promete hacer todo lo que esté a su alcance para ahuyentar al capitán. Pero Kahlen no se deja intimidar y emprende una batalla tan desigual que pondrá en riesgo no solo su vida, sino también a la familia de personas marginadas que se ha formado a su alrededor.",
+      "year": 2023,
+      "poster": "https://image.tmdb.org/t/p/w342/nEpXUsaUOzReUV2SWOWQuTFY5G4.jpg",
       "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/9vim3uZpVQdccZ8ZAKqiltnEzvC.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/xFMfEaF7MUl0WFWiS96Q5PEd8zE.png"
+      "backdrop": "https://image.tmdb.org/t/p/original/tvdsNCbxZF8HZzE9MNkKmetr38d.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/gGS7xQSphGbL8BlYRktMGeWqiSP.png"
     },
     {
-      "id": "tmdb:10911",
+      "id": "tmdb:595",
       "type": "movie",
-      "name": "Los cañones de Navarone",
+      "name": "Matar a un ruiseñor",
       "ids": {
-        "tmdb": 10911
+        "tmdb": 595
       },
-      "overview": "Durante la II Guerra Mundial (1939-1945), los alemanes dominan las aguas del Mediterráneo gracias a un eficaz sistema de defensa que los aliados no pueden contrarrestar. La causa de la superioridad alemana es el fortín de Navarone, que, gracias a sus gigantescos cañones, cierra el paso a la navegación por el mar Egeo.",
-      "year": 1961,
-      "poster": "https://image.tmdb.org/t/p/w342/61u2a8SB38GOKdPGv8qEiow7rtk.jpg",
+      "overview": "En la época de la Gran Depresión, en una población sureña, Atticus Finch es un abogado que defiende a un hombre negro acusado de haber violado a una mujer blanca. Aunque la inocencia del hombre resulta evidente, el veredicto del jurado es tan previsible que ningún abogado aceptaría el caso, excepto Atticus Finch, el ciudadano más respetable de la ciudad. Su compasiva y valiente defensa de un inocente le granjea enemistades, pero le otorga el respeto y la admiración de sus dos hijos, huérfanos de madre.  Adaptación cinematográfica de la novela homónima de Harper Lee.",
+      "year": 1962,
+      "poster": "https://image.tmdb.org/t/p/w342/elLuuNim93XReUc6vvpC9B6IBGJ.jpg",
       "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/h8Taxfw3Kd1prLB3j9anA05sG1s.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/jcxiTsTwZvy4Mw7n6WGkblKOhtM.png"
+      "backdrop": "https://image.tmdb.org/t/p/original/oelprrQ7cYX9RtN3tNMD7yoidys.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/zAxYECVlxG1Zxvj1EflSUATBdlx.png"
     },
     {
-      "id": "tmdb:826",
+      "id": "tmdb:969492",
       "type": "movie",
-      "name": "El puente sobre el río Kwai",
+      "name": "Misión hostil",
       "ids": {
-        "tmdb": 826
+        "tmdb": 969492
       },
-      "overview": "Durante la Segunda Guerra Mundial (1939-1945), un grupo de prisioneros británicos son obligados por los japoneses a construir un puente. Los oficiales, capitaneados por su flemático coronel, se opondrán a toda orden que viole la Convención de Ginebra sobre los derechos y las condiciones de vida de los prisioneros de guerra.",
-      "year": 1957,
-      "poster": "https://image.tmdb.org/t/p/w342/z5uKyonXIGiVub5RtJKaPgGevlI.jpg",
+      "overview": "Kinney, un controlador de apoyo aéreo con poca experiencia, se incorpora a un equipo Delta Force en una misión en Filipinas. Cuando el equipo queda atrapado sin armas, las oportunidades de sobrevivir dependen de la habilidad de Reaper, un piloto de drones de las Fuerzas Aéreas.",
+      "year": 2024,
+      "poster": "https://image.tmdb.org/t/p/w342/pRPI8pl9YOrHoDMCr1VLGgEk5PE.jpg",
       "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/r2MkkyGJSxnWVn9qujSBZS63jEA.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/gJvoshKyD80Y2LeKiC5ctVOTV72.png"
+      "backdrop": "https://image.tmdb.org/t/p/original/4zI9Wga7u3GehLmHPH0QrgSeSaL.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/fJqQ7V8WEpwO7piCsKAz2qbfeRb.png"
     },
     {
       "id": "tmdb:10774",
@@ -659,46 +617,88 @@
       "logo": "https://image.tmdb.org/t/p/w500/1QNxrbX9Rd6nr1Yl5fgmW7rpb2A.png"
     },
     {
-      "id": "tmdb:975",
+      "id": "tmdb:1079091",
       "type": "movie",
-      "name": "Senderos de gloria",
+      "name": "Romper el círculo",
       "ids": {
-        "tmdb": 975
+        "tmdb": 1079091
       },
-      "overview": "Primera Guerra Mundial (1914-1918). En 1916, en Francia, el general Boulard ordena la conquista de una inexpugnable posición alemana y encarga esa misión al ambicioso general Mireau. El encargado de dirigir el ataque será el coronel Dax. La toma de la colina resulta un infierno, y el regimiento emprende la retirada hacia las trincheras. El alto mando militar, irritado por la derrota, decide imponer al regimiento un terrible castigo que sirva de ejemplo a los demás soldados.",
-      "year": 1957,
-      "poster": "https://image.tmdb.org/t/p/w342/vz8J8nTbF5JP7PQK4VNVsO8rzCy.jpg",
+      "overview": "Una mujer atraviesa las tumultuosas etapas de una relación abusiva. Tras mudarse a la ciudad de Boston después de la universidad, decide iniciar su propio negocio como florista y se enamora de un joven neurocirujano.",
+      "year": 2024,
+      "poster": "https://image.tmdb.org/t/p/w342/e0S9UXyuHE1JAoHZmyqRJISpyoS.jpg",
       "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/clzms0KmqM5xHIUiOR6ZwL6VVp0.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/mhDRJuAwLe77aDpsJcKMQLm32a2.png"
+      "backdrop": "https://image.tmdb.org/t/p/original/vNHnS0zr5eWVyQ9EZXaC8byLU9B.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/48AUIelLTC7UpjyKreojMBD23dx.png"
     },
     {
-      "id": "tmdb:795",
+      "id": "tmdb:10911",
       "type": "movie",
-      "name": "City of Angels",
+      "name": "Los cañones de Navarone",
       "ids": {
-        "tmdb": 795
+        "tmdb": 10911
       },
-      "overview": "Cuando sentimos una especie de presencia invisible, es que un ángel de la guarda está entre nosotros. Éste es el caso de Maggie, una cardióloga por la que empieza a interesarse Seth, un ángel llegado del cielo. El único obstáculo en su relación es la inmortalidad de Seth.",
-      "year": 1998,
-      "poster": "https://image.tmdb.org/t/p/w342/AmYUv7zxUubkXoITM3uoFiY1BMB.jpg",
+      "overview": "Durante la II Guerra Mundial (1939-1945), los alemanes dominan las aguas del Mediterráneo gracias a un eficaz sistema de defensa que los aliados no pueden contrarrestar. La causa de la superioridad alemana es el fortín de Navarone, que, gracias a sus gigantescos cañones, cierra el paso a la navegación por el mar Egeo.",
+      "year": 1961,
+      "poster": "https://image.tmdb.org/t/p/w342/61u2a8SB38GOKdPGv8qEiow7rtk.jpg",
       "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/3JT2gP2F2NRVLixBPc3ZUqJoOdz.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/4WXreqm2BH1U9mW1GP0L44soF7l.png"
+      "backdrop": "https://image.tmdb.org/t/p/original/h8Taxfw3Kd1prLB3j9anA05sG1s.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/jcxiTsTwZvy4Mw7n6WGkblKOhtM.png"
     },
     {
-      "id": "tmdb:186",
+      "id": "tmdb:642",
       "type": "movie",
-      "name": "El caso Slevin",
+      "name": "Dos hombres y un destino",
       "ids": {
-        "tmdb": 186
+        "tmdb": 642
       },
-      "overview": "A Slevin la vida no le ha ido nada bien. Su casa acaba de ser declarada en ruinas y ha sorprendido a su novia en la cama con otro. En un intento por perder de vista Los Ángeles durante un tiempo, se marcha a vivir a Nueva York al apartamento de su amigo Nick Fisher. Pero dos de los peores gángsteres de la ciudad, El Rabino y El Jefe, antiguos socios y ahora enemigos irreconciliables, se cruzarán en su vida cuando uno de ellos pretenda vengar la muerte de su hijo asesinando al primogénito del otro. La idea para no desencadenar una guerra de bandas: buscar a un jugador que le deba mucho dinero al Jefe y obligarle a matar al hijo del Rabino.",
-      "year": 2006,
-      "poster": "https://image.tmdb.org/t/p/w342/5ICk0EIBl3GDOfc3Lp2ufqmnp0F.jpg",
+      "overview": "Un grupo de jóvenes pistoleros se dedica a asaltar los bancos del estado de Wyoming y el tren-correo de la Union Pacific. El jefe de la banda es el carismático Butch Cassidy, y Sundance Kid es su inseparable compañero. Un día, después de un atraco, el grupo se disuelve. Será entonces cuando Butch, Sundance y una joven maestra de Denver formen un trío de románticos forajidos que, huyendo de la ley, llegan hasta Bolivia.",
+      "year": 1969,
+      "poster": "https://image.tmdb.org/t/p/w342/2w6Ik8P1E20KOH5ykQlfTjawAIf.jpg",
       "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/udwHV2f9TmrgstbtG1G1QlxFpzQ.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/stpkePEFnDqiL2CX9198HMwL6EU.png"
+      "backdrop": "https://image.tmdb.org/t/p/original/r9pWHwo2KorrJjbCFanWxgpaw40.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/zqFEuwiNMPuEaDQgiDveDqbraQ3.png"
+    },
+    {
+      "id": "tmdb:9257",
+      "type": "movie",
+      "name": "S.W.A.T.: Los hombres de Harrelson",
+      "ids": {
+        "tmdb": 9257
+      },
+      "overview": "Basada en la popular serie de televisión de los años setenta \"Los hombres de Harrelson\". En su versión cinematográfica Jim Street (Colin Farrell) es un agente de policía de Los Ángeles que busca desesperadamente una oportunidad para vestir el uniforme del cuerpo de élite S.W.A.T. (Special Weapons and Tacticts Unit). La ocasión llega cuando Hondo (Jackson), el jefe del comando, recibe la orden de reclutar a cinco policías para el cuerpo. Tras semanas de riguroso entrenamiento, el nuevo equipo entra inmediatamente en acción: un notorio capo de la droga (Olivier Martinez) ofrece cien millones de dólares a quien lo libere del control policial. Mientras custodia al detenido, el equipo S.W.A.T. es perseguido por una implacable y bien armada banda de mercenarios.",
+      "year": 2003,
+      "poster": "https://image.tmdb.org/t/p/w342/mBv6FzdqYnXpoosz3yyuCa2ifJS.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/qbwkfrPIQsMT0R5dAn7qkm6GWdI.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/n4ZXJbJmV6DmI9ki65rhvrIlD98.png"
+    },
+    {
+      "id": "tmdb:288",
+      "type": "movie",
+      "name": "Solo ante el peligro",
+      "ids": {
+        "tmdb": 288
+      },
+      "overview": "Will Kane, el sheriff del pequeño pueblo de Hadleyville, acaba de contraer matrimonio con Amy. Los recién casados proyectan trasladarse a la ciudad y abrir un pequeño negocio; pero, de repente, empieza a correr por el pueblo la noticia de que Frank Miller, un criminal que Kane había atrapado y llevado ante la justicia, ha salido de la cárcel y llegará al pueblo en el tren del mediodía para vengarse de Kane. El tiempo va pasando lentamente, pero nadie en el pueblo está dispuesto a ayudar al sheriff.",
+      "year": 1952,
+      "poster": "https://image.tmdb.org/t/p/w342/9wGUWTtUfCvW5qVv8kHkPZBikKd.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/oQZEjZth71VejrEtrl4yHaHUqKJ.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/w4kznO2nFItRDyHSkxKhohtXyGB.png"
+    },
+    {
+      "id": "tmdb:8844",
+      "type": "movie",
+      "name": "Jumanji",
+      "ids": {
+        "tmdb": 8844
+      },
+      "overview": "Cuando el joven Alan Parrish descubre un misterioso juego de mesa, no se da cuenta de sus inimaginables poderes hasta que, por arte de magia, es transportado ante los ojos de su amiga Sarah a las salvajes junglas de Jumanji. Al cabo de 26 años, es liberado del juego por dos niños que no sospechan nada. Alan se reencuentra con Sarah y, junto a Judy y Peter, intentan burlar las poderosas fuerzas del juego antes de que sea demasiado tarde.",
+      "year": 1995,
+      "poster": "https://image.tmdb.org/t/p/w342/m67M2wXLKblJLuJlvF7qaGrGfCa.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/9hb3pXk0TXaLpTNbwQiLe54iCng.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/fLql26sxSt0lwVdKUujzPWBL3H6.png"
     }
   ]
 }
