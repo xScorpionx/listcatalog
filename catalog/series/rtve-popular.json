@@ -82,20 +82,6 @@
       "posterShape": "poster"
     },
     {
-      "id": "tmdb:212907",
-      "type": "series",
-      "name": "La promesa",
-      "ids": {
-        "tmdb": 212907
-      },
-      "overview": "En la España de 1913, una mujer consigue un trabajo en el palacio de La Promesa como recompensa por salvar al hijo de los marqueses, pero nadie sabe que ella tiene sus propios planes, que incluyen vengar la muerte de su madre y encontrar a su hermano desaparecido.",
-      "year": 2023,
-      "poster": "https://image.tmdb.org/t/p/w342/y656ZhHU2Hh3bmC5vBtMa2vKpUM.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/hSLQY2xm86ICq7Pmqpoxpbv4kTF.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/5ibkWkAxsq4mlP2nqBlCCOg3xFh.png"
-    },
-    {
       "id": "tmdb:1606",
       "type": "series",
       "name": "Entre fantasmas",
@@ -108,6 +94,20 @@
       "posterShape": "poster",
       "backdrop": "https://image.tmdb.org/t/p/original/lqsfTn1iv6sOQ54yKLBbwkYPTAh.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/gGyKcisChM1JKPxlDDOXJgYlqFQ.png"
+    },
+    {
+      "id": "tmdb:212907",
+      "type": "series",
+      "name": "La promesa",
+      "ids": {
+        "tmdb": 212907
+      },
+      "overview": "En la España de 1913, una mujer consigue un trabajo en el palacio de La Promesa como recompensa por salvar al hijo de los marqueses, pero nadie sabe que ella tiene sus propios planes, que incluyen vengar la muerte de su madre y encontrar a su hermano desaparecido.",
+      "year": 2023,
+      "poster": "https://image.tmdb.org/t/p/w342/y656ZhHU2Hh3bmC5vBtMa2vKpUM.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/hSLQY2xm86ICq7Pmqpoxpbv4kTF.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/5ibkWkAxsq4mlP2nqBlCCOg3xFh.png"
     },
     {
       "id": "tmdb:7897",
@@ -124,19 +124,6 @@
       "logo": "https://image.tmdb.org/t/p/w500/q3dVSgdVNwMvT6LN1GOj5dXUjox.png"
     },
     {
-      "id": "tmdb:71453",
-      "type": "series",
-      "name": "Servir y proteger",
-      "ids": {
-        "tmdb": 71453
-      },
-      "overview": "Ambientada en una comisaría de policía situada en un barrio del sur de Madrid, los casos policiales se entrelazan con las historias personales de quienes forman parte de ella, explorando el lado más humano de quienes trabajan como agentes y cómo es su día a día.",
-      "year": 2017,
-      "poster": "https://image.tmdb.org/t/p/w342/i3xlA3ruLL7VdGJLCX1ZBwHwipF.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/4TrXFH8IpCmSFfaewSaOpGJIhR5.jpg"
-    },
-    {
       "id": "tmdb:46262",
       "type": "series",
       "name": "Doctora Juguetes",
@@ -151,18 +138,17 @@
       "logo": "https://image.tmdb.org/t/p/w500/sWv4I1tNpAQ6WSCeddD1nol5fxr.png"
     },
     {
-      "id": "tmdb:62521",
+      "id": "tmdb:71453",
       "type": "series",
-      "name": "Acacias 38",
+      "name": "Servir y proteger",
       "ids": {
-        "tmdb": 62521
+        "tmdb": 71453
       },
-      "overview": "'Acacias 38' nos traslada cada tarde hasta 1899 para contarnos la historia de un grupo de criadas y las familias burguesas para las que trabajan. Una historia de ricos y pobres que refleja la confluencia de dos mundos en un único espacio, en un portal: Acacias 38.",
-      "year": 2015,
-      "poster": "https://image.tmdb.org/t/p/w342/uApImWv5VMhXKvv543EvJlAN29O.jpg",
+      "overview": "Ambientada en una comisaría de policía situada en un barrio del sur de Madrid, los casos policiales se entrelazan con las historias personales de quienes forman parte de ella, explorando el lado más humano de quienes trabajan como agentes y cómo es su día a día.",
+      "year": 2017,
+      "poster": "https://image.tmdb.org/t/p/w342/i3xlA3ruLL7VdGJLCX1ZBwHwipF.jpg",
       "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/5wcpWDf5sGRZLFdlNBZ7uDy9gie.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/m992QdkIpPMzSqG9u75xDQtUy5F.png"
+      "backdrop": "https://image.tmdb.org/t/p/original/4TrXFH8IpCmSFfaewSaOpGJIhR5.jpg"
     },
     {
       "id": "tmdb:127635",
@@ -179,18 +165,32 @@
       "logo": "https://image.tmdb.org/t/p/w500/jCV1ubB7k9ksP53mL5ZMskihX4N.png"
     },
     {
-      "id": "tmdb:80587",
+      "id": "tmdb:62521",
       "type": "series",
-      "name": "Los Green en la gran ciudad",
+      "name": "Acacias 38",
       "ids": {
-        "tmdb": 80587
+        "tmdb": 62521
       },
-      "overview": "Cricket Green, un chico de campo travieso pero muy optimista, se muda a la gran ciudad con su familia. Cricket y sus familiares se darán cuenta enseguida de que hay muchas diferencias entre la vida en el campo y la vida en la ciudad.",
-      "year": 2018,
-      "poster": "https://image.tmdb.org/t/p/w342/r4DfHaugLkoz1EdctDdsfxDA5w4.jpg",
+      "overview": "'Acacias 38' nos traslada cada tarde hasta 1899 para contarnos la historia de un grupo de criadas y las familias burguesas para las que trabajan. Una historia de ricos y pobres que refleja la confluencia de dos mundos en un único espacio, en un portal: Acacias 38.",
+      "year": 2015,
+      "poster": "https://image.tmdb.org/t/p/w342/uApImWv5VMhXKvv543EvJlAN29O.jpg",
       "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/e8hSs4HtULQ1T7azaKo9xjc3YIm.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/uOBwctAjzXz7jQvTCsZO0vuu4KO.png"
+      "backdrop": "https://image.tmdb.org/t/p/original/5wcpWDf5sGRZLFdlNBZ7uDy9gie.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/m992QdkIpPMzSqG9u75xDQtUy5F.png"
+    },
+    {
+      "id": "tmdb:214875",
+      "type": "series",
+      "name": "Equipo Rubble",
+      "ids": {
+        "tmdb": 214875
+      },
+      "overview": "Rubble se embarca en aventuras con toda una nueva pandilla de cachorros; los cachorros utilizan increíbles vehículos de construcción para construir y reparar cosas en la ciudad de Builder Cove.",
+      "year": 2023,
+      "poster": "https://image.tmdb.org/t/p/w342/5MA1tqT0yI57IlPBy0KRN6G2mhN.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/gc7RNqGmA3OVFFQ8lmdpA1qJUiX.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/wllmykjJthMBqUSKJ4UEKhmnsZX.png"
     },
     {
       "id": "tmdb:3934",
@@ -207,6 +207,20 @@
       "logo": "https://image.tmdb.org/t/p/w500/z6GyZbEziCXD1galG5pN2cr2kDU.png"
     },
     {
+      "id": "tmdb:80587",
+      "type": "series",
+      "name": "Los Green en la gran ciudad",
+      "ids": {
+        "tmdb": 80587
+      },
+      "overview": "Cricket Green, un chico de campo travieso pero muy optimista, se muda a la gran ciudad con su familia. Cricket y sus familiares se darán cuenta enseguida de que hay muchas diferencias entre la vida en el campo y la vida en la ciudad.",
+      "year": 2018,
+      "poster": "https://image.tmdb.org/t/p/w342/r4DfHaugLkoz1EdctDdsfxDA5w4.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/e8hSs4HtULQ1T7azaKo9xjc3YIm.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/uOBwctAjzXz7jQvTCsZO0vuu4KO.png"
+    },
+    {
       "id": "tmdb:270462",
       "type": "series",
       "name": "La Revuelta",
@@ -221,18 +235,18 @@
       "logo": "https://image.tmdb.org/t/p/w500/eEMl9wrYlrPel9O4m8moHjXmpc.png"
     },
     {
-      "id": "tmdb:214875",
+      "id": "tmdb:108255",
       "type": "series",
-      "name": "Equipo Rubble",
+      "name": "Todas las criaturas grandes y pequeñas",
       "ids": {
-        "tmdb": 214875
+        "tmdb": 108255
       },
-      "overview": "Rubble se embarca en aventuras con toda una nueva pandilla de cachorros; los cachorros utilizan increíbles vehículos de construcción para construir y reparar cosas en la ciudad de Builder Cove.",
-      "year": 2023,
-      "poster": "https://image.tmdb.org/t/p/w342/5MA1tqT0yI57IlPBy0KRN6G2mhN.jpg",
+      "overview": "El excéntrico Siegfried Farnon decide contratar al recién licenciado James Herriot como ayudante en su consulta veterinaria en Skaldale House, Darrowby, un pueblo ubicado en los valles de Yorkshire. Junto a ellos, encontramos a Tristan, el hermano pequeño de Siegfried; la adorable Helen, hija de un granjero de la zona; y la Sra. Hall, ama de llaves de la mansión. Recuerda sus nombres, porque te vas a enamorar de todos ellos.",
+      "year": 2020,
+      "poster": "https://image.tmdb.org/t/p/w342/4OiygU4o0PAbUfVJlkj6qzsBN4L.jpg",
       "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/gc7RNqGmA3OVFFQ8lmdpA1qJUiX.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/wllmykjJthMBqUSKJ4UEKhmnsZX.png"
+      "backdrop": "https://image.tmdb.org/t/p/original/5xgYXZiItbxJbfYWBRRQtrnehiB.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/q9xT37Z478pzKaOgwgy5hHe2Lqo.png"
     },
     {
       "id": "tmdb:62522",
@@ -260,20 +274,6 @@
       "posterShape": "poster",
       "backdrop": "https://image.tmdb.org/t/p/original/bn4Wirr7kPmDsL60Y0TapvHFpy8.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/HFAyXFb8VpdJCXZPylKo3jtNT8.png"
-    },
-    {
-      "id": "tmdb:46928",
-      "type": "series",
-      "name": "La princesa Sofía",
-      "ids": {
-        "tmdb": 46928
-      },
-      "overview": "Nuestra princesita preferida regresa con más música, majestuosidad y diversión mágica, ¡así que prepárate para divertirte con la princesa Sofía! Convertirse en miembro de la realeza de la noche a la mañana es el sueño de cualquier niña, y Sofía está ansiosa por demostrar que puede ser una verdadera princesa. Visita un circo encantado, conoce a un dragón mascota y vuela por los cielos del desierto subida en una alfombra mágica con Sofía y Amber. Cuando su aventura de altos vuelos da un giro, su invitada especial Yasmín acudirá al rescate con buenos consejos sobre probar cosas nuevas, mantenerse fuerte y confiar en ti misma.",
-      "year": 2013,
-      "poster": "https://image.tmdb.org/t/p/w342/eZHmUO1OQRpVkAOdj9VwYCCyQew.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/gEB4Zi9OmRIIJ7T2GbXsl2saktE.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/ur79j3v38ekMqjKAAEh54gjdJy4.png"
     },
     {
       "id": "tmdb:46928",
@@ -318,6 +318,20 @@
       "logo": "https://image.tmdb.org/t/p/w500/5gygfJEhUxo0CnhMucxUoDutGLe.png"
     },
     {
+      "id": "tmdb:387",
+      "type": "series",
+      "name": "Bob Esponja",
+      "ids": {
+        "tmdb": 387
+      },
+      "overview": "Cerca del Atolón Bikini, a algunas leguas bajo el mar, en una ciudad submarina llamada Fondo de Bikini, vive Bob Esponja. No tiene un modo lógico de actuar en la vida, todo lo hace de una manera poco convencional. Sus buenas intenciones y sus ansias de hacer el bien suelen crear bastantes problemas. Bob Esponja ha sido producida en los estudios de Burbank, en California. Fue creado por Steve Hillenburg, el guionista de la serie de culto \"La vida moderna de Rocko\".",
+      "year": 1999,
+      "poster": "https://image.tmdb.org/t/p/w342/7nCFpzcQ6pQttxCdvcKfjHkY9bE.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/bRxF11Qtt6wOxeVvb2kLajwHX7K.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/7zrQswRgooCDn5pHR9pIcIcrg2Z.png"
+    },
+    {
       "id": "tmdb:136322",
       "type": "series",
       "name": "Dragones: Los Nueve Reinos",
@@ -346,32 +360,17 @@
       "logo": "https://image.tmdb.org/t/p/w500/ingw9cBoCPWeBVFsYjHNsVne1rq.png"
     },
     {
-      "id": "tmdb:117422",
+      "id": "tmdb:34170",
       "type": "series",
-      "name": "Dos vidas",
+      "name": "Nazca",
       "ids": {
-        "tmdb": 117422
+        "tmdb": 34170
       },
-      "overview": "Julia es una mujer de 30 años que, en la actualidad, vive una vida que su madre y su futuro marido han planificado para ella y justo cuando está a punto de casarse descubre un gran secreto familiar que le cambiará para siempre. Al borde de un ataque de nervios decide separarse de ellos. Julia halla refugio en un apartado pueblo de la sierra de Madrid en el que tendrá una complicada misión: hacerse con las riendas de su propio destino. En el pasado, su abuela, Carmen es una joven de 21 años que abandona las comodidades de la metrópoli para reunirse con su padre en la exótica colonia de la Guinea Española a mediados del siglo pasado. Carmen descubre que África guarda una cara mucho más dura y salvaje de la que jamás imaginó, y su vida queda removida desde los cimientos. Se enfrentará a una difícil disyuntiva: acatar las injustas reglas establecidas o seguir a su propio corazón.",
-      "year": 2021,
-      "poster": "https://image.tmdb.org/t/p/w342/gr4mvVThwX2lXajmScgzLKYcccS.jpg",
+      "overview": "Kyoji solía ser un tipo feliz, puesto que era uno de los pocos miembros de un pequeño club de Kendo y tenía unos cuantos amigos. Sin embargo, repentinas visiones de su vida en la era de los Incas diluye la línea entre pasado y presente regresando sus antiguas ambiciones.\n\nSus amigos se convierten en enemigos y su maestro, Tate, ha asumido su antigua identidad como Yawaru, un guerrero Inca.\n\nDesafortunadamente, Kyoji traicionó a Yawaru en esa vida pasada y ahora este quiere vengarse.",
+      "year": 1998,
+      "poster": "https://image.tmdb.org/t/p/w342/vZ2NGkqcHPCDC7hLTuCiqKM7q91.jpg",
       "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/nHo00WxAVUtnalEkIOJrPUOrkBL.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/nC1BKTpSVnwRMTFKrq4wlhBr5F1.svg"
-    },
-    {
-      "id": "tmdb:62084",
-      "type": "series",
-      "name": "Poldark",
-      "ids": {
-        "tmdb": 62084
-      },
-      "overview": "En el siglo 18, Ross Poldark vuelve a sus minas de estaño de Cornualles después de pasar tres años en el ejército para evitar cargos de contrabando, dejando atrás a su novia Elizabeth. A su regreso, después de haber luchado en la Guerra de la Independencia, se encuentra con su padre muerto, su finca en ruinas y Elizabeth comprometida con su primo Francisco. En la necesidad de ayuda, se enfrente a un nuevo ayudante de cocina, Demelza, después de rescatarla de una paliza, que le puso en conflicto con los lugareños hostiles.",
-      "year": 2015,
-      "poster": "https://image.tmdb.org/t/p/w342/fTJZHMzlIGSJVPSe7Xz4p5SRwYP.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/c7RvpIHF7XAyWtGxAdNwPMjWqiM.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/2dsJcCtvAYFgTE4TpOGJd7gds12.png"
+      "backdrop": "https://image.tmdb.org/t/p/original/xoBEQCIdHe5XTeuPOUWb5xrBS2d.jpg"
     },
     {
       "id": "tmdb:111474",
@@ -388,46 +387,18 @@
       "logo": "https://image.tmdb.org/t/p/w500/dydnYuvfRGXKQPBG47XhIufe8ly.png"
     },
     {
-      "id": "tmdb:78154",
+      "id": "tmdb:62084",
       "type": "series",
-      "name": "La amiga estupenda",
+      "name": "Poldark",
       "ids": {
-        "tmdb": 78154
+        "tmdb": 62084
       },
-      "overview": "Cuando una de sus amigas más importantes desaparece sin dejar rastro, Elena Greco, una anciana que vive en una vivienda llena de libros, decide escribir la historia de su amistad desde 1950. Esto pretende desvelar el misterio de Lila, su mejor amiga y mayor enemiga.",
-      "year": 2018,
-      "poster": "https://image.tmdb.org/t/p/w342/ogxu9WiIvGEgY2UZfucbvgOwhQm.jpg",
+      "overview": "En el siglo 18, Ross Poldark vuelve a sus minas de estaño de Cornualles después de pasar tres años en el ejército para evitar cargos de contrabando, dejando atrás a su novia Elizabeth. A su regreso, después de haber luchado en la Guerra de la Independencia, se encuentra con su padre muerto, su finca en ruinas y Elizabeth comprometida con su primo Francisco. En la necesidad de ayuda, se enfrente a un nuevo ayudante de cocina, Demelza, después de rescatarla de una paliza, que le puso en conflicto con los lugareños hostiles.",
+      "year": 2015,
+      "poster": "https://image.tmdb.org/t/p/w342/fTJZHMzlIGSJVPSe7Xz4p5SRwYP.jpg",
       "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/dm04kApu9Q7eKIQMZoSCQn3SpND.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/4MsrBlqhYrrRZFVO5sIaMNBMd71.png"
-    },
-    {
-      "id": "tmdb:93260",
-      "type": "series",
-      "name": "Los Casagrande",
-      "ids": {
-        "tmdb": 93260
-      },
-      "overview": "Los Casagrandes cuenta la historia de Ronnie Anne, una niña de 11 años independiente y aventurera que explora la vida en la ciudad con su gran, amorosa y multigeneracional familia mexicano-estadounidense.",
-      "year": 2019,
-      "poster": "https://image.tmdb.org/t/p/w342/9ZGz2TK9bcv7ox4WoIfbFU9jfgY.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/8Nl0mYdmLlzFbHR9i9mvoDL6GVh.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/wspliHRtIKwAKoKkF217mLAG8Oa.png"
-    },
-    {
-      "id": "tmdb:61244",
-      "type": "series",
-      "name": "Happy Valley",
-      "ids": {
-        "tmdb": 61244
-      },
-      "overview": "Catherine es una sargento de policía que dirige un equipo de oficiales en un valle rural de Yorkshire. Cuando un secuestro organizado se complica y desemboca en una serie brutal de crímenes, Catherine se ve envuelta en algo muy grave, que se encuentra muy cerca de su casa.",
-      "year": 2014,
-      "poster": "https://image.tmdb.org/t/p/w342/xZK5iQSrn2mouZEk2PwyLPCwa4u.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/jr02ooBDhTnymi65dj1vXn2o7sx.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/9BIYpgFT4vqNATQI5kc2EMIUang.png"
+      "backdrop": "https://image.tmdb.org/t/p/original/c7RvpIHF7XAyWtGxAdNwPMjWqiM.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/2dsJcCtvAYFgTE4TpOGJd7gds12.png"
     },
     {
       "id": "tmdb:67419",
@@ -444,32 +415,46 @@
       "logo": "https://image.tmdb.org/t/p/w500/iO8TTafQXI50ftreXMDkDQU3b9l.png"
     },
     {
-      "id": "tmdb:128718",
+      "id": "tmdb:117422",
       "type": "series",
-      "name": "Gus, le chevalier minus",
+      "name": "Dos vidas",
       "ids": {
-        "tmdb": 128718
+        "tmdb": 117422
       },
-      "overview": "Once upon a time, there was a little boy, Gus, who wanted to become a great knight. Sorry, not a great knight… The Greatest knight in the whole kingdom of Karamel. Wielding with his laser sword, mounted on his electric pony, Gus never misses an opportunity to go on an adventure to accomplish all his missions.\n\nThe problem is, Gus is… ITSY BITSY! He stands three apples high, to be precise, but has a heart the size of a house! Gus will prove to one and all that a brave heart can overcome everything, and that there’s no greater cavalier than Gus, the itsy bitsy knight!",
+      "overview": "Julia es una mujer de 30 años que, en la actualidad, vive una vida que su madre y su futuro marido han planificado para ella y justo cuando está a punto de casarse descubre un gran secreto familiar que le cambiará para siempre. Al borde de un ataque de nervios decide separarse de ellos. Julia halla refugio en un apartado pueblo de la sierra de Madrid en el que tendrá una complicada misión: hacerse con las riendas de su propio destino. En el pasado, su abuela, Carmen es una joven de 21 años que abandona las comodidades de la metrópoli para reunirse con su padre en la exótica colonia de la Guinea Española a mediados del siglo pasado. Carmen descubre que África guarda una cara mucho más dura y salvaje de la que jamás imaginó, y su vida queda removida desde los cimientos. Se enfrentará a una difícil disyuntiva: acatar las injustas reglas establecidas o seguir a su propio corazón.",
       "year": 2021,
-      "poster": "https://image.tmdb.org/t/p/w342/9z9lq6XfSMyi0JgMScukydM6atJ.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/gr4mvVThwX2lXajmScgzLKYcccS.jpg",
       "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/fNoEIkBKCl50mywEQTeLE43Jh3Z.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/vYqlC8NMS1NtGtbBQ4shL1fHiG9.png"
+      "backdrop": "https://image.tmdb.org/t/p/original/nHo00WxAVUtnalEkIOJrPUOrkBL.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/nC1BKTpSVnwRMTFKrq4wlhBr5F1.svg"
     },
     {
-      "id": "tmdb:211779",
+      "id": "tmdb:93260",
       "type": "series",
-      "name": "Una verdadera casa de locos",
+      "name": "Los Casagrande",
       "ids": {
-        "tmdb": 211779
+        "tmdb": 93260
       },
-      "overview": "The Really Loud House es una serie de televisión de comedia juvenil estadounidense desarrollada por Tim Hobert, que se estrenó en Nickelodeon el 3 de noviembre de 2022",
-      "year": 2022,
-      "poster": "https://image.tmdb.org/t/p/w342/5EmAxvBikpypErZgDauwjxoZ5TL.jpg",
+      "overview": "Los Casagrandes cuenta la historia de Ronnie Anne, una niña de 11 años independiente y aventurera que explora la vida en la ciudad con su gran, amorosa y multigeneracional familia mexicano-estadounidense.",
+      "year": 2019,
+      "poster": "https://image.tmdb.org/t/p/w342/9ZGz2TK9bcv7ox4WoIfbFU9jfgY.jpg",
       "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/afMTvArZeDVYhXKFIDyCGsEh5oV.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/uaCyGnyZzbystRy1EstUyyrXZNs.png"
+      "backdrop": "https://image.tmdb.org/t/p/original/8Nl0mYdmLlzFbHR9i9mvoDL6GVh.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/wspliHRtIKwAKoKkF217mLAG8Oa.png"
+    },
+    {
+      "id": "tmdb:78154",
+      "type": "series",
+      "name": "La amiga estupenda",
+      "ids": {
+        "tmdb": 78154
+      },
+      "overview": "Cuando una de sus amigas más importantes desaparece sin dejar rastro, Elena Greco, una anciana que vive en una vivienda llena de libros, decide escribir la historia de su amistad desde 1950. Esto pretende desvelar el misterio de Lila, su mejor amiga y mayor enemiga.",
+      "year": 2018,
+      "poster": "https://image.tmdb.org/t/p/w342/ogxu9WiIvGEgY2UZfucbvgOwhQm.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/dm04kApu9Q7eKIQMZoSCQn3SpND.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/4MsrBlqhYrrRZFVO5sIaMNBMd71.png"
     },
     {
       "id": "tmdb:240456",
@@ -484,6 +469,20 @@
       "posterShape": "poster",
       "backdrop": "https://image.tmdb.org/t/p/original/a181Sp4EFWV0Qp7zqRmmmFqOE76.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/wQ4dF9s1a7h0Ch2Eu6yOy7J1IeL.png"
+    },
+    {
+      "id": "tmdb:61244",
+      "type": "series",
+      "name": "Happy Valley",
+      "ids": {
+        "tmdb": 61244
+      },
+      "overview": "Catherine es una sargento de policía que dirige un equipo de oficiales en un valle rural de Yorkshire. Cuando un secuestro organizado se complica y desemboca en una serie brutal de crímenes, Catherine se ve envuelta en algo muy grave, que se encuentra muy cerca de su casa.",
+      "year": 2014,
+      "poster": "https://image.tmdb.org/t/p/w342/xZK5iQSrn2mouZEk2PwyLPCwa4u.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/jr02ooBDhTnymi65dj1vXn2o7sx.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/9BIYpgFT4vqNATQI5kc2EMIUang.png"
     },
     {
       "id": "tmdb:49982",
@@ -528,18 +527,32 @@
       "logo": "https://image.tmdb.org/t/p/w500/mS75n8yJCKk69YxiLPIxgv0QgZL.png"
     },
     {
-      "id": "tmdb:231418",
+      "id": "tmdb:42276",
       "type": "series",
-      "name": "Salón de té La Moderna",
+      "name": "Isabel",
       "ids": {
-        "tmdb": 231418
+        "tmdb": 42276
       },
-      "overview": "Madrid, 1930. Matilde es una joven de familia humilde que vive con su madre, Rosario, y sus tres hermanos. Llega buscando trabajo al Salón de té La Moderna, uno de los cafés más elegantes de Madrid. Antes de entrar se encuentra con Iñigo, su amor de adolescencia, un joven al que no ve desde hace ocho años, cuando la trágica muerte del padre de Matilde interrumpió su recién nacida historia de amor. Iñigo es ahora un joven bien situado, mano derecha de don Jaime, uno de los empresarios más importantes de la ciudad. Entre los dos jóvenes vuelve surgir la pasión, pero Carla, mujer de Don Jaime y antigua novia de Iñigo, al que todavía no ha renunciado, no está dispuesta a permitirlo.",
-      "year": 2023,
-      "poster": "https://image.tmdb.org/t/p/w342/eRB6yMg6FyvjlxEZYu0ZEUdy1Nd.jpg",
+      "overview": "Isabel I de Castilla (Ávila, 1451-Medina del Campo, 1504), reina de Castilla​ desde 1474 hasta 1504, fue una mujer que cambió el destino de España. La reina tomó las riendas de un país al que dio estabilidad económica al tiempo que se hizo respetar como reina y como mujer.",
+      "year": 2012,
+      "poster": "https://image.tmdb.org/t/p/w342/hbKcDyqtyuqsU3aGxmTPV92rWXQ.jpg",
       "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/lN9YTWjXXJ62hJLsdGAjp5z76JU.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/3KvftDWLhWFQysqHHDyF0JGxT4A.png"
+      "backdrop": "https://image.tmdb.org/t/p/original/c71sJYaFby9WtQ3K1kefeUr2Mo8.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/jgibXDYQhhUN48nX71q1n0xD5q5.png"
+    },
+    {
+      "id": "tmdb:211779",
+      "type": "series",
+      "name": "Una verdadera casa de locos",
+      "ids": {
+        "tmdb": 211779
+      },
+      "overview": "The Really Loud House es una serie de televisión de comedia juvenil estadounidense desarrollada por Tim Hobert, que se estrenó en Nickelodeon el 3 de noviembre de 2022",
+      "year": 2022,
+      "poster": "https://image.tmdb.org/t/p/w342/5EmAxvBikpypErZgDauwjxoZ5TL.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/afMTvArZeDVYhXKFIDyCGsEh5oV.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/uaCyGnyZzbystRy1EstUyyrXZNs.png"
     },
     {
       "id": "tmdb:62099",
@@ -556,6 +569,20 @@
       "logo": "https://image.tmdb.org/t/p/w500/lBBBPuRO93PFrsM285X84qZzMPh.png"
     },
     {
+      "id": "tmdb:128718",
+      "type": "series",
+      "name": "Gus, le chevalier minus",
+      "ids": {
+        "tmdb": 128718
+      },
+      "overview": "Once upon a time, there was a little boy, Gus, who wanted to become a great knight. Sorry, not a great knight… The Greatest knight in the whole kingdom of Karamel. Wielding with his laser sword, mounted on his electric pony, Gus never misses an opportunity to go on an adventure to accomplish all his missions.\n\nThe problem is, Gus is… ITSY BITSY! He stands three apples high, to be precise, but has a heart the size of a house! Gus will prove to one and all that a brave heart can overcome everything, and that there’s no greater cavalier than Gus, the itsy bitsy knight!",
+      "year": 2021,
+      "poster": "https://image.tmdb.org/t/p/w342/9z9lq6XfSMyi0JgMScukydM6atJ.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/fNoEIkBKCl50mywEQTeLE43Jh3Z.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/vYqlC8NMS1NtGtbBQ4shL1fHiG9.png"
+    },
+    {
       "id": "tmdb:1831",
       "type": "series",
       "name": "Grandes diseños",
@@ -570,59 +597,18 @@
       "logo": "https://image.tmdb.org/t/p/w500/3LGorBmSex6jwNCIsI9hDwgYhdF.png"
     },
     {
-      "id": "tmdb:225005",
+      "id": "tmdb:231418",
       "type": "series",
-      "name": "4 estrellas",
+      "name": "Salón de té La Moderna",
       "ids": {
-        "tmdb": 225005
+        "tmdb": 231418
       },
-      "overview": "Cuenta la historia de un hotel de provincias que acaba de recibir su cuarta estrella y cuyo dueño, interpretado por Antonio Resines, fallece tras revelar que tenía una hija fuera del matrimonio. Ahora las tres hermanastras y la viuda deberán gestionar juntas el hotel, mientras intentan descubrir que ha pasado con el cuerpo del finado, desaparecido tras un accidente en el funeral.",
+      "overview": "Madrid, 1930. Matilde es una joven de familia humilde que vive con su madre, Rosario, y sus tres hermanos. Llega buscando trabajo al Salón de té La Moderna, uno de los cafés más elegantes de Madrid. Antes de entrar se encuentra con Iñigo, su amor de adolescencia, un joven al que no ve desde hace ocho años, cuando la trágica muerte del padre de Matilde interrumpió su recién nacida historia de amor. Iñigo es ahora un joven bien situado, mano derecha de don Jaime, uno de los empresarios más importantes de la ciudad. Entre los dos jóvenes vuelve surgir la pasión, pero Carla, mujer de Don Jaime y antigua novia de Iñigo, al que todavía no ha renunciado, no está dispuesta a permitirlo.",
       "year": 2023,
-      "poster": "https://image.tmdb.org/t/p/w342/7Autsi9TxGFLsTOn0om2IhY3yWJ.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/eRB6yMg6FyvjlxEZYu0ZEUdy1Nd.jpg",
       "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/ahcoSyqliUE5MaQDERYpYtny1xd.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/mQNJw6utKkKAIaYCtBxj9mi6hbU.png"
-    },
-    {
-      "id": "tmdb:42276",
-      "type": "series",
-      "name": "Isabel",
-      "ids": {
-        "tmdb": 42276
-      },
-      "overview": "Isabel I de Castilla (Ávila, 1451-Medina del Campo, 1504), reina de Castilla​ desde 1474 hasta 1504, fue una mujer que cambió el destino de España. La reina tomó las riendas de un país al que dio estabilidad económica al tiempo que se hizo respetar como reina y como mujer.",
-      "year": 2012,
-      "poster": "https://image.tmdb.org/t/p/w342/hbKcDyqtyuqsU3aGxmTPV92rWXQ.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/c71sJYaFby9WtQ3K1kefeUr2Mo8.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/jgibXDYQhhUN48nX71q1n0xD5q5.png"
-    },
-    {
-      "id": "tmdb:228436",
-      "type": "series",
-      "name": "Vida the Vet",
-      "ids": {
-        "tmdb": 228436
-      },
-      "overview": "Ten-year-old Vida, is an animal doctor who nurtures the charming and silly woodland creatures who live outside her home. Is there a fox with a sprained paw? A turtle with an itchy toe? A tiger with an aching tooth? Vida is the vet for the job! With quick thinking, a doctor's intuition and the help of her closest friends, Vida helps adorable animals and makes sure they get the care they need.",
-      "year": 2023,
-      "poster": "https://image.tmdb.org/t/p/w342/e25khPXPSyZHl5KUq0Ojy8OD97T.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/r32cWQ9LeScSv4ZqAqQfb677mxD.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/cTDeaWMswrcdtW9o3WxN8hwXXaj.png"
-    },
-    {
-      "id": "tmdb:34170",
-      "type": "series",
-      "name": "Nazca",
-      "ids": {
-        "tmdb": 34170
-      },
-      "overview": "Kyoji solía ser un tipo feliz, puesto que era uno de los pocos miembros de un pequeño club de Kendo y tenía unos cuantos amigos. Sin embargo, repentinas visiones de su vida en la era de los Incas diluye la línea entre pasado y presente regresando sus antiguas ambiciones.\n\nSus amigos se convierten en enemigos y su maestro, Tate, ha asumido su antigua identidad como Yawaru, un guerrero Inca.\n\nDesafortunadamente, Kyoji traicionó a Yawaru en esa vida pasada y ahora este quiere vengarse.",
-      "year": 1998,
-      "poster": "https://image.tmdb.org/t/p/w342/vZ2NGkqcHPCDC7hLTuCiqKM7q91.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/xoBEQCIdHe5XTeuPOUWb5xrBS2d.jpg"
+      "backdrop": "https://image.tmdb.org/t/p/original/lN9YTWjXXJ62hJLsdGAjp5z76JU.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/3KvftDWLhWFQysqHHDyF0JGxT4A.png"
     },
     {
       "id": "tmdb:67106",
@@ -653,6 +639,20 @@
       "logo": "https://image.tmdb.org/t/p/w500/f2yheH3XfVVYaY0HloESBp37DbS.png"
     },
     {
+      "id": "tmdb:225005",
+      "type": "series",
+      "name": "4 estrellas",
+      "ids": {
+        "tmdb": 225005
+      },
+      "overview": "Cuenta la historia de un hotel de provincias que acaba de recibir su cuarta estrella y cuyo dueño, interpretado por Antonio Resines, fallece tras revelar que tenía una hija fuera del matrimonio. Ahora las tres hermanastras y la viuda deberán gestionar juntas el hotel, mientras intentan descubrir que ha pasado con el cuerpo del finado, desaparecido tras un accidente en el funeral.",
+      "year": 2023,
+      "poster": "https://image.tmdb.org/t/p/w342/7Autsi9TxGFLsTOn0om2IhY3yWJ.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/ahcoSyqliUE5MaQDERYpYtny1xd.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/mQNJw6utKkKAIaYCtBxj9mi6hbU.png"
+    },
+    {
       "id": "tmdb:42025",
       "type": "series",
       "name": "Las sirenas de Mako",
@@ -667,32 +667,32 @@
       "logo": "https://image.tmdb.org/t/p/w500/1sGOd90oqYynA6XwML5NoKUOJkQ.png"
     },
     {
-      "id": "tmdb:88910",
+      "id": "tmdb:286277",
       "type": "series",
-      "name": "Gigantosaurus",
+      "name": "Rubble & Crew",
       "ids": {
-        "tmdb": 88910
+        "tmdb": 286277
       },
-      "overview": "Cuatro amigos prehistóricos vivirán un montón de aventuras mientras intentan resolver un misterio sobre una criatura grande y feroz. Basada en el libro de Jonny Duddle.",
-      "year": 2019,
-      "poster": "https://image.tmdb.org/t/p/w342/9QE0FexhD5IZ6IaTyHLYzRMYUot.jpg",
+      "overview": "",
+      "year": 2023,
+      "poster": "https://image.tmdb.org/t/p/w342/AbL8GIkcrAW0Q9fkmlvjuqWfVmp.jpg",
       "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/bVztiN1OrMAQMiVTF2C3eNVNC3.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/oMdc2DDYCjERhBymQQwsoHc42hV.png"
+      "backdrop": "https://image.tmdb.org/t/p/original/sKSFYAACOaZzsKBqayVYRArIRpu.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/h88l8XOPgYI4Kw6nrTKEoZw7Xg3.png"
     },
     {
-      "id": "tmdb:25065",
+      "id": "tmdb:228436",
       "type": "series",
-      "name": "Águila Roja",
+      "name": "Vida the Vet",
       "ids": {
-        "tmdb": 25065
+        "tmdb": 228436
       },
-      "overview": "La serie está ambientada en España, alrededor del año 1660, durante el reinado de Felipe IV. Éste, según la ficción, había tenido a los dos protagonistas (Gonzalo de Montalvo y Hernán Mejías) como hijos de una mujer a la que sedujo, Laura de Montignac. Otra cosa que se representa en la historia es la vida del médico y noble Juan de Calatrava, duque de Velasco y Fonseca, Grande de España. Apenas se había descubierto la rotación de la Tierra y la circulación sanguínea, y la Ciencia ya era admitida por la Iglesia Católica. El lugar de ambientación es la Villa de Madrid. En 1656, la Villa de Madrid contaba con unos 125.000 habitantes, de los cuales los personajes que aparecen son unos de ellos.",
-      "year": 2009,
-      "poster": "https://image.tmdb.org/t/p/w342/rZsVB0knyB21UwFBC6Bn2p7fqcw.jpg",
+      "overview": "Ten-year-old Vida, is an animal doctor who nurtures the charming and silly woodland creatures who live outside her home. Is there a fox with a sprained paw? A turtle with an itchy toe? A tiger with an aching tooth? Vida is the vet for the job! With quick thinking, a doctor's intuition and the help of her closest friends, Vida helps adorable animals and makes sure they get the care they need.",
+      "year": 2023,
+      "poster": "https://image.tmdb.org/t/p/w342/e25khPXPSyZHl5KUq0Ojy8OD97T.jpg",
       "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/o4vBwYRMxpT0Rqz9SiQ7czycteD.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/bSbv0Fi8H5WY9V3kfGsFyxKeuwH.png"
+      "backdrop": "https://image.tmdb.org/t/p/original/r32cWQ9LeScSv4ZqAqQfb677mxD.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/cTDeaWMswrcdtW9o3WxN8hwXXaj.png"
     }
   ]
 }
