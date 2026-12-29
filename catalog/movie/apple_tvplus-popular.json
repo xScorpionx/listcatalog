@@ -1,20 +1,6 @@
 {
   "metas": [
     {
-      "id": "tmdb:76341",
-      "type": "movie",
-      "name": "Mad Max: Furia en la carretera",
-      "ids": {
-        "tmdb": 76341
-      },
-      "overview": "Perseguido por su turbulento pasado, Mad Max cree que la mejor forma de sobrevivir es ir solo por el mundo. Sin embargo, se ve arrastrado a formar parte de un grupo que huye a través del desierto en un War Rig conducido por una Emperatriz de élite: Furiosa. Escapan de una Ciudadela tiranizada por Immortan Joe, a quien han arrebatado algo irreemplazable. Enfurecido, el Señor de la Guerra moviliza a todas sus bandas y persigue implacablemente a los rebeldes en una 'guerra de la carretera' de altas revoluciones.",
-      "year": 2015,
-      "poster": "https://image.tmdb.org/t/p/w342/fnY0VRsb31A5RLVCBjuR6EFUlo2.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/vYZQ1mGofAQBLSG3FCmv9e00e6y.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/4YdkDF2Topc44pVKdClyeXZEqBg.png"
-    },
-    {
       "id": "tmdb:429617",
       "type": "movie",
       "name": "Spider-Man: Lejos de Casa",
@@ -27,6 +13,20 @@
       "posterShape": "poster",
       "backdrop": "https://image.tmdb.org/t/p/original/zXqDDiA52yIaR0Xp5LPUILnsex5.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/tLyQ8mOujA8Ko5ZIisiMAlcgkcM.png"
+    },
+    {
+      "id": "tmdb:76341",
+      "type": "movie",
+      "name": "Mad Max: Furia en la carretera",
+      "ids": {
+        "tmdb": 76341
+      },
+      "overview": "Perseguido por su turbulento pasado, Mad Max cree que la mejor forma de sobrevivir es ir solo por el mundo. Sin embargo, se ve arrastrado a formar parte de un grupo que huye a través del desierto en un War Rig conducido por una Emperatriz de élite: Furiosa. Escapan de una Ciudadela tiranizada por Immortan Joe, a quien han arrebatado algo irreemplazable. Enfurecido, el Señor de la Guerra moviliza a todas sus bandas y persigue implacablemente a los rebeldes en una 'guerra de la carretera' de altas revoluciones.",
+      "year": 2015,
+      "poster": "https://image.tmdb.org/t/p/w342/fnY0VRsb31A5RLVCBjuR6EFUlo2.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/vYZQ1mGofAQBLSG3FCmv9e00e6y.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/4YdkDF2Topc44pVKdClyeXZEqBg.png"
     },
     {
       "id": "tmdb:911430",
@@ -57,18 +57,18 @@
       "logo": "https://image.tmdb.org/t/p/w500/dMdf4BgWn5pVkFOB46Y5jUiqxTQ.png"
     },
     {
-      "id": "tmdb:333339",
+      "id": "tmdb:302946",
       "type": "movie",
-      "name": "Ready Player One",
+      "name": "El contable",
       "ids": {
-        "tmdb": 333339
+        "tmdb": 302946
       },
-      "overview": "Cuando el creador de una realidad virtual llamada OASIS muere, lanza un reto póstumo a todos sus usuarios para que busquen un huevo de pascua, que dará al que lo encuentre su fortuna y el control de su mundo.",
-      "year": 2018,
-      "poster": "https://image.tmdb.org/t/p/w342/2iuVrtC5IpwLtSFSgkIIIKLs0Zq.jpg",
+      "overview": "Christian Wolff es un contable y genio matemático, un hombre obsesivo con el orden y con mucha más afinidad con los números que con las personas, que lleva una doble vida como asesino despiadado.",
+      "year": 2016,
+      "poster": "https://image.tmdb.org/t/p/w342/1Bd9ItSLT13u8Na0PApQAMcW1Jw.jpg",
       "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/rJ2Smn5hQ6PXzldKxT1JtILXEZ5.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/wdiisVU4A6qMsncRI64awp9TrwK.png"
+      "backdrop": "https://image.tmdb.org/t/p/original/bL9DKhmPCwttf24kLHBo4cOdrOt.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/h7XtaFPIYY3NPIFP4P3JmTpBqZc.png"
     },
     {
       "id": "tmdb:1593",
@@ -85,32 +85,18 @@
       "logo": "https://image.tmdb.org/t/p/w500/aQLmcqybTzGOzBPafvbhOXMW1Fc.png"
     },
     {
-      "id": "tmdb:302946",
+      "id": "tmdb:333339",
       "type": "movie",
-      "name": "El contable",
+      "name": "Ready Player One",
       "ids": {
-        "tmdb": 302946
+        "tmdb": 333339
       },
-      "overview": "Christian Wolff es un contable y genio matemático, un hombre obsesivo con el orden y con mucha más afinidad con los números que con las personas, que lleva una doble vida como asesino despiadado.",
-      "year": 2016,
-      "poster": "https://image.tmdb.org/t/p/w342/1Bd9ItSLT13u8Na0PApQAMcW1Jw.jpg",
+      "overview": "Cuando el creador de una realidad virtual llamada OASIS muere, lanza un reto póstumo a todos sus usuarios para que busquen un huevo de pascua, que dará al que lo encuentre su fortuna y el control de su mundo.",
+      "year": 2018,
+      "poster": "https://image.tmdb.org/t/p/w342/2iuVrtC5IpwLtSFSgkIIIKLs0Zq.jpg",
       "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/bL9DKhmPCwttf24kLHBo4cOdrOt.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/h7XtaFPIYY3NPIFP4P3JmTpBqZc.png"
-    },
-    {
-      "id": "tmdb:607",
-      "type": "movie",
-      "name": "Hombres de negro",
-      "ids": {
-        "tmdb": 607
-      },
-      "overview": "Los hombres de negro son agentes especiales cuya misión consiste en controlar a los alienígenas, aquí deberán hacer frente al extraterrestre Edgar el Insecto para que no se apropie de la galaxia de otra especie.",
-      "year": 1997,
-      "poster": "https://image.tmdb.org/t/p/w342/gkcT1QmvspJ34rKgFUvv0ho0VrD.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/2JGG3O9pRXNm1pbEzvvUNsweRHK.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/cq62bmRBBQDnEaWQ6OuIZGVCW2d.png"
+      "backdrop": "https://image.tmdb.org/t/p/original/rJ2Smn5hQ6PXzldKxT1JtILXEZ5.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/wdiisVU4A6qMsncRI64awp9TrwK.png"
     },
     {
       "id": "tmdb:1288069",
@@ -127,6 +113,20 @@
       "logo": "https://image.tmdb.org/t/p/w500/d8IQkM1pVTWjO76TfLL0l7a2l7W.png"
     },
     {
+      "id": "tmdb:607",
+      "type": "movie",
+      "name": "Hombres de negro",
+      "ids": {
+        "tmdb": 607
+      },
+      "overview": "Los hombres de negro son agentes especiales cuya misión consiste en controlar a los alienígenas, aquí deberán hacer frente al extraterrestre Edgar el Insecto para que no se apropie de la galaxia de otra especie.",
+      "year": 1997,
+      "poster": "https://image.tmdb.org/t/p/w342/gkcT1QmvspJ34rKgFUvv0ho0VrD.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/2JGG3O9pRXNm1pbEzvvUNsweRHK.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/cq62bmRBBQDnEaWQ6OuIZGVCW2d.png"
+    },
+    {
       "id": "tmdb:1148365",
       "type": "movie",
       "name": "Matchbox: La película",
@@ -139,6 +139,48 @@
       "posterShape": "poster",
       "backdrop": "https://image.tmdb.org/t/p/original/b3caS6lJONBtA9VqeAbg0e5axtw.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/dvoVHOhDmsGRFOdjaYsYOghGQPl.png"
+    },
+    {
+      "id": "tmdb:627725",
+      "type": "movie",
+      "name": "El banquero",
+      "ids": {
+        "tmdb": 627725
+      },
+      "overview": "En los años 60, dos emprendedores traman un ingenioso plan para conseguir acceso igualitario al sueño americano.",
+      "year": 2020,
+      "poster": "https://image.tmdb.org/t/p/w342/sxV1aV1ca2gKLnEoNdzaeySmgU.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/emnMjKMgmFW1rGOwnzWlWRmONCt.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/vBpcgq5PtHZYv6slC00FbcoCrxS.png"
+    },
+    {
+      "id": "tmdb:1280115",
+      "type": "movie",
+      "name": "El camino del pequeño guerrero",
+      "ids": {
+        "tmdb": 1280115
+      },
+      "overview": "Jake es un SEAL de la Marina herido que se convierte en el mentor de su tímido sobrino Marc. Utilizando los principios de su formación militar, Jake enseña a Marc a ser un pequeño guerrero cuando empieza el instituto.",
+      "year": 2026,
+      "poster": "https://image.tmdb.org/t/p/w342/uh9hCepFpB2xvLUeYSZKrjcjnvk.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/kIYcc5L0cnLfRXIZwjcvHtLiWdW.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/yunrtP5iXD3PAHbkusldyu28Sjq.png"
+    },
+    {
+      "id": "tmdb:180",
+      "type": "movie",
+      "name": "Minority Report",
+      "ids": {
+        "tmdb": 180
+      },
+      "overview": "Washington DC, año 2054. La policía utiliza tecnología psíquica para arrestar y enjuiciar a los asesinos antes de que cometan un crimen. El futuro se puede predecir y los culpables son detenidos por la unidad de élite Precrime antes de que puedan delinquir. Las pruebas se basan en los \"precogs\", tres seres psíquicos cuyas visiones sobre los asesinatos nunca han fallado.",
+      "year": 2002,
+      "poster": "https://image.tmdb.org/t/p/w342/4iKWTxpuSd1QCJ0DBmembiyFVBu.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/yVGdD78ovJDxutgtIlpDot4XsOV.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/e0Uj5ZYmXWmYBCZrrJM44mHi4Pd.png"
     },
     {
       "id": "tmdb:13187",
@@ -169,18 +211,18 @@
       "logo": "https://image.tmdb.org/t/p/w500/fuVkbIGbx8AMPnMxCPfSDMwXH8i.png"
     },
     {
-      "id": "tmdb:1280115",
+      "id": "tmdb:1596303",
       "type": "movie",
-      "name": "El camino del pequeño guerrero",
+      "name": "La última gran escalada: El K2 en invierno",
       "ids": {
-        "tmdb": 1280115
+        "tmdb": 1596303
       },
-      "overview": "Jake es un SEAL de la Marina herido que se convierte en el mentor de su tímido sobrino Marc. Utilizando los principios de su formación militar, Jake enseña a Marc a ser un pequeño guerrero cuando empieza el instituto.",
+      "overview": "Una carrera histórica para ser el primero en coronar el K2 en invierno acaba en tragedia y demuestra que la ambición, el ego y la gloria son tan peligrosos como la propia montaña.",
       "year": 2026,
-      "poster": "https://image.tmdb.org/t/p/w342/uh9hCepFpB2xvLUeYSZKrjcjnvk.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/rBD3FLrs468VyA5F6W5XMuoHvW4.jpg",
       "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/kIYcc5L0cnLfRXIZwjcvHtLiWdW.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/yunrtP5iXD3PAHbkusldyu28Sjq.png"
+      "backdrop": "https://image.tmdb.org/t/p/original/rbFdNMFBLnpKpngclg3cB7ybNI5.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/mxokrME6oaVN9V2S8iKnNngJBSh.png"
     },
     {
       "id": "tmdb:466420",
@@ -197,32 +239,18 @@
       "logo": "https://image.tmdb.org/t/p/w500/wqFUSoev8k7XbfsG5eQq2YQwxxG.png"
     },
     {
-      "id": "tmdb:180",
+      "id": "tmdb:753342",
       "type": "movie",
-      "name": "Minority Report",
+      "name": "Napoleón",
       "ids": {
-        "tmdb": 180
+        "tmdb": 753342
       },
-      "overview": "Washington DC, año 2054. La policía utiliza tecnología psíquica para arrestar y enjuiciar a los asesinos antes de que cometan un crimen. El futuro se puede predecir y los culpables son detenidos por la unidad de élite Precrime antes de que puedan delinquir. Las pruebas se basan en los \"precogs\", tres seres psíquicos cuyas visiones sobre los asesinatos nunca han fallado.",
-      "year": 2002,
-      "poster": "https://image.tmdb.org/t/p/w342/4iKWTxpuSd1QCJ0DBmembiyFVBu.jpg",
+      "overview": "Una mirada personal a los orígenes del líder militar francés y su rápido y despiadado ascenso a emperador. La historia se ve a través de la lente de la relación adictiva y volátil de Napoleón Bonaparte con su esposa y único amor verdadero, Josefina.",
+      "year": 2023,
+      "poster": "https://image.tmdb.org/t/p/w342/opn1o3OClYWOHgsJ0QWA74ytwBx.jpg",
       "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/yVGdD78ovJDxutgtIlpDot4XsOV.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/e0Uj5ZYmXWmYBCZrrJM44mHi4Pd.png"
-    },
-    {
-      "id": "tmdb:1259102",
-      "type": "movie",
-      "name": "Eternity",
-      "ids": {
-        "tmdb": 1259102
-      },
-      "overview": "En un más allá donde las almas tienen una semana para decidir dónde pasarán la eternidad, Joan (Elizabeth Olsen) se enfrenta a la diabólica disyuntiva de elegir entre el hombre con el que ha compartido su vida (Miles Teller) y su primer amor (Callum Turner), que murió joven y ha estado décadas esperando a que ella llegara.",
-      "year": 2025,
-      "poster": "https://image.tmdb.org/t/p/w342/eCXvwJccgeeb5S0NfEk4FAqKPxd.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/48Ib3Z2MxDV48KC5v3cXS73LuwB.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/ueXYp9CvoV2yFEYnPDCBGF1PIdK.png"
+      "backdrop": "https://image.tmdb.org/t/p/original/zWA4WqcRZhWqVqmPwBVxiDSmdFk.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/cDPvAwiRLT5FyzfTksSkgLnzzNu.png"
     },
     {
       "id": "tmdb:11631",
@@ -239,102 +267,18 @@
       "logo": "https://image.tmdb.org/t/p/w500/Av6kk0uREzac952vLV58kqr2oDv.png"
     },
     {
-      "id": "tmdb:753342",
+      "id": "tmdb:1259102",
       "type": "movie",
-      "name": "Napoleón",
+      "name": "Eternity",
       "ids": {
-        "tmdb": 753342
+        "tmdb": 1259102
       },
-      "overview": "Una mirada personal a los orígenes del líder militar francés y su rápido y despiadado ascenso a emperador. La historia se ve a través de la lente de la relación adictiva y volátil de Napoleón Bonaparte con su esposa y único amor verdadero, Josefina.",
-      "year": 2023,
-      "poster": "https://image.tmdb.org/t/p/w342/opn1o3OClYWOHgsJ0QWA74ytwBx.jpg",
+      "overview": "En un más allá donde las almas tienen una semana para decidir dónde pasarán la eternidad, Joan (Elizabeth Olsen) se enfrenta a la diabólica disyuntiva de elegir entre el hombre con el que ha compartido su vida (Miles Teller) y su primer amor (Callum Turner), que murió joven y ha estado décadas esperando a que ella llegara.",
+      "year": 2025,
+      "poster": "https://image.tmdb.org/t/p/w342/eCXvwJccgeeb5S0NfEk4FAqKPxd.jpg",
       "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/zWA4WqcRZhWqVqmPwBVxiDSmdFk.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/cDPvAwiRLT5FyzfTksSkgLnzzNu.png"
-    },
-    {
-      "id": "tmdb:632856",
-      "type": "movie",
-      "name": "El espíritu de la Navidad",
-      "ids": {
-        "tmdb": 632856
-      },
-      "overview": "Cada Nochebuena, el Fantasma de las Navidades Presentes elige un alma oscura para reformarla con una visita de los tres espíritus. Pero esta vez ha elegido al Scrooge equivocado. Clint Briggs le da la vuelta a las intenciones de su fantasmagórico invitado, hasta que Presente se empieza a replantear su propio pasado, presente y futuro.",
-      "year": 2022,
-      "poster": "https://image.tmdb.org/t/p/w342/v32IbOmBVViSq1dML1Tt8jV0uIY.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/ba5Wk6qEZxVyYeJo9kp0ediOYHx.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/y6CGyAqCfcK4OdUeZ5n2RCUP3LA.png"
-    },
-    {
-      "id": "tmdb:18240",
-      "type": "movie",
-      "name": "La proposición",
-      "ids": {
-        "tmdb": 18240
-      },
-      "overview": "Margaret es una poderosa y estricta editora de gran éxito de Nueva York que, por un problema con su visado, de repente se enfrenta a ser deportada a Canadá, su país de origen. Para evitarlo y poder mantener su visa en Estados Unidos, la astuta ejecutiva declara que está comprometida con su joven asistente Andrew, al que lleva torturando durante años. Andrew acepta participar en la farsa, pero con algunas condiciones. La \"pareja\" se dirige entonces a Alaska a conocer la peculiar familia de él, y la ejecutiva de ciudad, acostumbrada a tener todo bajo control, se encuentra inmersa en situaciones surrealistas que escapan a cualquier lógica conocida. Con planes de boda en camino y un agente de inmigración tras sus pasos, Margaret y Andrew se comprometen a seguir con el plan previsto pese a las consecuencias.",
-      "year": 2009,
-      "poster": "https://image.tmdb.org/t/p/w342/bkbzlLA8HCEHRDxsTKGthII0BpW.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/iRzU50Cku13jrNaD9nfYp9XvQD9.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/8f3NdDxIu8MMdSlczJYgkL7i63P.png"
-    },
-    {
-      "id": "tmdb:516486",
-      "type": "movie",
-      "name": "Greyhound: Enemigos bajo el mar",
-      "ids": {
-        "tmdb": 516486
-      },
-      "overview": "El capitán Krause lidera un convoy de 37 buques en una misión crucial a través de las peligrosas aguas del Atlántico atestadas de submarinos alemanes.",
-      "year": 2020,
-      "poster": "https://image.tmdb.org/t/p/w342/SS4UfZR1AESjtSSIs3o5Gndypx.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/bCkCi0Zs218TrWdNUXB39r0p3Bz.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/qVgD67bC2SEBZXRLDJLMiuzl437.png"
-    },
-    {
-      "id": "tmdb:627725",
-      "type": "movie",
-      "name": "El banquero",
-      "ids": {
-        "tmdb": 627725
-      },
-      "overview": "En los años 60, dos emprendedores traman un ingenioso plan para conseguir acceso igualitario al sueño americano.",
-      "year": 2020,
-      "poster": "https://image.tmdb.org/t/p/w342/sxV1aV1ca2gKLnEoNdzaeySmgU.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/emnMjKMgmFW1rGOwnzWlWRmONCt.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/vBpcgq5PtHZYv6slC00FbcoCrxS.png"
-    },
-    {
-      "id": "tmdb:1137844",
-      "type": "movie",
-      "name": "Mayday",
-      "ids": {
-        "tmdb": 1137844
-      },
-      "overview": "Cuando un piloto de la Marina estadounidense en misión ultrasecreta durante la Guerra Fría queda atrapado tras las líneas enemigas, su única oportunidad de sobrevivir es aliarse con un excéntrico exagente del KGB.",
-      "year": 2026,
-      "poster": "https://image.tmdb.org/t/p/w342/i3bkXZa5Ut1uuhKa0f0GmtXdLD3.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/uSZkN5DDJCqffnFQj7CGltPRCj4.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/pGv2k86yKzO4viRfKvRlYbbedQ2.png"
-    },
-    {
-      "id": "tmdb:1272",
-      "type": "movie",
-      "name": "Sunshine",
-      "ids": {
-        "tmdb": 1272
-      },
-      "overview": "En el 2057, ante la inminente extinción de la humanidad a causa del envejecimiento del Sol, una nave espacial debe reactivar el astro con un dispositivo nuclear. Pero durante el viaje, la tripulación recibe una señal de socorro de la nave espacial Ícaro I, desaparecida años atrás tras intentar realizar la misma misión.",
-      "year": 2007,
-      "poster": "https://image.tmdb.org/t/p/w342/7kry1lFtt7UCBOKYphybprlYi7D.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/syVS2kbOSZzrDHWoEAPq2Fb7EW3.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/2Ep8iAXI4Tewk4zpAnSKaXhL85G.png"
+      "backdrop": "https://image.tmdb.org/t/p/original/48Ib3Z2MxDV48KC5v3cXS73LuwB.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/ueXYp9CvoV2yFEYnPDCBGF1PIdK.png"
     },
     {
       "id": "tmdb:1098006",
@@ -351,34 +295,6 @@
       "logo": "https://image.tmdb.org/t/p/w500/lhVV0UmTBOCXxP4PjIOFeXfnCik.png"
     },
     {
-      "id": "tmdb:1596303",
-      "type": "movie",
-      "name": "La última gran escalada: El K2 en invierno",
-      "ids": {
-        "tmdb": 1596303
-      },
-      "overview": "Una carrera histórica para ser el primero en coronar el K2 en invierno acaba en tragedia y demuestra que la ambición, el ego y la gloria son tan peligrosos como la propia montaña.",
-      "year": 2026,
-      "poster": "https://image.tmdb.org/t/p/w342/rBD3FLrs468VyA5F6W5XMuoHvW4.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/rbFdNMFBLnpKpngclg3cB7ybNI5.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/mxokrME6oaVN9V2S8iKnNngJBSh.png"
-    },
-    {
-      "id": "tmdb:1029575",
-      "type": "movie",
-      "name": "Plan en familia",
-      "ids": {
-        "tmdb": 1029575
-      },
-      "overview": "Dan Morgan es muchas cosas: un marido devoto, un padre cariñoso, un reputado vendedor de coches. También es un exasesino. Y, cuando su pasado alcanza su presente, se ve obligado a embarcar a su ingenua familia en un viaje por carretera sin igual.",
-      "year": 2023,
-      "poster": "https://image.tmdb.org/t/p/w342/7mEX07jWRYrjarW84sBeFghGMfa.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/LY7E3R0FHryW6xOhSG9pedJHni.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/xid8xe3sCStZIwjSgoiTZyGMOit.png"
-    },
-    {
       "id": "tmdb:585511",
       "type": "movie",
       "name": "Luck",
@@ -393,18 +309,18 @@
       "logo": "https://image.tmdb.org/t/p/w500/zQyk74FrfvdNeAaFlxKU1Nz4Fvb.png"
     },
     {
-      "id": "tmdb:441130",
+      "id": "tmdb:632856",
       "type": "movie",
-      "name": "Wolfwalkers",
+      "name": "El espíritu de la Navidad",
       "ids": {
-        "tmdb": 441130
+        "tmdb": 632856
       },
-      "overview": "La joven Robyn viaja a Irlanda con su padre para participar en una cacería de lobos. Todo se complica cuando conoce a Mebh, una niña misteriosa que vive en el bosque y de la que dicen que por las noches, junto a su tribu nómada, se transforma en lobo.",
-      "year": 2020,
-      "poster": "https://image.tmdb.org/t/p/w342/4AbbGAiz1t5Hxa9c35avWeyB3dA.jpg",
+      "overview": "Cada Nochebuena, el Fantasma de las Navidades Presentes elige un alma oscura para reformarla con una visita de los tres espíritus. Pero esta vez ha elegido al Scrooge equivocado. Clint Briggs le da la vuelta a las intenciones de su fantasmagórico invitado, hasta que Presente se empieza a replantear su propio pasado, presente y futuro.",
+      "year": 2022,
+      "poster": "https://image.tmdb.org/t/p/w342/v32IbOmBVViSq1dML1Tt8jV0uIY.jpg",
       "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/wcsvHNCoddy5EEPbaWxEBOvD9Bn.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/1XjM98TpYMaSTIx74ufyVSokHAL.png"
+      "backdrop": "https://image.tmdb.org/t/p/original/ba5Wk6qEZxVyYeJo9kp0ediOYHx.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/y6CGyAqCfcK4OdUeZ5n2RCUP3LA.png"
     },
     {
       "id": "tmdb:522402",
@@ -421,46 +337,46 @@
       "logo": "https://image.tmdb.org/t/p/w500/A0BhEke9hapLDfjLIjzoM7GdpPH.png"
     },
     {
-      "id": "tmdb:877817",
+      "id": "tmdb:18240",
       "type": "movie",
-      "name": "Wolfs",
+      "name": "La proposición",
       "ids": {
-        "tmdb": 877817
+        "tmdb": 18240
       },
-      "overview": "Dos “solucionadores” rivales cruzan sus caminos cuando los llaman a ambos para ayudar a ocultar el desliz de una importante funcionaria de Nueva York. Durante una noche muy intensa, deberán dejar de lado sus pequeñas rencillas -y sus egos- para terminar el trabajo.",
-      "year": 2024,
-      "poster": "https://image.tmdb.org/t/p/w342/uNNVMzJg7NVqxRu8mDLEwIiQgDJ.jpg",
+      "overview": "Margaret es una poderosa y estricta editora de gran éxito de Nueva York que, por un problema con su visado, de repente se enfrenta a ser deportada a Canadá, su país de origen. Para evitarlo y poder mantener su visa en Estados Unidos, la astuta ejecutiva declara que está comprometida con su joven asistente Andrew, al que lleva torturando durante años. Andrew acepta participar en la farsa, pero con algunas condiciones. La \"pareja\" se dirige entonces a Alaska a conocer la peculiar familia de él, y la ejecutiva de ciudad, acostumbrada a tener todo bajo control, se encuentra inmersa en situaciones surrealistas que escapan a cualquier lógica conocida. Con planes de boda en camino y un agente de inmigración tras sus pasos, Margaret y Andrew se comprometen a seguir con el plan previsto pese a las consecuencias.",
+      "year": 2009,
+      "poster": "https://image.tmdb.org/t/p/w342/bkbzlLA8HCEHRDxsTKGthII0BpW.jpg",
       "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/6Ab7abHzQTwaVg7WDlrflwlYRmK.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/eilWnEd3xhAEKis1tnigbREe3P5.png"
+      "backdrop": "https://image.tmdb.org/t/p/original/iRzU50Cku13jrNaD9nfYp9XvQD9.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/8f3NdDxIu8MMdSlczJYgkL7i63P.png"
     },
     {
-      "id": "tmdb:848538",
+      "id": "tmdb:1137844",
       "type": "movie",
-      "name": "Argylle",
+      "name": "Mayday",
       "ids": {
-        "tmdb": 848538
+        "tmdb": 1137844
       },
-      "overview": "Cuando las tramas de sus libros empiezan a parecerse demasiado a las actividades de un siniestro sindicato clandestino, la introvertida autora de novelas de espías Elly Conway y su gato se ven inmersos en el verdadero mundo del espionaje… donde nada, ni nadie, es lo que parece.",
-      "year": 2024,
-      "poster": "https://image.tmdb.org/t/p/w342/tshllXJDIctUlD1kMPQdIh37L2V.jpg",
+      "overview": "Cuando un piloto de la Marina estadounidense en misión ultrasecreta durante la Guerra Fría queda atrapado tras las líneas enemigas, su única oportunidad de sobrevivir es aliarse con un excéntrico exagente del KGB.",
+      "year": 2026,
+      "poster": "https://image.tmdb.org/t/p/w342/i3bkXZa5Ut1uuhKa0f0GmtXdLD3.jpg",
       "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/25V538MFimbONwfvZMuxxe6Rbcl.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/jS8Rb3ZOaUYdlIP4LCeYPx0y7iM.png"
+      "backdrop": "https://image.tmdb.org/t/p/original/uSZkN5DDJCqffnFQj7CGltPRCj4.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/pGv2k86yKzO4viRfKvRlYbbedQ2.png"
     },
     {
-      "id": "tmdb:726759",
+      "id": "tmdb:516486",
       "type": "movie",
-      "name": "Tetris",
+      "name": "Greyhound: Enemigos bajo el mar",
       "ids": {
-        "tmdb": 726759
+        "tmdb": 516486
       },
-      "overview": "Basada en la historia real del comercial de videojuegos estadounidense Henk Rogers y su descubrimiento del Tetris en 1988. Cuando se dispone a hacer que el juego sea disponible en el mundo, se mete en una peligrosa red de mentiras y corrupción que hay detrás de la Cortina de Hierro.",
-      "year": 2023,
-      "poster": "https://image.tmdb.org/t/p/w342/qWZTrcZOIhWI4AkpferJFR5n5Ob.jpg",
+      "overview": "El capitán Krause lidera un convoy de 37 buques en una misión crucial a través de las peligrosas aguas del Atlántico atestadas de submarinos alemanes.",
+      "year": 2020,
+      "poster": "https://image.tmdb.org/t/p/w342/SS4UfZR1AESjtSSIs3o5Gndypx.jpg",
       "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/eogyF8p0IHGkIDGJ2wMFtzUEabV.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/yK1xhCbqVbF3ILMU48v9xFayeef.png"
+      "backdrop": "https://image.tmdb.org/t/p/original/bCkCi0Zs218TrWdNUXB39r0p3Bz.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/qVgD67bC2SEBZXRLDJLMiuzl437.png"
     },
     {
       "id": "tmdb:868759",
@@ -491,18 +407,46 @@
       "logo": "https://image.tmdb.org/t/p/w500/qfq2m9d7CmcsscLGBz5A24YRlcR.png"
     },
     {
-      "id": "tmdb:1801852",
+      "id": "tmdb:441130",
       "type": "movie",
-      "name": "Los Fraguel: Un regalo navideño",
+      "name": "Wolfwalkers",
       "ids": {
-        "tmdb": 1801852
+        "tmdb": 441130
       },
-      "overview": "Es la época navideña en Fraggle Rock y Dudo intenta contagiar su alegría, pero cuando el espíritu festivo decae, Dudo se propone descubrir qué hace que esas fechas sean especiales.",
-      "year": 2026,
-      "poster": "https://image.tmdb.org/t/p/w342/tCzsOg11zpNwfJivuu1G309DCe5.jpg",
+      "overview": "La joven Robyn viaja a Irlanda con su padre para participar en una cacería de lobos. Todo se complica cuando conoce a Mebh, una niña misteriosa que vive en el bosque y de la que dicen que por las noches, junto a su tribu nómada, se transforma en lobo.",
+      "year": 2020,
+      "poster": "https://image.tmdb.org/t/p/w342/4AbbGAiz1t5Hxa9c35avWeyB3dA.jpg",
       "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/cB3LlFhfrZNis76WIIvFPVqvF76.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/xreTCL58QueA2pqtKPuS6GZVpab.png"
+      "backdrop": "https://image.tmdb.org/t/p/original/wcsvHNCoddy5EEPbaWxEBOvD9Bn.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/1XjM98TpYMaSTIx74ufyVSokHAL.png"
+    },
+    {
+      "id": "tmdb:1029575",
+      "type": "movie",
+      "name": "Plan en familia",
+      "ids": {
+        "tmdb": 1029575
+      },
+      "overview": "Dan Morgan es muchas cosas: un marido devoto, un padre cariñoso, un reputado vendedor de coches. También es un exasesino. Y, cuando su pasado alcanza su presente, se ve obligado a embarcar a su ingenua familia en un viaje por carretera sin igual.",
+      "year": 2023,
+      "poster": "https://image.tmdb.org/t/p/w342/7mEX07jWRYrjarW84sBeFghGMfa.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/LY7E3R0FHryW6xOhSG9pedJHni.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/xid8xe3sCStZIwjSgoiTZyGMOit.png"
+    },
+    {
+      "id": "tmdb:1272",
+      "type": "movie",
+      "name": "Sunshine",
+      "ids": {
+        "tmdb": 1272
+      },
+      "overview": "En el 2057, ante la inminente extinción de la humanidad a causa del envejecimiento del Sol, una nave espacial debe reactivar el astro con un dispositivo nuclear. Pero durante el viaje, la tripulación recibe una señal de socorro de la nave espacial Ícaro I, desaparecida años atrás tras intentar realizar la misma misión.",
+      "year": 2007,
+      "poster": "https://image.tmdb.org/t/p/w342/7kry1lFtt7UCBOKYphybprlYi7D.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/syVS2kbOSZzrDHWoEAPq2Fb7EW3.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/2Ep8iAXI4Tewk4zpAnSKaXhL85G.png"
     },
     {
       "id": "tmdb:995133",
@@ -519,6 +463,20 @@
       "logo": "https://image.tmdb.org/t/p/w500/6KJxFUZHSbye7xtrQ52FuZ0KBWA.png"
     },
     {
+      "id": "tmdb:877817",
+      "type": "movie",
+      "name": "Wolfs",
+      "ids": {
+        "tmdb": 877817
+      },
+      "overview": "Dos “solucionadores” rivales cruzan sus caminos cuando los llaman a ambos para ayudar a ocultar el desliz de una importante funcionaria de Nueva York. Durante una noche muy intensa, deberán dejar de lado sus pequeñas rencillas -y sus egos- para terminar el trabajo.",
+      "year": 2024,
+      "poster": "https://image.tmdb.org/t/p/w342/uNNVMzJg7NVqxRu8mDLEwIiQgDJ.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/6Ab7abHzQTwaVg7WDlrflwlYRmK.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/eilWnEd3xhAEKis1tnigbREe3P5.png"
+    },
+    {
       "id": "tmdb:1049471",
       "type": "movie",
       "name": "Outcome",
@@ -533,18 +491,46 @@
       "logo": "https://image.tmdb.org/t/p/w500/3joHPfzLAFMoUtKWLEZq5e6DQpi.png"
     },
     {
-      "id": "tmdb:1363123",
+      "id": "tmdb:848538",
       "type": "movie",
-      "name": "Plan en familia 2",
+      "name": "Argylle",
       "ids": {
-        "tmdb": 1363123
+        "tmdb": 848538
       },
-      "overview": "Dan ha dejado atrás su pasado como asesino y lo único que quiere esta Navidad es pasar tiempo de calidad con sus hijos. Pero, al ver que su hija tiene otros planes, organiza un viaje familiar a Londres... y los pone a todos en la mira de un enemigo inesperado.",
-      "year": 2025,
-      "poster": "https://image.tmdb.org/t/p/w342/sxoN17pPyL6SiqD8F6DXmTPILwJ.jpg",
+      "overview": "Cuando las tramas de sus libros empiezan a parecerse demasiado a las actividades de un siniestro sindicato clandestino, la introvertida autora de novelas de espías Elly Conway y su gato se ven inmersos en el verdadero mundo del espionaje… donde nada, ni nadie, es lo que parece.",
+      "year": 2024,
+      "poster": "https://image.tmdb.org/t/p/w342/tshllXJDIctUlD1kMPQdIh37L2V.jpg",
       "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/5ov2xCVFHOrIlbMc5kqN0bpb4FH.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/qeh4ZRBYUX7USSFYX1JNhcgrKWx.png"
+      "backdrop": "https://image.tmdb.org/t/p/original/25V538MFimbONwfvZMuxxe6Rbcl.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/jS8Rb3ZOaUYdlIP4LCeYPx0y7iM.png"
+    },
+    {
+      "id": "tmdb:1236470",
+      "type": "movie",
+      "name": "Laberinto en llamas",
+      "ids": {
+        "tmdb": 1236470
+      },
+      "overview": "En uno de los incendios forestales más mortíferos de la historia de Estados Unidos que amenaza la ciudad de Paradise, Kevin McKay, un conductor de autobús escolar, y Mary Ludwig, una maestra infantil, luchan para salvar a 22 niños del aterrador infierno.",
+      "year": 2025,
+      "poster": "https://image.tmdb.org/t/p/w342/8n0kkUc4wKknqEJfq8eErWrvvUL.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/gEPhLwDi6MMSPxrVJ2PL8AzKmRY.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/mz3m9VaIicN2Ts2aT49IFm3T1WL.png"
+    },
+    {
+      "id": "tmdb:1801852",
+      "type": "movie",
+      "name": "Los Fraguel: Un regalo navideño",
+      "ids": {
+        "tmdb": 1801852
+      },
+      "overview": "Es la época navideña en Fraggle Rock y Dudo intenta contagiar su alegría, pero cuando el espíritu festivo decae, Dudo se propone descubrir qué hace que esas fechas sean especiales.",
+      "year": 2026,
+      "poster": "https://image.tmdb.org/t/p/w342/tCzsOg11zpNwfJivuu1G309DCe5.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/cB3LlFhfrZNis76WIIvFPVqvF76.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/xreTCL58QueA2pqtKPuS6GZVpab.png"
     },
     {
       "id": "tmdb:458220",
@@ -559,6 +545,34 @@
       "posterShape": "poster",
       "backdrop": "https://image.tmdb.org/t/p/original/zQkkI7q3yWrXgH0GJynyvVM5SmT.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/wzZJYeihmerQOJrBmi6PH6KqGMx.png"
+    },
+    {
+      "id": "tmdb:726759",
+      "type": "movie",
+      "name": "Tetris",
+      "ids": {
+        "tmdb": 726759
+      },
+      "overview": "Basada en la historia real del comercial de videojuegos estadounidense Henk Rogers y su descubrimiento del Tetris en 1988. Cuando se dispone a hacer que el juego sea disponible en el mundo, se mete en una peligrosa red de mentiras y corrupción que hay detrás de la Cortina de Hierro.",
+      "year": 2023,
+      "poster": "https://image.tmdb.org/t/p/w342/qWZTrcZOIhWI4AkpferJFR5n5Ob.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/eogyF8p0IHGkIDGJ2wMFtzUEabV.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/yK1xhCbqVbF3ILMU48v9xFayeef.png"
+    },
+    {
+      "id": "tmdb:1363123",
+      "type": "movie",
+      "name": "Plan en familia 2",
+      "ids": {
+        "tmdb": 1363123
+      },
+      "overview": "Dan ha dejado atrás su pasado como asesino y lo único que quiere esta Navidad es pasar tiempo de calidad con sus hijos. Pero, al ver que su hija tiene otros planes, organiza un viaje familiar a Londres... y los pone a todos en la mira de un enemigo inesperado.",
+      "year": 2025,
+      "poster": "https://image.tmdb.org/t/p/w342/sxoN17pPyL6SiqD8F6DXmTPILwJ.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/5ov2xCVFHOrIlbMc5kqN0bpb4FH.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/qeh4ZRBYUX7USSFYX1JNhcgrKWx.png"
     },
     {
       "id": "tmdb:956842",
@@ -589,34 +603,6 @@
       "logo": "https://image.tmdb.org/t/p/w500/zOGY73F9ex1MmjNIYfwx45ywMkE.png"
     },
     {
-      "id": "tmdb:1236470",
-      "type": "movie",
-      "name": "Laberinto en llamas",
-      "ids": {
-        "tmdb": 1236470
-      },
-      "overview": "En uno de los incendios forestales más mortíferos de la historia de Estados Unidos que amenaza la ciudad de Paradise, Kevin McKay, un conductor de autobús escolar, y Mary Ludwig, una maestra infantil, luchan para salvar a 22 niños del aterrador infierno.",
-      "year": 2025,
-      "poster": "https://image.tmdb.org/t/p/w342/8n0kkUc4wKknqEJfq8eErWrvvUL.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/gEPhLwDi6MMSPxrVJ2PL8AzKmRY.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/mz3m9VaIicN2Ts2aT49IFm3T1WL.png"
-    },
-    {
-      "id": "tmdb:1780407",
-      "type": "movie",
-      "name": "Snoopy presenta: 12 días para Navidad",
-      "ids": {
-        "tmdb": 1780407
-      },
-      "overview": "Para salir de la lista de los traviesos de Papá Noel, Snoopy hace buenas acciones.",
-      "year": 2026,
-      "poster": "https://image.tmdb.org/t/p/w342/vRgNjtr3TnhnBHqX3b7OdGprMgV.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/n7qjofaCAaQ5X1Ji2PrdiBj9lOZ.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/kmQnheHPiRhKJpukfe6HxhfMDeQ.png"
-    },
-    {
       "id": "tmdb:1319965",
       "type": "movie",
       "name": "Contigo, todo",
@@ -629,20 +615,6 @@
       "posterShape": "poster",
       "backdrop": "https://image.tmdb.org/t/p/original/4cYZVZ4WWwamndJveAxswOLsFg1.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/cl2lLqwcg0CVjA94ODa3EcHQyZQ.png"
-    },
-    {
-      "id": "tmdb:1022256",
-      "type": "movie",
-      "name": "Selena Gomez: Mi mente y yo",
-      "ids": {
-        "tmdb": 1022256
-      },
-      "overview": "Tras años en el candelero, Selena Gómez alcanza un estatus de estrella inimaginable. Sin embargo, justo cuando conquista una nueva cima, un giro inesperado la sume en la oscuridad. Este documental, de una crudeza e intimidad únicas, abarca su viaje de seis años hacia una nueva luz.",
-      "year": 2022,
-      "poster": "https://image.tmdb.org/t/p/w342/kOmjk26BIG54wveOq920JAeaFdG.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/6fzXvGld4zHyfJKxnfYj3FuJ3A.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/tIkR9gZweW0zXdL57lRDyl7ujrw.png"
     },
     {
       "id": "tmdb:717980",
@@ -659,20 +631,6 @@
       "logo": "https://image.tmdb.org/t/p/w500/90s12h7Brr1iCDJCuoYgBG8EVro.png"
     },
     {
-      "id": "tmdb:715931",
-      "type": "movie",
-      "name": "Hacia la libertad",
-      "ids": {
-        "tmdb": 715931
-      },
-      "overview": "Inspirada en la conmovedora historia real de un hombre dispuesto a cualquier cosa por su familia, y por la libertad. Cuando Peter, un hombre esclavizado, arriesga su vida por escapar y regresar con su familia, se embarca en una peligrosa travesía de amor y resiliencia.",
-      "year": 2022,
-      "poster": "https://image.tmdb.org/t/p/w342/i189g3TK7XGxOoDqGNFF7eaqVKR.jpg",
-      "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/ucKpAFSnAUrJSXwEzZ6egL5Gq2Y.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/7eCzQgiAaxVcEzpCAfwk75DNnzr.png"
-    },
-    {
       "id": "tmdb:1242434",
       "type": "movie",
       "name": "Del cielo al infierno",
@@ -687,18 +645,60 @@
       "logo": "https://image.tmdb.org/t/p/w500/ihqBUZMzJbceXNzKj13o8bqh6Uv.png"
     },
     {
-      "id": "tmdb:1059064",
+      "id": "tmdb:896151",
       "type": "movie",
-      "name": "Los instigadores",
+      "name": "Blitz",
       "ids": {
-        "tmdb": 1059064
+        "tmdb": 896151
       },
-      "overview": "Rory, un padre desesperado, y Cobby, un expresidiario, se ven obligados a aliarse para cometer un atraco. Cuando todo se tuerce, hacen equipo con un cómplice inesperado, la psicóloga de Rory, para escapar de la policía, unos funcionarios corruptos y un capo vengativo.",
+      "overview": "En el Londres de la Segunda Guerra Mundial, George, un niño de nueve años, es evacuado al campo por su madre, Rita, para escapar de los bombardeos. Decidido a volver con su familia, George se embarca en un viaje épico de vuelta a casa mientras Rita intenta encontrarle.",
       "year": 2024,
-      "poster": "https://image.tmdb.org/t/p/w342/zDWHsjfdsvZZkMWo1u1Ep7Y77FQ.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/3RPufhE7QOLfX7zMjaesMt9jO99.jpg",
       "posterShape": "poster",
-      "backdrop": "https://image.tmdb.org/t/p/original/wEsLwLxOyeSZhq9MJSFd7VJBH2z.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/cFi3nQrI3Qh4t7601f3eKG10Wjw.png"
+      "backdrop": "https://image.tmdb.org/t/p/original/2pd3YSXz47UD9Nlg2UrNmiNY7AE.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/jDKrNo3xgqDmJNM49TMgkKJsKJi.png"
+    },
+    {
+      "id": "tmdb:621757",
+      "type": "movie",
+      "name": "Padrazos",
+      "ids": {
+        "tmdb": 621757
+      },
+      "overview": "Ser padre es extraordinario. En este divertido documental, hombres de todo el mundo comparten historias y anécdotas que ilustran con humor y sin filtros los altibajos de la paternidad hoy en día.",
+      "year": 2019,
+      "poster": "https://image.tmdb.org/t/p/w342/smIcxhOjQi9RsCjlMRAD5OnVK2v.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/pPA7ZAyAgsyYM62xnBvXTxlbCds.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/yFUYUAZnszl0k5dGGDOsmN2dPiY.png"
+    },
+    {
+      "id": "tmdb:1186957",
+      "type": "movie",
+      "name": "El conejo de terciopelo",
+      "ids": {
+        "tmdb": 1186957
+      },
+      "overview": "William, de siete años, recibe un juguete nuevo por Navidad, conoce a un amigo que le durará toda la vida y entra en un mundo mágico.",
+      "year": 2023,
+      "poster": "https://image.tmdb.org/t/p/w342/sp9gKDSWOpAiyoWLBddgqfilgQl.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/37U0YeYeNe19EfmrSCeuaioBJFH.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/1Y38hpFmZ5rjv2L0peQj3dhr11D.png"
+    },
+    {
+      "id": "tmdb:715931",
+      "type": "movie",
+      "name": "Hacia la libertad",
+      "ids": {
+        "tmdb": 715931
+      },
+      "overview": "Inspirada en la conmovedora historia real de un hombre dispuesto a cualquier cosa por su familia, y por la libertad. Cuando Peter, un hombre esclavizado, arriesga su vida por escapar y regresar con su familia, se embarca en una peligrosa travesía de amor y resiliencia.",
+      "year": 2022,
+      "poster": "https://image.tmdb.org/t/p/w342/i189g3TK7XGxOoDqGNFF7eaqVKR.jpg",
+      "posterShape": "poster",
+      "backdrop": "https://image.tmdb.org/t/p/original/ucKpAFSnAUrJSXwEzZ6egL5Gq2Y.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/7eCzQgiAaxVcEzpCAfwk75DNnzr.png"
     }
   ]
 }
